@@ -13,7 +13,7 @@ window.ZONAS = [
   {
     id: 1,
     nombre: "Zona 1",
-    estado: "proximamente",
+    estado: "activa",
     // { id, nombre } = liga que ya está en data/zona-1.js (la portada le arma un link directo).
     // Un texto suelto = liga todavía sin cargar en los datos (abre la zona sin elegir liga).
     ligas: [
