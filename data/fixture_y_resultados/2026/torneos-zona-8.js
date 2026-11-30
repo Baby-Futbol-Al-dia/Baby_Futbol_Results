@@ -9,13 +9,14 @@ const TORNEOS_ZONA_8 = {
       id: "copa-campeones",
       nombre: "Copa de Campeones",
       puntosPG: 2,
-      ultimaActualizacion: "",
+      ultimaActualizacion: "30/11/2026",
       // Cada categoría tiene sus propios clubes y grupos: cada serie pertenece a UNA categoría
       // (campo "categoria") y trae directamente sus "fechas". No lleva "categorias".
       // Para sumar otra categoría (ej. 2019) se agregan sus series acá con id "2019-serie-1", etc.
       porCategoria: true,
       series: [
         // ---- 2020 · FASE DE GRUPOS ----
+        //serie 1
         {
           id: "2020-serie-1",
           nombre: "Serie 1",
@@ -36,8 +37,8 @@ const TORNEOS_ZONA_8 = {
                     {
                       local: "Santa Catalina",
                       visitante: "Pablan",
-                      gl: 2,
-                      gv: 0,
+                      gl: 0,
+                      gv: 2,
                     },
                     {
                       local: "3 de Abril",
@@ -54,14 +55,14 @@ const TORNEOS_ZONA_8 = {
                     {
                       local: "Aviación Lezica",
                       visitante: "Independiente Lezica",
-                      gl: null,
-                      gv: null,
+                      gl: 3,
+                      gv: 5,
                     },
                     {
                       local: "Santa Catalina",
                       visitante: "3 de Abril",
-                      gl: null,
-                      gv: null,
+                      gl: 0,
+                      gv: 1,
                     },
 
                   ]
@@ -122,6 +123,7 @@ const TORNEOS_ZONA_8 = {
                 },
           ]
         },
+        //serie 2
         {
           id: "2020-serie-2",
           nombre: "Serie 2",
@@ -140,94 +142,59 @@ const TORNEOS_ZONA_8 = {
                   num: 1,
                   partidos: [
                     {
-                      local: "Santa Catalina",
-                      visitante: "Pablan",
-                      gl: 2,
-                      gv: 0,
+                      local: "Maeso",
+                      visitante: "Euskal Erria",
+                      gl: 3,
+                      gv: 1,
                     },
                     {
-                      local: "3 de Abril",
-                      visitante: "Independiente Lezica",
-                      gl: 0,
-                      gv: 3,
-                    },
-
+                      local: "Terremoto",
+                      visitante: "Enrique López",
+                      gl: 3,
+                      gv: 4,
+                    },  
                   ]
                 },
                 {
                   num: 2,
                   partidos: [
                     {
-                      local: "Aviación Lezica",
-                      visitante: "Independiente Lezica",
-                      gl: null,
-                      gv: null,
+                      local: "Urreta",
+                      visitante: "Enrique López",
+                      gl: 1,
+                      gv: 0,
                     },
                     {
-                      local: "Santa Catalina",
-                      visitante: "3 de Abril",
-                      gl: null,
-                      gv: null,
+                      local: "Maeso",
+                      visitante: "Terremoto",
+                      gl: 2,
+                      gv: 1,
                     },
 
                   ]
                 },
-                {
-                  num: 3,
-                  partidos: [
-                    {
-                      local: "Pablan",
-                      visitante: "3 de Abril",
-                      gl: null,
-                      gv: null,
-                    },
-                    {
-                      local: "Aviación Lezica",
-                      visitante: "Santa Catalina",
-                      gl: null,
-                      gv: null,
-                    },
-
-                  ]
-                },
+                
                 {
                   num: 4,
                   partidos: [
                     {
-                      local: "Independiente Lezica",
-                      visitante: "Santa Catalina",
-                      gl: 5,
-                      gv: 0,
+                      local: "Enrique López",
+                      visitante: "Maeso",
+                      gl: 0,
+                      gv: 4,
                     },
                     {
-                      local: "Pablan",
-                      visitante: "Aviación Lezica",
+                      local: "Euskal Erria",
+                      visitante: "Urreta",
                       gl: 3,
-                      gv: 2,
-                    },
-
-                  ]
-                },
-                {
-                  num: 5,
-                  partidos: [
-                    {
-                      local: "3 de Abril",
-                      visitante: "Aviación Lezica",
-                      gl: null,
-                      gv: null,
-                    },
-                    {
-                      local: "Independiente Lezica",
-                      visitante: "Pablan",
-                      gl: null,
-                      gv: null,
+                      gv: 3,
                     },
 
                   ]
                 },
           ]
         },
+        //serie 3
         {
           id: "2020-serie-3",
           nombre: "Serie 3",
@@ -241,29 +208,132 @@ const TORNEOS_ZONA_8 = {
           ],
           categoria: "2020",
           fechas: [
-            // Pendiente: cargar el fixture de cada fecha, por ejemplo
-            // sede = club en cuya cancha se juega toda la fecha ("local" es solo el orden de los partidos).
-            // { num: 1, sede: "Club A", partidos: [ { local: "Club A", visitante: "Club B", gl: null, gv: null } ] },
+                {
+                    num: 1,
+                    partidos: [
+                      {
+                        local: "Nuevo Juventud",
+                        visitante: "Cosmos Corinto",
+                        gl: 3,
+                        gv: 0,
+                      },
+                      {
+                        local: "Dep. Oriental",
+                        visitante: "Carabelas",
+                        gl: 1,
+                        gv: 5,
+                      },
+
+                    ]
+                },  
+                {
+                      num: 2,
+                      partidos: [
+                        {
+                          local: "Ciclón del Cerrito",
+                          visitante: "Carabelas",
+                          gl: 0,
+                          gv: 2,
+                        },
+                        {
+                          local: "Nuevo Juventud",
+                          visitante: "Dep. Oriental",
+                          gl: 6,
+                          gv: 3,
+                        },
+
+                      ]
+                },  
+                {
+                      num: 4,
+                      partidos: [
+                        {
+                          local: "Carabelas",
+                          visitante: "Nuevo Juventud",
+                          gl: 0,
+                          gv: 2,
+                        },
+                        {
+                          local: "Cosmos Corinto",
+                          visitante: "Ciclón del Cerrito",
+                          gl: 0,
+                          gv: 0,
+                        },
+
+                      ]
+                },  
           ],
         },
+        //serie 4
         {
           id: "2020-serie-4",
           nombre: "Serie 4",
           torneoUnico: true, // grupo único: sin Apertura/Clausura
           clubes: [
             "Celtic Jrs.",
-            "La Tentación",
+            "Montevideo Belgrano",//tomo el lugar de La Tentacion invitada inicialmente
             "Toledo Chico",
             "Juana de América",
             "Ombú Jrs.",
           ],
           categoria: "2020",
           fechas: [
-            // Pendiente: cargar el fixture de cada fecha, por ejemplo
-            // sede = club en cuya cancha se juega toda la fecha ("local" es solo el orden de los partidos).
-            // { num: 1, sede: "Club A", partidos: [ { local: "Club A", visitante: "Club B", gl: null, gv: null } ] },
-          ],
+                {
+                      num: 1,
+                      partidos: [
+                        {
+                          local: "Ombú Jrs.",
+                          visitante: "Montevideo Belgrano",
+                          gl: 3,
+                          gv: 2,
+                        },
+                        {
+                          local: "Juana de América",
+                          visitante: "Toledo Chico",
+                          gl: 1,
+                          gv: 6,
+                        },
+                      ]
+                },            
+                {
+                      num: 2,
+                      partidos: [
+                        {
+                          local: "Celtic Jrs.",
+                          visitante: "Toledo Chico",
+                          gl: 4,
+                          gv: 1,
+                        },
+                        {
+                          local: "Ombú Jrs.",
+                          visitante: "Juana de América",
+                          gl: 3,
+                          gv: 0,
+                        },
+
+                      ]
+                },            
+                {
+                      num: 4,
+                      partidos: [
+                        {
+                          local: "Toledo Chico",
+                          visitante: "Ombú Jrs.",
+                          gl: 2,
+                          gv: 0,
+                        },
+                        {
+                          local: "Montevideo Belgrano",
+                          visitante: "Celtic Jrs.",
+                          gl: 0,
+                          gv: 1,
+                        },
+
+                      ]
+                },                            
+              ],
         },
+        //serie5
         {
           id: "2020-serie-5",
           nombre: "Serie 5",
@@ -277,11 +347,62 @@ const TORNEOS_ZONA_8 = {
           ],
           categoria: "2020",
           fechas: [
-            // Pendiente: cargar el fixture de cada fecha, por ejemplo
-            // sede = club en cuya cancha se juega toda la fecha ("local" es solo el orden de los partidos).
-            // { num: 1, sede: "Club A", partidos: [ { local: "Club A", visitante: "Club B", gl: null, gv: null } ] },
+                {
+                      num: 1,
+                      partidos: [
+                        {
+                          local: "Los Magos",
+                          visitante: "Covicenova",
+                          gl: 0,
+                          gv: 6,
+                        },
+                        {
+                          local: "Holanda",
+                          visitante: "Zorzal",
+                          gl: 1,
+                          gv: 8,
+                        },
+                      ]
+                },            
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Zorzal",
+                      gl: 0,
+                      gv: 6,
+                    },
+                    {
+                      local: "Los Magos",
+                      visitante: "Holanda",
+                      gl: 0,
+                      gv: 5,
+                    },
+
+                  ]
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Zorzal",
+                      visitante: "Los Magos",
+                      gl: 11,
+                      gv: 0,
+                    },
+                    {
+                      local: "Covicenova",
+                      visitante: "Estrella del Norte",
+                      gl: 0,
+                      gv: 2,
+                    },
+
+                  ]
+                },                  
           ],
         },
+        //serie 6
         {
           id: "2020-serie-6",
           nombre: "Serie 6",
@@ -296,11 +417,82 @@ const TORNEOS_ZONA_8 = {
           ],
           categoria: "2020",
           fechas: [
-            // Pendiente: cargar el fixture de cada fecha, por ejemplo
-            // sede = club en cuya cancha se juega toda la fecha ("local" es solo el orden de los partidos).
-            // { num: 1, sede: "Club A", partidos: [ { local: "Club A", visitante: "Club B", gl: null, gv: null } ] },
+                  {
+                      num: 1,
+                      partidos: [
+                        {
+                          local: "Est. del Sur",
+                          visitante: "Exploradores",
+                          gl: 7,
+                          gv: 3,
+                        },
+                        {
+                          local: "Don Bosco",
+                          visitante: "Mirador",
+                          gl: 0,
+                          gv: 1,
+                        },
+                        {
+                          local: "Alas Rojas",
+                          visitante: "La Escalinata",
+                          gl: 2,
+                          gv: 1,
+                        },
+
+                      ]
+                  },    
+
+                  {
+                      num: 2,
+                      partidos: [
+                        {
+                          local: "Est. del Sur",
+                          visitante: "La Escalinata",
+                          gl: 2,
+                          gv: 4,
+                        },
+                        {
+                          local: "Mirador",
+                          visitante: "Exploradores",
+                          gl: 9,
+                          gv: 0,
+                        },
+                        {
+                          local: "Don Bosco",
+                          visitante: "Alas Rojas",
+                          gl: 0,
+                          gv: 2,
+                        },
+
+                      ]
+                },  
+                {
+                      num: 4,
+                      partidos: [
+                        {
+                          local: "La Escalinata",
+                          visitante: "Don Bosco",
+                          gl: 0,
+                          gv: 0,
+                        },
+                        {
+                          local: "Alas Rojas",
+                          visitante: "Exploradores",
+                          gl: 6,
+                          gv: 0,
+                        },
+                        {
+                          local: "Mirador",
+                          visitante: "Est. del Sur",
+                          gl: 2,
+                          gv: 1,
+                        },
+
+                      ]
+                },                  
           ],
         },
+        //serie 7
         {
           id: "2020-serie-7",
           nombre: "Serie 7",
@@ -314,11 +506,237 @@ const TORNEOS_ZONA_8 = {
           ],
           categoria: "2020",
           fechas: [
-            // Pendiente: cargar el fixture de cada fecha, por ejemplo
-            // sede = club en cuya cancha se juega toda la fecha ("local" es solo el orden de los partidos).
-            // { num: 1, sede: "Club A", partidos: [ { local: "Club A", visitante: "Club B", gl: null, gv: null } ] },
+                  
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "La Lata",
+                      visitante: "Dryco",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "La Rinconada",
+                      visitante: "La Picada",
+                      gl: 2,
+                      gv: 0,
+                    },
+
+                  ]
+                },
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Siete Estrellas",
+                      visitante: "La Rinconada",
+                      gl: 0,
+                      gv: 7,
+                    },
+                    {
+                      local: "Dryco",
+                      visitante: "La Picada",
+                      gl: 0,
+                      gv: 4,
+                    },
+
+                  ]
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "La Lata",
+                      visitante: "La Picada",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Siete Estrellas",
+                      visitante: "Dryco",
+                      gl: null,
+                      gv: null,
+                    },
+
+                  ]
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "La Rinconada",
+                      visitante: "Dryco",
+                      gl: 8,
+                      gv: 0,
+                    },
+                    {
+                      local: "La Lata",
+                      visitante: "Siete Estrellas",
+                      gl: 0,
+                      gv: 0,
+                    },
+
+                  ]
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "La Picada",
+                      visitante: "Siete Estrellas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "La Rinconada",
+                      visitante: "La Lata",
+                      gl: null,
+                      gv: null,
+                    },
+
+                  ]
+                },
+          ]
+        },
+        
+        {
+          id: "2020-copa-oro", nombre: "Semifinal Oro", tipo: "llave", categoria: "2020",
+          rondas: [
+            { 
+              nombre: "Cuartos de final", 
+              partidos: [
+                { id: "C1", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" } },
+                { id: "C2", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" }},
+                { id: "C3", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" }},
+                { id: "C4", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" }},
+
+              ] 
+            },
+            { 
+              nombre: "Semifinal", 
+              partidos: [
+                { id: "S1", local: { ganador: "C1" }, visitante: { ganador: "C2" } },
+                { id: "S2", local: { ganador: "C3" }, visitante: { ganador: "C4" } },
+                
+              ] 
+            },
+            { 
+              nombre: "Final", 
+              partidos: [
+                { id: "F1", local: { ganador: "S1" }, visitante: { ganador: "S2" } },
+                { id: "T1", titulo: "Tercer puesto", local: { perdedor: "S1" }, visitante: { perdedor: "S2" } },
+              ] 
+            },
           ],
         },
+        {
+          id: "2020-copa-plata", nombre: "Semifinal plata", tipo: "llave", categoria: "2020",
+          rondas: [
+            { 
+              nombre: "Cuartos de final", 
+              partidos: [
+                { id: "C1", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" } },
+                { id: "C2", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" }},
+                { id: "C3", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" }},
+                { id: "C4", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" }},
+
+              ] 
+            },
+            { 
+              nombre: "Semifinal", 
+              partidos: [
+                { id: "S1", local: { ganador: "C1" }, visitante: { ganador: "C2" } },
+                { id: "S2", local: { ganador: "C3" }, visitante: { ganador: "C4" } },
+                
+              ] 
+            },
+            { 
+              nombre: "Final", 
+              partidos: [
+                { id: "F1", local: { ganador: "S1" }, visitante: { ganador: "S2" } },
+                { id: "T1", titulo: "Tercer puesto", local: { perdedor: "S1" }, visitante: { perdedor: "S2" } },
+              ] 
+            },
+          ],
+        },
+        // ---- 2019 · FASE DE GRUPOS ----
+        {
+          id: "2019-serie-1",
+          nombre: "Serie 1",
+          torneoUnico: true, // grupo único: sin Apertura/Clausura
+          clubes: [
+            "Enrique López",
+            "Siete Estrellas",
+            "Málaga",
+            "3 de Abril",
+          ],
+          categoria: "2019",
+          fechas: [
+                  
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Enrique López",
+                      visitante: "3 de Abril",
+                      gl: 3,
+                      gv: 2,
+                    },
+                    {
+                      local: "Siete Estrellas",
+                      visitante: "Málaga",
+                      gl: null,
+                      gv: null,
+                    },
+
+                  ]
+                },
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Enrique López",
+                      visitante: "Málaga",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Siete Estrellas",
+                      gl: 2,
+                      gv: 3,
+                    },
+
+                  ]
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Enrique López",
+                      visitante: "Siete Estrellas",
+                      gl: 3,
+                      gv: 3,
+                    },
+                    {
+                      local: "Málaga",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+
+                  ]
+                },
+          
+          ]
+        },
+        // ---- 2018 · FASE DE GRUPOS ----
+        // ---- 2017 · FASE DE GRUPOS ----
+        // ---- 2016 · FASE DE GRUPOS ----
+        // ---- 2015 · FASE DE GRUPOS ----
+        // ---- 2014 · FASE DE GRUPOS ----
+        // ---- 2013 · FASE DE GRUPOS ----
         
         // ---- 2020 · FASE FINAL: Copa Oro y Copa Plata (llaves) ----
         // Pendiente: se agregan cuando esté definido el formato.
