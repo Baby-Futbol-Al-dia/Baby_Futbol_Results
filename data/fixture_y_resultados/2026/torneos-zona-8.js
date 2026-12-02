@@ -599,47 +599,31 @@ const TORNEOS_ZONA_8 = {
                 },
           ]
         },
-        
+       
         {
-          id: "2020-copa-oro", nombre: "Semifinal Oro", tipo: "llave", categoria: "2020",
+          id: "2020-copa-plata", nombre: "Fase Final", tipo: "llave", categoria: "2020",
           rondas: [
             { 
-              nombre: "Cuartos de final", 
+              nombre: "Octavos de Final", 
               partidos: [
-                { id: "C1", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" } },
-                { id: "C2", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" }},
-                { id: "C3", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" }},
-                { id: "C4", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" }},
+                { id: "O1", local: { puesto: 1, serie: "El Zorzal" }, visitante: { puesto: 2, serie: "Holanda" } },
+                { id: "O2", local: { puesto: 1, serie: "Nuevo Juventud" }, visitante: { puesto: 2, serie: "Pablan" }},
+                { id: "O3", local: { puesto: 1, serie: "Independiente Lezica" }, visitante: { puesto: 2, serie: "Montevideo Belgrano" }},
+                { id: "O4", local: { puesto: 1, serie: "La Picada" }, visitante: { puesto: 2, serie: "Alas Rojas" }},
+                { id: "O5", local: { puesto: 1, serie: "Carabelas" }, visitante: { puesto: 2, serie: "Mirador" } },
+                { id: "O6", local: { puesto: 1, serie: "Euskal Erria" }, visitante: { puesto: 2, serie: "Celtic Jrs" }},
+                { id: "O7", local: { puesto: 1, serie: "Estrella del Norte" }, visitante: { puesto: 2, serie: "Maeso" }},
+                { id: "O8", local: { puesto: 1, serie: "La Rinconada" }, visitante: { puesto: 2, serie: "Est. del Sur" }},
 
               ] 
             },
             { 
-              nombre: "Semifinal", 
-              partidos: [
-                { id: "S1", local: { ganador: "C1" }, visitante: { ganador: "C2" } },
-                { id: "S2", local: { ganador: "C3" }, visitante: { ganador: "C4" } },
-                
-              ] 
-            },
-            { 
-              nombre: "Final", 
-              partidos: [
-                { id: "F1", local: { ganador: "S1" }, visitante: { ganador: "S2" } },
-                { id: "T1", titulo: "Tercer puesto", local: { perdedor: "S1" }, visitante: { perdedor: "S2" } },
-              ] 
-            },
-          ],
-        },
-        {
-          id: "2020-copa-plata", nombre: "Semifinal plata", tipo: "llave", categoria: "2020",
-          rondas: [
-            { 
               nombre: "Cuartos de final", 
               partidos: [
-                { id: "C1", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" } },
-                { id: "C2", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" }},
-                { id: "C3", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" }},
-                { id: "C4", local: { puesto: 1, serie: "A-definir" }, visitante: { puesto: 2, serie: "A-definir" }},
+                { id: "C1", local: { ganador: "O1", serie: "A-definir" }, visitante: {  ganador: "O2", serie: "A-definir" } },
+                { id: "C2", local: { ganador: "O3", serie: "A-definir" }, visitante: {  ganador: "O4", serie: "A-definir" }},
+                { id: "C3", local: { ganador: "O5", serie: "A-definir" }, visitante: {  ganador: "O6", serie: "A-definir" } },
+                { id: "C4", local: { ganador: "O7", serie: "A-definir" }, visitante: {  ganador: "O8", serie: "A-definir" }},
 
               ] 
             },
