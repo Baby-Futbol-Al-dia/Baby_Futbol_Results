@@ -446,6 +446,93 @@ function obtenerFechasDisputadas(serie, idCat, torneo = "anual") {
 }
 
 /**
+ * Renderiza el fixture de partidos
+ */
+
+/**
+ * Renderiza el fixture de partidos y muestra el total de goles de la fecha
+ */
+/*
+function renderizarFechas(
+  serie,
+  idCat,
+  contenedorId = "contenedor-fechas",
+  torneo = "anual",
+) {
+  const contenedorFechas = document.getElementById(contenedorId);
+  if (!contenedorFechas) return;
+
+  contenedorFechas.innerHTML = "";
+
+  // En Tabla General no mostramos el desglose de fixture
+  if (idCat === "general") return;
+
+  const fechasDisputadas = obtenerFechasDisputadas(serie, idCat, torneo);
+
+  if (fechasDisputadas.length === 0) {
+    contenedorFechas.innerHTML =
+      "<p>No hay fechas disputadas en este torneo/categoría.</p>";
+    return;
+  }
+
+  const limiteApertura = obtenerLimiteApertura(serie);
+
+  fechasDisputadas.forEach((fecha) => {
+    const cardFecha = document.createElement("div");
+    cardFecha.className = "card-fecha";
+
+    let numMostrar = fecha.num;
+    if (torneo === "clausura" || fecha.num > limiteApertura) {
+      if (torneo === "clausura") {
+        numMostrar = fecha.num - limiteApertura;
+      }
+    }
+
+    // NUEVO: Calcular la suma de goles de todos los partidos de esta fecha
+    let totalGolesFecha = 0;
+    let partidosHTML = "";
+    
+    fecha.partidos.forEach((p) => {
+      const gl = p.gl !== null ? p.gl : "-";
+      const gv = p.gv !== null ? p.gv : "-";
+      
+      // Sumamos si los goles son números válidos
+      if (p.gl !== null && p.gv !== null) {
+        totalGolesFecha += p.gl + p.gv;
+      }
+
+      partidosHTML += `
+        <tr>
+          <td class="equipo-local">${p.local}</td>
+          <td class="resultado"><strong>${gl} - ${gv}</strong></td>
+          <td class="equipo-visitante">${p.visitante}</td>
+        </tr>
+      `;
+    });
+
+    const labelTorneoFijo = torneo === "clausura" ? " (Clausura)" : "";
+    
+    // NUEVO: Texto integrado en el summary con el total de goles de la fecha
+    const labelFecha = `Fecha ${numMostrar}${labelTorneoFijo} — ⚽ Goles de la fecha: ${totalGolesFecha} ▾`;
+
+    cardFecha.innerHTML = `
+      <details>
+        <summary>${labelFecha}</summary>
+        <table class="tabla-partidos">
+          <tbody>
+            ${partidosHTML}
+          </tbody>
+        </table>
+      </details>
+    `;
+
+    contenedorFechas.appendChild(cardFecha);
+  });
+}
+*/
+
+
+/**
  * Suma los goles de todos los partidos de una fecha específica en todas las categorías
  */
 function calcularGolesTotalesPorFecha(serie, numeroFecha, torneo = "anual") {
@@ -472,6 +559,44 @@ function calcularGolesTotalesPorFecha(serie, numeroFecha, torneo = "anual") {
   return golesTotalesFecha;
 }
 
+/**
+ * Renderiza las fechas mostrando el total global de goles de esa fecha (todas las categorías)
+ */
+/*
+function renderizarFechasGeneral(serie, contenedorId = "contenedor-fechas", torneo = "anual") {
+  const contenedorFechas = document.getElementById(contenedorId);
+  if (!contenedorFechas || !serie || !serie.categorias) return;
+
+  contenedorFechas.innerHTML = "";
+
+  // Tomamos las fechas de la primera categoría disponible como referencia de números de fecha
+  const primeraCat = Object.values(serie.categorias)[0];
+  if (!primeraCat || !primeraCat.fechas) return;
+
+  primeraCat.fechas.forEach(fRef => {
+    const numFecha = fRef.num;
+    
+    // Obtenemos el total global de goles para esta fecha sumando todas las categorías
+    const totalGolesGlobal = calcularGolesTotalesPorFecha(serie, numFecha, torneo);
+
+    const cardFecha = document.createElement("div");
+    cardFecha.className = "card-fecha-global";
+
+    const labelFecha = `Fecha ${numFecha} — ⚽ Goles Totales (Todas las categorías): ${totalGolesGlobal} ▾`;
+
+    cardFecha.innerHTML = `
+      <details>
+        <summary><strong>${labelFecha}</strong></summary>
+        <div class="detalle-fecha-info">
+          <p>Esta fecha acumuló <strong>${totalGolesGlobal} goles</strong> sumando las diferentes categorías de la serie.</p>
+        </div>
+      </details>
+    `;
+
+    contenedorFechas.appendChild(cardFecha);
+  });
+}
+*/
 /**
  * Separa los partidos reales de los descansos ("libre") de una fecha.
  * Un club libre se detecta de 3 formas (en este orden):
@@ -528,7 +653,9 @@ function inyectarEstilosNavFecha() {
 }
 
 // Arma la tarjeta de una fecha de una categoría (partidos, sede y libres)
-function construirCardFecha(serie, fechaObj, numMostrar, labelTorneoFijo) {
+function construirCardFecha(serie, fechaObj, numMostrar, labelTorneoFijo, opciones) {
+  // opciones.soloFixture: Tabla General (Acumulado): solo los cruces con "vs" (los resultados dependen de la categoría)
+  const soloFixture = !!(opciones && opciones.soloFixture);
   const cardFecha = document.createElement("div");
   cardFecha.className = "card-fecha";
 
@@ -536,10 +663,16 @@ function construirCardFecha(serie, fechaObj, numMostrar, labelTorneoFijo) {
   let partidosHTML = "";
   const { reales, libres } = obtenerPartidosYLibres(serie, fechaObj);
 
+  let hayResultados = false;
   reales.forEach((p) => {
-    const gl = p.gl !== null ? p.gl : "-";
-    const gv = p.gv !== null ? p.gv : "-";
-    if (p.gl !== null && p.gv !== null) {
+    const jugado = p.gl != null && p.gv != null;
+    const sinJugar = soloFixture || (p.gl == null && p.gv == null);
+    // sin resultado se muestra "vs" (fixture); con resultado, el marcador
+    const marcador = sinJugar
+      ? `<span style="color:#64748b;font-weight:500">vs</span>`
+      : `<strong>${p.gl != null ? p.gl : "-"} - ${p.gv != null ? p.gv : "-"}</strong>`;
+    if (jugado && !soloFixture) {
+      hayResultados = true;
       golesFechaCat += Number(p.gl) + Number(p.gv);
     }
     const imgLocal = obtenerEscudo(p.local);
@@ -550,7 +683,7 @@ function construirCardFecha(serie, fechaObj, numMostrar, labelTorneoFijo) {
           <span>${p.local}</span>
           <img src="${imgLocal}" alt="${p.local}" class="escudo-equipo" />
         </td>
-        <td class="resultado"><strong>${gl} : ${gv}</strong></td>
+        <td class="resultado">${marcador}</td>
         <td class="equipo-visitante">
           <img src="${imgVisitante}" alt="${p.visitante}" class="escudo-equipo" />
           <span>${p.visitante}</span>
@@ -559,7 +692,16 @@ function construirCardFecha(serie, fechaObj, numMostrar, labelTorneoFijo) {
     `;
   });
 
-  const labelFecha = `Fecha ${numMostrar}${labelTorneoFijo} — ⚽ Goles: ${golesFechaCat} ▾`;
+  // una fecha sin resultados es solo fixture: no tiene sentido decir "Goles: 0"
+  const labelFecha = hayResultados
+    ? `Fecha ${numMostrar}${labelTorneoFijo} — ⚽ Goles: ${golesFechaCat} ▾`
+    : `Fecha ${numMostrar}${labelTorneoFijo} — 📅 Fixture ▾`;
+
+  // en la Tabla General se aclara cuántos goles hubo en la fecha entre todas las categorías
+  const golesGeneralHTML =
+    soloFixture && opciones.golesTotales > 0
+      ? `<p style="margin:0.6rem 0 0;text-align:center;font-size:0.85rem;color:#475569">⚽ Goles de la fecha sumando todas las categorías: <strong>${opciones.golesTotales}</strong></p>`
+      : "";
 
   const libreHTML = libres.length
     ? `<div class="libre-fecha">💤 Libre: ${libres
@@ -584,6 +726,7 @@ function construirCardFecha(serie, fechaObj, numMostrar, labelTorneoFijo) {
         <tbody>${partidosHTML}</tbody>
       </table>
       ${libreHTML}
+      ${golesGeneralHTML}
     </details>
   `;
   return cardFecha;
@@ -607,44 +750,59 @@ function renderizarFechas(serie, idCat, contenedorId = "contenedor-fechas", torn
     return true;
   });
 
-  // Tabla General (Acumulado): una tarjeta por fecha con los goles totales (se conserva como estaba)
-  if (idCat === "general") {
-    visibles.forEach((fRef) => {
-      const numMostrar = torneo === "clausura" ? fRef.num - limiteApertura : fRef.num;
-      let golesTotalesGlobal = 0;
-      Object.values(serie.categorias).forEach((catData) => {
-        if (!catData.fechas) return;
-        const fechaCat = catData.fechas.find((f) => f.num === fRef.num);
-        if (fechaCat && fechaCat.partidos) {
-          fechaCat.partidos.forEach((p) => {
-            if (p.gl !== null && p.gv !== null) golesTotalesGlobal += Number(p.gl) + Number(p.gv);
-          });
-        }
-      });
-      const card = document.createElement("div");
-      card.className = "card-fecha";
-      card.innerHTML = `
-        <details>
-          <summary>Fecha ${numMostrar}${labelTorneoFijo} — ⚽ Goles Totales (Todas las categorías): ${golesTotalesGlobal} ▾</summary>
-          <div class="detalle-general-info" style="padding: 10px; font-size: 0.9rem; color: #334155;">
-            <p>Total de goles convertidos en la fecha ${numMostrar} sumando todas las categorías: <strong>${golesTotalesGlobal}</strong></p>
-          </div>
-        </details>
-      `;
-      contenedorFechas.appendChild(card);
-    });
-    return;
-  }
+  // Categoría específica: una fecha por vez.
+  // Tabla General (Acumulado): el mismo navegador, pero solo con el fixture ("vs"): los cruces son los de la
+  // primera categoría y los goles de la fecha se suman entre todas.
+  const esGeneral = idCat === "general";
+  const catData = esGeneral ? null : serie.categorias.find((c) => c.id === idCat);
 
-  // Categoría específica: una fecha por vez
-  const catData = serie.categorias.find((c) => c.id === idCat);
+  // Fixture de una fecha para la Tabla General: junta los cruces de todas las categorías (sin repetir),
+  // así no falta ninguno aunque en alguna categoría el fixture esté incompleto.
+  const fixtureGeneral = (num) => {
+    const vistos = new Set();
+    const partidos = [];
+    let base = null;
+    Object.values(serie.categorias).forEach((c) => {
+      const f = (c.fechas || []).find((x) => x.num === num);
+      if (!f || !f.partidos) return;
+      if (!base) base = f;
+      f.partidos.forEach((p) => {
+        const clave = [p.local, p.visitante].sort().join("|");
+        if (vistos.has(clave)) return;
+        vistos.add(clave);
+        partidos.push({ local: p.local, visitante: p.visitante, gl: null, gv: null });
+      });
+    });
+    if (!base) return null;
+    const out = { num: num, partidos: partidos };
+    if (base.sede) out.sede = base.sede;
+    if (base.libre) out.libre = base.libre;
+    return out;
+  };
+
   const items = visibles
-    .map((fRef) => ({ num: fRef.num, fechaObj: catData && catData.fechas ? catData.fechas.find((f) => f.num === fRef.num) : null }))
+    .map((fRef) => ({
+      num: fRef.num,
+      fechaObj: esGeneral ? fixtureGeneral(fRef.num) : catData && catData.fechas ? catData.fechas.find((f) => f.num === fRef.num) : null,
+    }))
     .filter((it) => it.fechaObj && it.fechaObj.partidos);
   if (!items.length) return;
 
+  const jugado = (f) => obtenerPartidosYLibres(serie, f).reales.some((p) => p.gl != null && p.gv != null);
   const tieneRes = (it) =>
-    obtenerPartidosYLibres(serie, it.fechaObj).reales.some((p) => p.gl != null && p.gv != null);
+    esGeneral
+      ? Object.values(serie.categorias).some((c) => (c.fechas || []).some((f) => f.num === it.num && jugado(f)))
+      : jugado(it.fechaObj);
+  const golesTotalesFecha = (num) => {
+    let total = 0;
+    Object.values(serie.categorias).forEach((c) => {
+      const f = (c.fechas || []).find((x) => x.num === num);
+      (f && f.partidos ? f.partidos : []).forEach((p) => {
+        if (p.gl != null && p.gv != null) total += Number(p.gl) + Number(p.gv);
+      });
+    });
+    return total;
+  };
   const clave = [contenedorId, serie.id, idCat, torneo].join("|");
 
   let idx = items.findIndex((it) => it.num === FECHA_ELEGIDA[clave]);
@@ -682,7 +840,15 @@ function renderizarFechas(serie, idCat, contenedorId = "contenedor-fechas", torn
   nav.querySelector("select").addEventListener("change", (e) => ir(Number(e.target.value)));
 
   contenedorFechas.appendChild(nav);
-  contenedorFechas.appendChild(construirCardFecha(serie, items[idx].fechaObj, numVisible(items[idx]), labelTorneoFijo));
+  contenedorFechas.appendChild(
+    construirCardFecha(
+      serie,
+      items[idx].fechaObj,
+      numVisible(items[idx]),
+      labelTorneoFijo,
+      esGeneral ? { soloFixture: true, golesTotales: golesTotalesFecha(items[idx].num) } : undefined
+    )
+  );
 }
 
 
@@ -720,8 +886,10 @@ function renderizarTablaEnHTML(tbodyElement, datosTabla) {
 // Una serie con tipo: "llave" lleva rondas: [{ nombre, partidos: [{ id, local, visitante, gl, gv, pl, pv, fecha, sede }] }].
 // local / visitante pueden ser:
 //   "Club"                                  -> un club
+//   { seed: 1, club: "Zorzal" }             -> el clasificado nº 1 del cuadro oficial (club opcional; si falta, se calcula de los grupos)
 //   { ganador: "C1" }  / { perdedor: "S1" } -> el ganador (o perdedor) del partido con ese id
-//   { puesto: 1, serie: "2020-serie-1" }    -> el 1° (2°, 3°...) de un grupo, se completa solo cuando el grupo termina
+//   { puesto: 1, serie: "2020-serie-1" }    -> el 1° (2°, 3°...) de un grupo; se completa solo cuando el grupo termina
+//                                              (serie: id, número o "Serie 5"; si ponés un club, se toma ese club)
 // pl / pv = penales (solo si hubo empate). Opcional en cualquier lado: texto: "Ganador C1".
 // Opcionales por partido: fecha ("4/7/24"), sede ("Club"), titulo ("Tercer puesto").
 // (Este bloque es igual en app.js y en generador.html.)
@@ -733,18 +901,83 @@ function llaveGanador(p) {
   return null;
 }
 
+function llaveNorm(t) {
+  return String(t == null ? "" : t)
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase().trim().replace(/^el\s+/, "").replace(/[^a-z0-9]/g, "");
+}
+
+function llaveGruposDe(liga, catId) {
+  return (liga.series || []).filter(
+    (s) => s && s.tipo !== "llave" && s.clubes && String(s.categoria != null ? s.categoria : ((s.categorias || [])[0] || {}).id) === catId
+  );
+}
+
+// Busca el grupo al que apunta { puesto, serie }. "serie" puede ser el id ("2020-serie-5"), el número (5)
+// o el nombre ("Serie 5"). Solo busca entre los grupos de la misma categoría.
+function llaveBuscarGrupo(liga, catId, ref) {
+  const r = llaveNorm(ref);
+  const grupos = llaveGruposDe(liga, catId);
+  return (
+    grupos.find((s) => s.id === ref) ||
+    grupos.find((s) => llaveNorm(s.id) === r) ||
+    grupos.find((s) => llaveNorm(s.nombre) === r || llaveNorm(s.nombre) === "serie" + r) ||
+    null
+  );
+}
+
+// Si en "serie" se escribió el nombre de un club ("El Zorzal", "Celtic Jrs"), se toma ese club tal cual
+// (con su escudo) y el puesto queda como etiqueta. Devuelve el nombre exacto con que está cargado el club.
+function llaveBuscarClub(liga, catId, ref) {
+  const r = llaveNorm(ref);
+  for (const g of llaveGruposDe(liga, catId)) {
+    const c = g.clubes.find((x) => llaveNorm(x) === r);
+    if (c) return c;
+  }
+  return null;
+}
+
+// Un grupo está terminado cuando se jugaron TODOS sus partidos (todos contra todos: n*(n-1)/2, por vueltas).
+// Si el formato es otro, se fuerza con cerrada: true en la serie.
 function llaveGrupoCompleto(serieGrupo, catId) {
+  if (serieGrupo.cerrada === true) return true;
   const cat = (serieGrupo.categorias || []).find((c) => c.id === catId);
   if (!cat) return false;
-  let hay = false;
+  const n = (serieGrupo.clubes || []).length;
+  const esperados = ((n * (n - 1)) / 2) * (serieGrupo.vueltas || 1);
+  let jugados = 0;
   for (const f of cat.fechas || []) {
     for (const p of f.partidos || []) {
       if (!p.local || !p.visitante || p.local === "Fecha Libre" || p.visitante === "Fecha Libre") continue;
-      hay = true;
-      if (p.gl == null || p.gv == null) return false;
+      if (p.gl == null || p.gv == null) return false; // hay un partido sin resultado
+      jugados++;
     }
   }
-  return hay;
+  return esperados > 0 && jugados >= esperados;
+}
+
+// Siembra: el cuadro oficial numera a los 16 clasificados. Los 7 primeros de grupo van del 1 al 7, los 7 segundos
+// del 8 al 14 y los mejores terceros siguen (15, 16). Se calcula sola cuando TODOS los grupos de la categoría
+// terminaron. Se ordena por puntos, diferencia de gol y goles a favor (siembra: { porPartido: true } usa promedios
+// por partido, útil si los grupos no juegan la misma cantidad de partidos).
+function llaveSiembra(liga, catId, opciones) {
+  const grupos = llaveGruposDe(liga, catId);
+  if (!grupos.length || !grupos.every((g) => llaveGrupoCompleto(g, catId))) return null;
+  const pp = !!(opciones && opciones.porPartido);
+  const val = (r, k) => (pp && r.pj ? r[k] / r.pj : r[k]);
+  const cmp = (a, b) =>
+    val(b.r, "pts") - val(a.r, "pts") || val(b.r, "dg") - val(a.r, "dg") || val(b.r, "gf") - val(a.r, "gf") || a.r.nombre.localeCompare(b.r.nombre);
+  const tablas = grupos.map((g) => ({ g, t: calcularTabla(g, catId, liga.puntosPG, "anual") }));
+  const out = {};
+  let n = 1;
+  [0, 1, 2].forEach((pos) => {
+    tablas
+      .filter(({ t }) => t[pos])
+      .map(({ g, t }) => ({ g, r: t[pos] }))
+      .sort(cmp)
+      .forEach((x) => { out[n++] = { nombre: x.r.nombre, grupo: x.g.nombre, puesto: pos + 1 }; });
+  });
+  return out;
 }
 
 function resolverLlave(serie, liga) {
@@ -752,9 +985,25 @@ function resolverLlave(serie, liga) {
   const porId = {};
   (serie.rondas || []).forEach((r) => (r.partidos || []).forEach((p) => { if (p.id) porId[p.id] = p; }));
   const memo = {};
+  const avisos = [];
+  let siembraMemo;
+  const siembra = () => (siembraMemo !== undefined ? siembraMemo : (siembraMemo = llaveSiembra(liga, catId, serie.siembra)));
 
   function lado(v) {
     if (typeof v === "string") return { nombre: v, ok: true };
+    if (v && v.seed != null) {
+      // { seed: 1, club: "Zorzal" }: el club del cuadro oficial (si lo cargaste, manda) o el que da la siembra
+      const calc = siembra() && siembra()[v.seed];
+      if (v.club) {
+        const club = llaveBuscarClub(liga, catId, v.club) || v.club;
+        if (calc && llaveNorm(calc.nombre) !== llaveNorm(club)) {
+          avisos.push("Siembra " + v.seed + ": las tablas dan " + calc.nombre + " (" + calc.puesto + "° de " + calc.grupo + ") y el cuadro dice " + club);
+        }
+        return { nombre: club, ok: true, etiqueta: String(v.seed) };
+      }
+      if (calc) return { nombre: calc.nombre, ok: true, etiqueta: String(v.seed) };
+      return { nombre: v.texto || "Clasificado " + v.seed, ok: false };
+    }
     if (v && (v.ganador || v.perdedor)) {
       const ref = v.ganador || v.perdedor;
       const src = porId[ref] ? partido(porId[ref]) : null;
@@ -764,13 +1013,18 @@ function resolverLlave(serie, liga) {
       }
       return { nombre: v.texto || (v.ganador ? "Ganador " : "Perdedor ") + ref, ok: false, de: v.ganador ? ref : null };
     }
-    if (v && v.puesto && v.serie) {
-      const g = (liga.series || []).find((s) => s && s.id === v.serie);
-      if (g && g.clubes && llaveGrupoCompleto(g, catId)) {
-        const t = calcularTabla(g, catId, liga.puntosPG, "anual");
-        if (t[v.puesto - 1]) return { nombre: t[v.puesto - 1].nombre, ok: true };
+    if (v && v.puesto && v.serie != null) {
+      const g = llaveBuscarGrupo(liga, catId, v.serie);
+      if (g) {
+        if (llaveGrupoCompleto(g, catId)) {
+          const t = calcularTabla(g, catId, liga.puntosPG, "anual");
+          if (t[v.puesto - 1]) return { nombre: t[v.puesto - 1].nombre, ok: true };
+        }
+        return { nombre: v.texto || v.puesto + "° " + g.nombre, ok: false };
       }
-      return { nombre: v.texto || v.puesto + "° " + (g ? g.nombre : v.serie), ok: false };
+      const club = llaveBuscarClub(liga, catId, v.serie);
+      if (club) return { nombre: club, ok: true, etiqueta: v.puesto + "°" };
+      return { nombre: v.texto || v.puesto + "° " + v.serie, ok: false };
     }
     return { nombre: v ? String(v) : "A definir", ok: false };
   }
@@ -787,6 +1041,7 @@ function resolverLlave(serie, liga) {
 
   return {
     catId: catId,
+    avisos: avisos,
     rondas: (serie.rondas || []).map((r) => ({ nombre: r.nombre, partidos: (r.partidos || []).map(partido) })),
   };
 }
@@ -826,29 +1081,37 @@ function obtenerContenedorLlave(crear) {
     const ref = document.querySelector(".contenedor-tabla");
     if (ref && ref.parentNode) ref.parentNode.insertBefore(c, ref);
     else document.body.appendChild(c);
-    if (!document.getElementById("llave-estilos")) {
-      const st = document.createElement("style");
-      st.id = "llave-estilos";
-      st.textContent = `
-        #contenedor-llave { margin: 1rem 0 2rem; }
-        .llave-scroll { overflow-x: auto; padding-bottom: 12px; }
-        .llave-lienzo { position: relative; margin: 0 auto; }
-        .llave-titulo { position: absolute; top: 0; text-align: center; font-weight: 600; font-size: .95rem; color: #334155; }
-        .llave-partido { position: absolute; box-sizing: border-box; background: #f1f3f4; border-radius: 12px; padding: 8px 12px; font-size: .9rem; }
-        .llave-cab { display: flex; justify-content: space-between; align-items: center; font-size: .75rem; color: #5f6368; height: 18px; margin-bottom: 2px; }
-        .llave-estado { background: #e2e5e9; border-radius: 999px; padding: 0 8px; }
-        .llave-sede { font-size: .72rem; color: #5f6368; height: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-        .llave-eq { display: flex; align-items: center; gap: 8px; height: 28px; color: #6b7280; }
-        .llave-eq.gana { color: #111827; font-weight: 700; }
-        .llave-eq.pend .llave-nom { font-style: italic; }
-        .llave-eq img { width: 22px; height: 22px; object-fit: contain; flex: none; }
-        .llave-nom { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-        .llave-gol small { font-weight: 400; }
-        .llave-svg { position: absolute; left: 0; top: 0; pointer-events: none; }
-        .llave-vacia { text-align: center; color: #64748b; padding: 1.5rem 0; }
-      `;
-      document.head.appendChild(st);
-    }
+  }
+  if (c && !document.getElementById("llave-estilos")) {
+    const st = document.createElement("style");
+    st.id = "llave-estilos";
+    // colores del sitio: azul #0d47a1 / azul oscuro #1e3a8a, bordes #e2e8f0, texto #334155
+    st.textContent = `
+      #contenedor-llave { margin: 1rem 0 2rem; background: #fff; padding: 20px 16px 12px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+      .llave-campeon { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 auto 18px; max-width: 420px; padding: 10px 18px; border-radius: 999px; background: linear-gradient(90deg, #fde68a, #fbbf24); border: 2px solid #f59e0b; color: #1e3a8a; font-size: 1.05rem; box-shadow: 0 3px 8px rgba(245,158,11,.35); }
+      .llave-campeon img { width: 30px; height: 30px; object-fit: contain; }
+      .llave-scroll { overflow-x: auto; padding-bottom: 12px; }
+      .llave-lienzo { position: relative; margin: 0 auto; }
+      .llave-titulo { position: absolute; top: 0; text-align: center; }
+      .llave-titulo span { display: inline-block; background: #1e3a8a; color: #fff; font-weight: 700; font-size: .85rem; padding: 5px 16px; border-radius: 999px; }
+      .llave-partido { position: absolute; box-sizing: border-box; background: #fff; border-radius: 8px; border-top: 4px solid #1e3a8a; box-shadow: 0 4px 6px rgba(0,0,0,.08); padding: 5px 8px 6px; font-size: .9rem; }
+      .llave-partido.final { border-top-color: #f59e0b; background: #fffdf5; }
+      .llave-partido.tercero { border-top-color: #94a3b8; }
+      .llave-cab { display: flex; justify-content: space-between; align-items: center; font-size: .75rem; color: #64748b; height: 18px; margin-bottom: 2px; padding: 0 4px; }
+      .llave-estado { background: #0d47a1; color: #fff; border-radius: 999px; padding: 0 8px; font-size: .68rem; }
+      .llave-sede { font-size: .72rem; color: #64748b; height: 16px; padding: 0 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .llave-eq { display: flex; align-items: center; gap: 8px; height: 28px; padding: 0 6px; border-radius: 6px; color: #64748b; }
+      .llave-eq.gana { color: #0f172a; font-weight: 700; background: #e8f0fe; }
+      .llave-partido.final .llave-eq.gana { background: #fde68a; }
+      .llave-eq.pend .llave-nom { font-style: italic; }
+      .llave-eq img, .llave-eq svg { width: 22px; height: 22px; object-fit: contain; flex: none; }
+      .llave-nom { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .llave-pos { display: inline-block; min-width: 18px; text-align: center; background: #e2e8f0; color: #1e3a8a; border-radius: 4px; padding: 0 4px; font-weight: 700; font-size: .7rem; margin-right: 4px; line-height: 1.5; }
+      .llave-gol small { font-weight: 400; }
+      .llave-svg { position: absolute; left: 0; top: 0; pointer-events: none; }
+      .llave-vacia { text-align: center; color: #64748b; padding: 1.5rem 0; }
+    `;
+    document.head.appendChild(st);
   }
   return c;
 }
@@ -876,37 +1139,47 @@ function renderizarLlave(serie, liga) {
     return;
   }
   const res = resolverLlave(serie, liga);
+  res.avisos.forEach((a) => console.warn("[Llave] " + a));
   const hayCancha = res.rondas.some((r) => r.partidos.some((m) => m.sede));
-  const o = { CW: 250, GX: 56, GY: 16, HEAD: 36, H: hayCancha ? 112 : 94 };
+  const o = { CW: 250, GX: 56, GY: 16, HEAD: 40, H: hayCancha ? 112 : 94 };
   const L = layoutLlave(res, o);
+  const ultima = res.rondas.length - 1;
   const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const escudoVacio = '<svg viewBox="0 0 24 26" aria-hidden="true"><path d="M12 1l9 3.2v7.3c0 5.6-3.8 10.2-9 12.5-5.2-2.3-9-6.9-9-12.5V4.2L12 1z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.6"/></svg>';
+
+  // Campeón: el ganador de la final (último partido sin título, como "Tercer puesto")
+  const final = (res.rondas[ultima].partidos || []).find((m) => !m.titulo) || null;
+  const campeon = final && final.ganador && final[final.ganador].ok ? final[final.ganador].nombre : null;
 
   let html = "";
   res.rondas.forEach((r, ri) => {
-    html += `<div class="llave-titulo" style="left:${ri * (o.CW + o.GX)}px;width:${o.CW}px">${esc(r.nombre || "")}</div>`;
+    html += `<div class="llave-titulo" style="left:${ri * (o.CW + o.GX)}px;width:${o.CW}px"><span>${esc(r.nombre || "")}</span></div>`;
   });
 
-  const fila = (m, lado) => {
+  const fila = (m, lado, esFinal) => {
     const l = m[lado];
     const gano = m.ganador === lado;
     const clases = "llave-eq" + (gano ? " gana" : "") + (l.ok ? "" : " pend");
-    const img = l.ok ? `<img src="${obtenerEscudo(l.nombre)}" alt="" onerror="this.style.visibility='hidden'" />` : `<span style="width:22px;flex:none"></span>`;
+    const img = l.ok ? `<img src="${obtenerEscudo(l.nombre)}" alt="" onerror="this.style.visibility='hidden'" />` : escudoVacio;
     const g = lado === "local" ? m.gl : m.gv;
     const pen = lado === "local" ? m.pl : m.pv;
     const hayPen = m.pl != null && m.pv != null;
     const goles = g == null ? "" : `${g}${hayPen && pen != null ? ` <small>(${pen})</small>` : ""}`;
-    return `<div class="${clases}">${img}<span class="llave-nom">${esc(l.nombre)}</span><span class="llave-gol">${goles}</span></div>`;
+    const pos = l.etiqueta ? `<span class="llave-pos">${esc(l.etiqueta)}</span> ` : "";
+    return `<div class="${clases}">${img}<span class="llave-nom">${esFinal && gano ? "🏆 " : ""}${pos}${esc(l.nombre)}</span><span class="llave-gol">${goles}</span></div>`;
   };
 
-  res.rondas.forEach((r) => {
+  res.rondas.forEach((r, ri) => {
     r.partidos.forEach((m) => {
       const fin = m.gl != null && m.gv != null;
       const conPen = fin && m.pl != null && m.pv != null;
       const estado = fin ? (conPen ? "Fin (P)" : "Fin") : "";
-      html += `<div class="llave-partido" style="left:${m.x}px;top:${m.y}px;width:${o.CW}px;height:${o.H}px">
+      const esFinal = ri === ultima && !m.titulo;
+      const clase = "llave-partido" + (esFinal ? " final" : "") + (/tercer/i.test(m.titulo || "") ? " tercero" : "");
+      html += `<div class="${clase}" style="left:${m.x}px;top:${m.y}px;width:${o.CW}px;height:${o.H}px">
         <div class="llave-cab"><span>${m.titulo ? `<strong>${esc(m.titulo)}</strong>` : ""}${m.titulo && m.fecha ? " · " : ""}${esc(m.fecha || "")}</span>${estado ? `<span class="llave-estado">${estado}</span>` : ""}</div>
         ${hayCancha ? `<div class="llave-sede">${m.sede ? "📍 Sede: " + esc(m.sede) : ""}</div>` : ""}
-        ${fila(m, "local")}${fila(m, "visitante")}
+        ${fila(m, "local", esFinal)}${fila(m, "visitante", esFinal)}
       </div>`;
     });
   });
@@ -920,12 +1193,16 @@ function renderizarLlave(serie, liga) {
         const src = ref && L.pos[ref];
         if (!src) return;
         const x1 = src.x + o.CW, y1 = src.y + o.H / 2, x2 = m.x, y2 = m.y + o.H / 2, xm = x1 + o.GX / 2;
-        paths += `<path d="M${x1} ${y1} H${xm} V${y2} H${x2}" fill="none" stroke="#9aa0a6" stroke-width="1.5" />`;
+        paths += `<path d="M${x1} ${y1} H${xm} V${y2} H${x2}" fill="none" stroke="#8fa3d1" stroke-width="2" />`;
       });
     });
   });
 
-  cont.innerHTML = `<div class="llave-scroll"><div class="llave-lienzo" style="width:${L.ancho}px;height:${L.alto}px">
+  const banner = campeon
+    ? `<div class="llave-campeon">🏆 <span>Campeón${res.catId ? " " + esc(res.catId) : ""}:</span> <img src="${obtenerEscudo(campeon)}" alt="" onerror="this.style.display='none'" /> <strong>${esc(campeon)}</strong></div>`
+    : "";
+
+  cont.innerHTML = `${banner}<div class="llave-scroll"><div class="llave-lienzo" style="width:${L.ancho}px;height:${L.alto}px">
     <svg class="llave-svg" width="${L.ancho}" height="${L.alto}">${paths}</svg>${html}</div></div>`;
 }
 
@@ -1009,12 +1286,7 @@ function actualizarVista() {
         divFechaAct.innerHTML = ""; // Si alguna liga no tiene fecha, queda vacío
       }
     }
-    if (idCat !== "general") {
-      renderizarFechas(serie, idCat, "contenedor-fechas", torneoActual);
-    } else {
-      const contenedorFechas = document.getElementById("contenedor-fechas");
-      if (contenedorFechas) contenedorFechas.innerHTML = "";
-    }
+    renderizarFechas(serie, idCat, "contenedor-fechas", torneoActual);
   }
 
   // 2. Caso de tablas separadas simultáneamente en el HTML
@@ -1024,12 +1296,7 @@ function actualizarVista() {
       tbodyApertura,
       calcularTabla(serie, idCat, liga.puntosPG, "apertura"),
     );
-    if (idCat !== "general") {
-      renderizarFechas(serie, idCat, "contenedor-fechas-apertura", "apertura");
-    } else {
-      const cont = document.getElementById("contenedor-fechas-apertura");
-      if (cont) cont.innerHTML = "";
-    }
+    renderizarFechas(serie, idCat, "contenedor-fechas-apertura", "apertura");
   }
 
   const tbodyClausura = document.getElementById("body-tabla-clausura");
@@ -1038,12 +1305,7 @@ function actualizarVista() {
       tbodyClausura,
       calcularTabla(serie, idCat, liga.puntosPG, "clausura"),
     );
-    if (idCat !== "general") {
-      renderizarFechas(serie, idCat, "contenedor-fechas-clausura", "clausura");
-    } else {
-      const cont = document.getElementById("contenedor-fechas-clausura");
-      if (cont) cont.innerHTML = "";
-    }
+    renderizarFechas(serie, idCat, "contenedor-fechas-clausura", "clausura");
   }
 
   const tbodyAnual = document.getElementById("body-tabla-anual");

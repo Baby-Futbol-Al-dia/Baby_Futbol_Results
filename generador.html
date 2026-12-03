@@ -593,8 +593,10 @@
   // Una serie con tipo: "llave" lleva rondas: [{ nombre, partidos: [{ id, local, visitante, gl, gv, pl, pv, fecha, sede }] }].
   // local / visitante pueden ser:
   //   "Club"                                  -> un club
+  //   { seed: 1, club: "Zorzal" }             -> el clasificado nº 1 del cuadro oficial (club opcional; si falta, se calcula de los grupos)
   //   { ganador: "C1" }  / { perdedor: "S1" } -> el ganador (o perdedor) del partido con ese id
-  //   { puesto: 1, serie: "2020-serie-1" }    -> el 1° (2°, 3°...) de un grupo, se completa solo cuando el grupo termina
+  //   { puesto: 1, serie: "2020-serie-1" }    -> el 1° (2°, 3°...) de un grupo; se completa solo cuando el grupo termina
+  //                                              (serie: id, número o "Serie 5"; si ponés un club, se toma ese club)
   // pl / pv = penales (solo si hubo empate). Opcional en cualquier lado: texto: "Ganador C1".
   // Opcionales por partido: fecha ("4/7/24"), sede ("Club"), titulo ("Tercer puesto").
   // (Este bloque es igual en app.js y en generador.html.)
@@ -606,18 +608,83 @@
     return null;
   }
 
+  function llaveNorm(t) {
+    return String(t == null ? "" : t)
+      .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase().trim().replace(/^el\s+/, "").replace(/[^a-z0-9]/g, "");
+  }
+
+  function llaveGruposDe(liga, catId) {
+    return (liga.series || []).filter(
+      (s) => s && s.tipo !== "llave" && s.clubes && String(s.categoria != null ? s.categoria : ((s.categorias || [])[0] || {}).id) === catId
+    );
+  }
+
+  // Busca el grupo al que apunta { puesto, serie }. "serie" puede ser el id ("2020-serie-5"), el número (5)
+  // o el nombre ("Serie 5"). Solo busca entre los grupos de la misma categoría.
+  function llaveBuscarGrupo(liga, catId, ref) {
+    const r = llaveNorm(ref);
+    const grupos = llaveGruposDe(liga, catId);
+    return (
+      grupos.find((s) => s.id === ref) ||
+      grupos.find((s) => llaveNorm(s.id) === r) ||
+      grupos.find((s) => llaveNorm(s.nombre) === r || llaveNorm(s.nombre) === "serie" + r) ||
+      null
+    );
+  }
+
+  // Si en "serie" se escribió el nombre de un club ("El Zorzal", "Celtic Jrs"), se toma ese club tal cual
+  // (con su escudo) y el puesto queda como etiqueta. Devuelve el nombre exacto con que está cargado el club.
+  function llaveBuscarClub(liga, catId, ref) {
+    const r = llaveNorm(ref);
+    for (const g of llaveGruposDe(liga, catId)) {
+      const c = g.clubes.find((x) => llaveNorm(x) === r);
+      if (c) return c;
+    }
+    return null;
+  }
+
+  // Un grupo está terminado cuando se jugaron TODOS sus partidos (todos contra todos: n*(n-1)/2, por vueltas).
+  // Si el formato es otro, se fuerza con cerrada: true en la serie.
   function llaveGrupoCompleto(serieGrupo, catId) {
+    if (serieGrupo.cerrada === true) return true;
     const cat = (serieGrupo.categorias || []).find((c) => c.id === catId);
     if (!cat) return false;
-    let hay = false;
+    const n = (serieGrupo.clubes || []).length;
+    const esperados = ((n * (n - 1)) / 2) * (serieGrupo.vueltas || 1);
+    let jugados = 0;
     for (const f of cat.fechas || []) {
       for (const p of f.partidos || []) {
         if (!p.local || !p.visitante || p.local === "Fecha Libre" || p.visitante === "Fecha Libre") continue;
-        hay = true;
-        if (p.gl == null || p.gv == null) return false;
+        if (p.gl == null || p.gv == null) return false; // hay un partido sin resultado
+        jugados++;
       }
     }
-    return hay;
+    return esperados > 0 && jugados >= esperados;
+  }
+
+  // Siembra: el cuadro oficial numera a los 16 clasificados. Los 7 primeros de grupo van del 1 al 7, los 7 segundos
+  // del 8 al 14 y los mejores terceros siguen (15, 16). Se calcula sola cuando TODOS los grupos de la categoría
+  // terminaron. Se ordena por puntos, diferencia de gol y goles a favor (siembra: { porPartido: true } usa promedios
+  // por partido, útil si los grupos no juegan la misma cantidad de partidos).
+  function llaveSiembra(liga, catId, opciones) {
+    const grupos = llaveGruposDe(liga, catId);
+    if (!grupos.length || !grupos.every((g) => llaveGrupoCompleto(g, catId))) return null;
+    const pp = !!(opciones && opciones.porPartido);
+    const val = (r, k) => (pp && r.pj ? r[k] / r.pj : r[k]);
+    const cmp = (a, b) =>
+      val(b.r, "pts") - val(a.r, "pts") || val(b.r, "dg") - val(a.r, "dg") || val(b.r, "gf") - val(a.r, "gf") || a.r.nombre.localeCompare(b.r.nombre);
+    const tablas = grupos.map((g) => ({ g, t: calcularTabla(g, catId, liga.puntosPG, "anual") }));
+    const out = {};
+    let n = 1;
+    [0, 1, 2].forEach((pos) => {
+      tablas
+        .filter(({ t }) => t[pos])
+        .map(({ g, t }) => ({ g, r: t[pos] }))
+        .sort(cmp)
+        .forEach((x) => { out[n++] = { nombre: x.r.nombre, grupo: x.g.nombre, puesto: pos + 1 }; });
+    });
+    return out;
   }
 
   function resolverLlave(serie, liga) {
@@ -625,9 +692,25 @@
     const porId = {};
     (serie.rondas || []).forEach((r) => (r.partidos || []).forEach((p) => { if (p.id) porId[p.id] = p; }));
     const memo = {};
+    const avisos = [];
+    let siembraMemo;
+    const siembra = () => (siembraMemo !== undefined ? siembraMemo : (siembraMemo = llaveSiembra(liga, catId, serie.siembra)));
 
     function lado(v) {
       if (typeof v === "string") return { nombre: v, ok: true };
+      if (v && v.seed != null) {
+        // { seed: 1, club: "Zorzal" }: el club del cuadro oficial (si lo cargaste, manda) o el que da la siembra
+        const calc = siembra() && siembra()[v.seed];
+        if (v.club) {
+          const club = llaveBuscarClub(liga, catId, v.club) || v.club;
+          if (calc && llaveNorm(calc.nombre) !== llaveNorm(club)) {
+            avisos.push("Siembra " + v.seed + ": las tablas dan " + calc.nombre + " (" + calc.puesto + "° de " + calc.grupo + ") y el cuadro dice " + club);
+          }
+          return { nombre: club, ok: true, etiqueta: String(v.seed) };
+        }
+        if (calc) return { nombre: calc.nombre, ok: true, etiqueta: String(v.seed) };
+        return { nombre: v.texto || "Clasificado " + v.seed, ok: false };
+      }
       if (v && (v.ganador || v.perdedor)) {
         const ref = v.ganador || v.perdedor;
         const src = porId[ref] ? partido(porId[ref]) : null;
@@ -637,13 +720,18 @@
         }
         return { nombre: v.texto || (v.ganador ? "Ganador " : "Perdedor ") + ref, ok: false, de: v.ganador ? ref : null };
       }
-      if (v && v.puesto && v.serie) {
-        const g = (liga.series || []).find((s) => s && s.id === v.serie);
-        if (g && g.clubes && llaveGrupoCompleto(g, catId)) {
-          const t = calcularTabla(g, catId, liga.puntosPG, "anual");
-          if (t[v.puesto - 1]) return { nombre: t[v.puesto - 1].nombre, ok: true };
+      if (v && v.puesto && v.serie != null) {
+        const g = llaveBuscarGrupo(liga, catId, v.serie);
+        if (g) {
+          if (llaveGrupoCompleto(g, catId)) {
+            const t = calcularTabla(g, catId, liga.puntosPG, "anual");
+            if (t[v.puesto - 1]) return { nombre: t[v.puesto - 1].nombre, ok: true };
+          }
+          return { nombre: v.texto || v.puesto + "° " + g.nombre, ok: false };
         }
-        return { nombre: v.texto || v.puesto + "° " + (g ? g.nombre : v.serie), ok: false };
+        const club = llaveBuscarClub(liga, catId, v.serie);
+        if (club) return { nombre: club, ok: true, etiqueta: v.puesto + "°" };
+        return { nombre: v.texto || v.puesto + "° " + v.serie, ok: false };
       }
       return { nombre: v ? String(v) : "A definir", ok: false };
     }
@@ -660,6 +748,7 @@
 
     return {
       catId: catId,
+      avisos: avisos,
       rondas: (serie.rondas || []).map((r) => ({ nombre: r.nombre, partidos: (r.partidos || []).map(partido) })),
     };
   }
@@ -691,11 +780,21 @@
   }
 
 
-
   // ---------------- Fase final (llave) ----------------
+  // escudo gris para los lugares que todavía no se definieron
+  function escudoVacio(ctx, x, y, w) {
+    var h = w * 1.08;
+    ctx.save(); ctx.translate(x, y);
+    ctx.beginPath(); ctx.moveTo(w / 2, 0); ctx.lineTo(w, h * 0.13); ctx.lineTo(w, h * 0.5);
+    ctx.quadraticCurveTo(w, h * 0.86, w / 2, h); ctx.quadraticCurveTo(0, h * 0.86, 0, h * 0.5); ctx.lineTo(0, h * 0.13); ctx.closePath();
+    ctx.fillStyle = "#e2e8f0"; ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = "#94a3b8"; ctx.stroke();
+    ctx.restore();
+  }
+
   function dibujarLlave(miId, l, s) {
     var e = $("estado-actual");
     var res = resolverLlave(s, l);
+    var avisoSiembra = res.avisos.length ? " · ⚠ " + res.avisos.join(" · ⚠ ") : "";
     var total = 0, cargados = 0, hayCancha = false, nombres = [];
     res.rondas.forEach(function (r) {
       r.partidos.forEach(function (m) {
@@ -710,9 +809,18 @@
     }
     e.className = cargados === 0 ? "gris" : (faltan === 0 ? "verde" : "amarillo");
     e.textContent = total === 0 ? "Los cruces todavía no están definidos (se completan cuando terminan los grupos)."
-      : cargados + " de " + total + " partidos definidos con resultado" + (faltan ? " · faltan " + faltan : "");
+      : cargados + " de " + total + " partidos definidos con resultado" + (faltan ? " · faltan " + faltan : "") + avisoSiembra;
+
+    var ultima = res.rondas.length - 1;
+    var final = (res.rondas[ultima].partidos || []).filter(function (m) { return !m.titulo; })[0] || null;
+    var campeon = final && final.ganador && final[final.ganador].ok ? final[final.ganador].nombre : null;
+    if (campeon) nombres.push(campeon);
 
     var H = parseInt($("s-formato").value, 10), W = 1080;
+    // si el cuadro es grande, en el post cuadrado la letra queda chica: se sugiere el formato Historia
+    var Lest = layoutLlave(res, { CW: 250, GX: 56, GY: 16, HEAD: 40, H: hayCancha ? 112 : 94 });
+    var kEst = Math.min(952 / Lest.ancho, (H - 625 - 32 - (campeon ? 78 : 0)) / Lest.alto, 1.35);
+    if (kEst < 0.8 && H < 1900) e.textContent += " · Cuadro grande: en formato Historia (1080 × 1920) se lee mejor.";
     var bandaTxt = "CATEGORÍA " + res.catId + " · FASE FINAL" + (temporada !== actual ? " · " + temporada : "");
     var promesas = [img("perfil_babyfutbol.jpg")].concat(nombres.map(function (n) { return img(ESC[n]); }));
 
@@ -727,17 +835,40 @@
       var o = { CW: 250, GX: 56, GY: 16, HEAD: 40, H: hayCancha ? 112 : 94 };
       var L = layoutLlave(res, o);
       var ax = m.cardX + 24, ay = m.cardY + 16, aw = m.cardW - 48, ah = m.cardH - 32;
+
+      // banner del campeón (solo cuando la final ya se jugó)
+      if (campeon) {
+        var bh = 64, by = ay;
+        var gr = ctx.createLinearGradient(ax, 0, ax + aw, 0); gr.addColorStop(0, "#fde68a"); gr.addColorStop(1, "#fbbf24");
+        ctx.fillStyle = gr; rr(ctx, ax + aw * 0.1, by, aw * 0.8, bh, 32); ctx.fill();
+        ctx.lineWidth = 3; ctx.strokeStyle = "#f59e0b"; rr(ctx, ax + aw * 0.1, by, aw * 0.8, bh, 32); ctx.stroke();
+        ctx.textBaseline = "middle"; ctx.textAlign = "left";
+        var etq = "CAMPEÓN " + res.catId, esc_ = escMap[campeon], tamE = 40;
+        fuente(ctx, 800, 24); var wE = ctx.measureText(etq).width;
+        var pxN = ajustar(ctx, campeon, aw * 0.8 - wE - 150, 800, 30, 16), wN = ctx.measureText(campeon).width;
+        var tot = wE + 18 + (esc_ ? tamE + 12 : 0) + wN, x0 = ax + aw / 2 - tot / 2, cyB = by + bh / 2 + 1;
+        fuente(ctx, 800, 24); ctx.fillStyle = "#1e3a8a"; ctx.fillText(etq, x0, cyB); x0 += wE + 18;
+        if (esc_) { encajar(ctx, esc_, x0, cyB - tamE / 2, tamE, tamE); x0 += tamE + 12; }
+        fuente(ctx, 800, pxN); ctx.fillStyle = "#0f172a"; ctx.fillText(campeon, x0, cyB);
+        ay += bh + 14; ah -= bh + 14;
+      }
+
       var k = Math.min(aw / L.ancho, ah / L.alto, 1.35);
       ctx.save();
       ctx.translate(ax + (aw - L.ancho * k) / 2, ay + (ah - L.alto * k) / 2);
       ctx.scale(k, k);
 
-      // títulos de ronda
-      ctx.textBaseline = "alphabetic"; ctx.textAlign = "center"; ctx.fillStyle = NAVY;
-      res.rondas.forEach(function (r, ri) { fuente(ctx, 800, 21); ctx.fillText(r.nombre || "", ri * (o.CW + o.GX) + o.CW / 2, 24); });
+      // títulos de ronda (cápsula azul como en la web)
+      ctx.textBaseline = "middle"; ctx.textAlign = "center";
+      res.rondas.forEach(function (r, ri) {
+        var cx = ri * (o.CW + o.GX) + o.CW / 2, t = r.nombre || "";
+        fuente(ctx, 800, 18); var tw = ctx.measureText(t).width + 36;
+        ctx.fillStyle = "#1e3a8a"; rr(ctx, cx - tw / 2, 4, tw, 30, 15); ctx.fill();
+        ctx.fillStyle = "#fff"; ctx.fillText(t, cx, 20);
+      });
 
       // líneas
-      ctx.strokeStyle = "#9aa0a6"; ctx.lineWidth = 2;
+      ctx.strokeStyle = "#8fa3d1"; ctx.lineWidth = 2.5;
       res.rondas.forEach(function (r) {
         r.partidos.forEach(function (mm) {
           ["local", "visitante"].forEach(function (lado) {
@@ -750,38 +881,54 @@
       });
 
       // partidos
-      res.rondas.forEach(function (r) {
+      res.rondas.forEach(function (r, ri) {
         r.partidos.forEach(function (mm) {
-          ctx.fillStyle = "#eef1f6"; rr(ctx, mm.x, mm.y, o.CW, o.H, 12); ctx.fill();
+          var esFinal = ri === ultima && !mm.titulo, tercero = /tercer/i.test(mm.titulo || "");
+          var franja = esFinal ? "#f59e0b" : (tercero ? "#94a3b8" : "#1e3a8a");
+          // tarjeta blanca con sombra y franja de color arriba
+          ctx.save(); ctx.shadowColor = "rgba(15,23,42,0.18)"; ctx.shadowBlur = 8; ctx.shadowOffsetY = 3;
+          ctx.fillStyle = esFinal ? "#fffdf5" : "#ffffff"; rr(ctx, mm.x, mm.y, o.CW, o.H, 10); ctx.fill(); ctx.restore();
+          ctx.save(); rr(ctx, mm.x, mm.y, o.CW, o.H, 10); ctx.clip(); ctx.fillStyle = franja; ctx.fillRect(mm.x, mm.y, o.CW, 5); ctx.restore();
+          ctx.lineWidth = 1; ctx.strokeStyle = "#e2e8f0"; rr(ctx, mm.x, mm.y, o.CW, o.H, 10); ctx.stroke();
+
           var fin = mm.gl != null && mm.gv != null, conPen = fin && mm.pl != null && mm.pv != null;
           ctx.textBaseline = "middle"; ctx.textAlign = "left"; ctx.fillStyle = "#64748b";
           var cab = (mm.titulo ? mm.titulo + (mm.fecha ? " · " : "") : "") + (mm.fecha || "");
-          fuente(ctx, mm.titulo ? 700 : 500, 14); ctx.fillText(cab, mm.x + 12, mm.y + 17);
+          fuente(ctx, mm.titulo ? 700 : 500, 14); ctx.fillText(cab, mm.x + 12, mm.y + 20);
           if (fin) {
-            var tag = conPen ? "Fin (P)" : "Fin"; fuente(ctx, 600, 13);
+            var tag = conPen ? "Fin (P)" : "Fin"; fuente(ctx, 700, 12);
             var tw = ctx.measureText(tag).width + 16;
-            ctx.fillStyle = "#dde3ec"; rr(ctx, mm.x + o.CW - 12 - tw, mm.y + 7, tw, 20, 10); ctx.fill();
-            ctx.fillStyle = "#64748b"; ctx.textAlign = "center"; ctx.fillText(tag, mm.x + o.CW - 12 - tw / 2, mm.y + 18); ctx.textAlign = "left";
+            ctx.fillStyle = "#0d47a1"; rr(ctx, mm.x + o.CW - 12 - tw, mm.y + 11, tw, 19, 9.5); ctx.fill();
+            ctx.fillStyle = "#fff"; ctx.textAlign = "center"; ctx.fillText(tag, mm.x + o.CW - 12 - tw / 2, mm.y + 21); ctx.textAlign = "left";
           }
-          var y0 = mm.y + 32;
+          var y0 = mm.y + 34;
           if (hayCancha) {
-            if (mm.sede) { ctx.fillStyle = "#64748b"; fuente(ctx, 500, 13); ctx.fillText("Sede: " + mm.sede, mm.x + 12, mm.y + 38); }
+            if (mm.sede) { ctx.fillStyle = "#64748b"; fuente(ctx, 500, 13); ctx.fillText("Sede: " + mm.sede, mm.x + 12, mm.y + 40); }
             y0 += 18;
           }
           ["local", "visitante"].forEach(function (lado, idx) {
-            var x = mm[lado], cy = y0 + idx * 30 + 15, gano = mm.ganador === lado;
+            var x = mm[lado], cy = y0 + idx * 29 + 14.5, gano = mm.ganador === lado;
+            if (gano) { ctx.fillStyle = esFinal ? "#fde68a" : "#e8f0fe"; rr(ctx, mm.x + 6, cy - 14, o.CW - 12, 28, 6); ctx.fill(); }
             var im = x.ok ? escMap[x.nombre] : null;
             if (im) encajar(ctx, im, mm.x + 12, cy - 12, 24, 24);
-            var maxN = o.CW - 12 - 44 - 66;
-            ctx.textAlign = "left";
-            if (x.ok) { ctx.fillStyle = gano ? "#111827" : "#6b7280"; ajustar(ctx, x.nombre, maxN, gano ? 800 : 600, 18, 12); }
-            else { ctx.fillStyle = "#64748b"; ctx.font = "italic 500 17px Montserrat, Arial, sans-serif"; while (ctx.measureText(x.nombre).width > maxN + 30 && /(\d+)px/.test(ctx.font)) { var px = parseInt(ctx.font.match(/(\d+)px/)[1], 10) - 1; if (px < 11) break; ctx.font = "italic 500 " + px + "px Montserrat, Arial, sans-serif"; } }
-            ctx.fillText(x.nombre, mm.x + (im || !x.ok ? 44 : 12), cy);
+            else if (!x.ok) escudoVacio(ctx, mm.x + 13, cy - 12, 22);
+            var maxN = o.CW - 12 - 44 - 66, xN = mm.x + 44;
+            ctx.textAlign = "left"; ctx.textBaseline = "middle";
+            if (x.ok && x.etiqueta) { // posición en el grupo, en chiquito antes del nombre ("1°")
+              fuente(ctx, 800, 12);
+              var wC = Math.max(18, ctx.measureText(x.etiqueta).width + 10);
+              ctx.fillStyle = "#e2e8f0"; rr(ctx, xN, cy - 8, wC, 16, 4); ctx.fill();
+              ctx.fillStyle = "#1e3a8a"; ctx.textAlign = "center"; ctx.fillText(x.etiqueta, xN + wC / 2, cy + 0.5); ctx.textAlign = "left";
+              xN += wC + 5; maxN -= wC + 5;
+            }
+            if (x.ok) { ctx.fillStyle = gano ? "#0f172a" : "#64748b"; ajustar(ctx, x.nombre, maxN, gano ? 800 : 600, 18, 12); }
+            else { ctx.fillStyle = "#64748b"; var px = 17; ctx.font = "italic 500 " + px + "px Montserrat, Arial, sans-serif"; while (ctx.measureText(x.nombre).width > maxN + 30 && px > 11) { px--; ctx.font = "italic 500 " + px + "px Montserrat, Arial, sans-serif"; } }
+            ctx.fillText(x.nombre, xN, cy);
             var g = lado === "local" ? mm.gl : mm.gv, pn = lado === "local" ? mm.pl : mm.pv;
             if (g != null) {
-              ctx.textAlign = "right"; ctx.fillStyle = gano ? "#111827" : "#6b7280";
-              var xr = mm.x + o.CW - 12;
-              if (conPen && pn != null) { fuente(ctx, 500, 14); ctx.fillText("(" + pn + ")", xr, cy); xr -= ctx.measureText("(" + pn + ")").width + 6; ctx.fillStyle = gano ? "#111827" : "#6b7280"; }
+              ctx.textAlign = "right"; ctx.fillStyle = gano ? "#0f172a" : "#64748b";
+              var xr = mm.x + o.CW - 14;
+              if (conPen && pn != null) { fuente(ctx, 500, 14); ctx.fillText("(" + pn + ")", xr, cy); xr -= ctx.measureText("(" + pn + ")").width + 6; }
               fuente(ctx, gano ? 800 : 600, 19); ctx.fillText(String(g), xr, cy);
             }
           });

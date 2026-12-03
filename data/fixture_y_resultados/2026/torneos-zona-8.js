@@ -9,14 +9,14 @@ const TORNEOS_ZONA_8 = {
       id: "copa-campeones",
       nombre: "Copa de Campeones",
       puntosPG: 2,
-      ultimaActualizacion: "30/11/2026",
+      ultimaActualizacion: "3/12/2026",
       // Cada categoría tiene sus propios clubes y grupos: cada serie pertenece a UNA categoría
       // (campo "categoria") y trae directamente sus "fechas". No lleva "categorias".
       // Para sumar otra categoría (ej. 2019) se agregan sus series acá con id "2019-serie-1", etc.
       porCategoria: true,
       series: [
         // ---- 2020 · FASE DE GRUPOS ----
-        //serie 1
+        //serie 1 lista
         {
           id: "2020-serie-1",
           nombre: "Serie 1",
@@ -73,14 +73,14 @@ const TORNEOS_ZONA_8 = {
                     {
                       local: "Pablan",
                       visitante: "3 de Abril",
-                      gl: null,
-                      gv: null,
+                      gl: 2,
+                      gv: 2,
                     },
                     {
                       local: "Aviación Lezica",
                       visitante: "Santa Catalina",
-                      gl: null,
-                      gv: null,
+                      gl: 3,
+                      gv: 2,
                     },
 
                   ]
@@ -109,21 +109,21 @@ const TORNEOS_ZONA_8 = {
                     {
                       local: "3 de Abril",
                       visitante: "Aviación Lezica",
-                      gl: null,
-                      gv: null,
+                      gl: 0,
+                      gv: 2,
                     },
                     {
                       local: "Independiente Lezica",
                       visitante: "Pablan",
-                      gl: null,
-                      gv: null,
+                      gl: 2,
+                      gv: 1,
                     },
 
                   ]
                 },
           ]
         },
-        //serie 2
+        //serie 2 lista
         {
           id: "2020-serie-2",
           nombre: "Serie 2",
@@ -137,7 +137,7 @@ const TORNEOS_ZONA_8 = {
           ],
           categoria: "2020",
           fechas: [
-                  
+                //lista
                 {
                   num: 1,
                   partidos: [
@@ -155,6 +155,7 @@ const TORNEOS_ZONA_8 = {
                     },  
                   ]
                 },
+                //lista
                 {
                   num: 2,
                   partidos: [
@@ -173,7 +174,26 @@ const TORNEOS_ZONA_8 = {
 
                   ]
                 },
-                
+                //lista
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Euskal Erria",
+                      visitante: "Terremoto",
+                      gl: 2,
+                      gv: 2,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Maeso",
+                      gl: 1,
+                      gv: 2,
+                    },
+
+                  ]
+                },
+                //lista
                 {
                   num: 4,
                   partidos: [
@@ -192,9 +212,28 @@ const TORNEOS_ZONA_8 = {
 
                   ]
                 },
+                //lista
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Terremoto",
+                      visitante: "Urreta",
+                      gl: 4,
+                      gv: 2,
+                    },
+                    {
+                      local: "Enrique López",
+                      visitante: "Euskal Erria",
+                      gl: 1,
+                      gv: 2,
+                    },
+
+                  ]
+                },
           ]
         },
-        //serie 3
+        //serie 3 lista
         {
           id: "2020-serie-3",
           nombre: "Serie 3",
@@ -208,6 +247,7 @@ const TORNEOS_ZONA_8 = {
           ],
           categoria: "2020",
           fechas: [
+                //lista
                 {
                     num: 1,
                     partidos: [
@@ -225,7 +265,8 @@ const TORNEOS_ZONA_8 = {
                       },
 
                     ]
-                },  
+                },
+                //lista  
                 {
                       num: 2,
                       partidos: [
@@ -245,6 +286,24 @@ const TORNEOS_ZONA_8 = {
                       ]
                 },  
                 {
+                      num: 3,
+                      partidos: [
+                        {
+                          local: "Cosmos Corinto",
+                          visitante: "Dep. Oriental",
+                          gl: 2,
+                          gv: 0,
+                        },
+                        {
+                          local: "Ciclón del Cerrito",
+                          visitante: "Nuevo Juventud",
+                          gl: 0,
+                          gv: 1,
+                        },
+
+                      ]
+                },
+                {
                       num: 4,
                       partidos: [
                         {
@@ -261,10 +320,28 @@ const TORNEOS_ZONA_8 = {
                         },
 
                       ]
+                },
+                {
+                      num: 5,
+                      partidos: [
+                        {
+                          local: "Carabelas",
+                          visitante: "Cosmos Corinto",
+                          gl: 0,
+                          gv: 0,
+                        },
+                        {
+                          local: "Dep. Oriental",
+                          visitante: "Ciclón del Cerrito",
+                          gl: 0,
+                          gv: 1,
+                        },
+
+                      ]
                 },  
           ],
         },
-        //serie 4
+        //serie 4 lista
         {
           id: "2020-serie-4",
           nombre: "Serie 4",
@@ -278,6 +355,7 @@ const TORNEOS_ZONA_8 = {
           ],
           categoria: "2020",
           fechas: [
+            //lista
                 {
                       num: 1,
                       partidos: [
@@ -294,7 +372,8 @@ const TORNEOS_ZONA_8 = {
                           gv: 6,
                         },
                       ]
-                },            
+                }, 
+                //lista           
                 {
                       num: 2,
                       partidos: [
@@ -312,7 +391,27 @@ const TORNEOS_ZONA_8 = {
                         },
 
                       ]
-                },            
+                },
+                //lista
+                {
+                      num: 3,
+                      partidos: [
+                        {
+                          local: "Montevideo Belgrano",
+                          visitante: "Juana de América",
+                          gl: 8,
+                          gv: 0,
+                        },
+                        {
+                          local: "Celtic Jrs.",
+                          visitante: "Ombú Jrs.",
+                          gl: 2,
+                          gv: 0,
+                        },
+
+                      ]
+                },  
+                //lista          
                 {
                       num: 4,
                       partidos: [
@@ -330,10 +429,29 @@ const TORNEOS_ZONA_8 = {
                         },
 
                       ]
+                },
+                //lista
+                {
+                      num: 5,
+                      partidos: [
+                        {
+                          local: "Juana de América",
+                          visitante: "Celtic Jrs.",
+                          gl: 0,
+                          gv: 11,
+                        },
+                        {
+                          local: "Toledo Chico",
+                          visitante: "Montevideo Belgrano",
+                          gl: 0,
+                          gv: 2,
+                        },
+
+                      ]
                 },                            
               ],
         },
-        //serie5
+        //serie5 lista
         {
           id: "2020-serie-5",
           nombre: "Serie 5",
@@ -347,6 +465,7 @@ const TORNEOS_ZONA_8 = {
           ],
           categoria: "2020",
           fechas: [
+                //lista
                 {
                       num: 1,
                       partidos: [
@@ -363,7 +482,8 @@ const TORNEOS_ZONA_8 = {
                           gv: 8,
                         },
                       ]
-                },            
+                },     
+                //lista       
                 {
                   num: 2,
                   partidos: [
@@ -382,6 +502,26 @@ const TORNEOS_ZONA_8 = {
 
                   ]
                 },
+                //lista
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Covicenova",
+                      visitante: "Holanda",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Los Magos",
+                      gl: 6,
+                      gv: 0,
+                    },
+
+                  ]
+                },
+                //lista
                 {
                   num: 4,
                   partidos: [
@@ -396,6 +536,25 @@ const TORNEOS_ZONA_8 = {
                       visitante: "Estrella del Norte",
                       gl: 0,
                       gv: 2,
+                    },
+
+                  ]
+                },
+                //lista
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Holanda",
+                      visitante: "Estrella del Norte",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Zorzal",
+                      visitante: "Covicenova",
+                      gl: 5,
+                      gv: 0,
                     },
 
                   ]
@@ -417,6 +576,8 @@ const TORNEOS_ZONA_8 = {
           ],
           categoria: "2020",
           fechas: [
+                  
+                  //lista
                   {
                       num: 1,
                       partidos: [
@@ -441,7 +602,7 @@ const TORNEOS_ZONA_8 = {
 
                       ]
                   },    
-
+                  //lista
                   {
                       num: 2,
                       partidos: [
@@ -465,8 +626,34 @@ const TORNEOS_ZONA_8 = {
                         },
 
                       ]
-                },  
-                {
+                  },  
+                  //lista
+                  {
+                      num: 3,
+                      partidos: [
+                        {
+                          local: "Mirador",
+                          visitante: "Alas Rojas",
+                          gl: 2,
+                          gv: 2,
+                        },
+                        {
+                          local: "La Escalinata",
+                          visitante: "Exploradores",
+                          gl: 5,
+                          gv: 1,
+                        },
+                        {
+                          local: "Est. del Sur",
+                          visitante: "Don Bosco",
+                          gl: 2,
+                          gv: 0,
+                        },
+
+                      ]
+                  },  
+                  //lista                
+                  {
                       num: 4,
                       partidos: [
                         {
@@ -489,10 +676,34 @@ const TORNEOS_ZONA_8 = {
                         },
 
                       ]
-                },                  
+                  },  
+                  //lista                
+                  {
+                      num: 5,
+                      partidos: [
+                         {
+                          local: "Alas Rojas",
+                          visitante: "Est. del Sur",
+                          gl: 0,
+                          gv: 1,
+                        },
+                        {
+                          local: "Don Bosco",
+                          visitante: "Exploradores",
+                          gl: 6,
+                          gv: 0,
+                        },
+                        {
+                          local: "La Escalinata",
+                          visitante: "Mirador",
+                          gl: 1,
+                          gv: 2,
+                        },
+                      ]
+                  },                  
           ],
         },
-        //serie 7
+        //serie 7 lista
         {
           id: "2020-serie-7",
           nombre: "Serie 7",
@@ -506,7 +717,6 @@ const TORNEOS_ZONA_8 = {
           ],
           categoria: "2020",
           fechas: [
-                  
                 {
                   num: 1,
                   partidos: [
@@ -549,14 +759,14 @@ const TORNEOS_ZONA_8 = {
                     {
                       local: "La Lata",
                       visitante: "La Picada",
-                      gl: null,
-                      gv: null,
+                      gl: 0,
+                      gv: 1,
                     },
                     {
                       local: "Siete Estrellas",
                       visitante: "Dryco",
-                      gl: null,
-                      gv: null,
+                      gl: 1,
+                      gv: 1,
                     },
 
                   ]
@@ -585,14 +795,14 @@ const TORNEOS_ZONA_8 = {
                     {
                       local: "La Picada",
                       visitante: "Siete Estrellas",
-                      gl: null,
-                      gv: null,
+                      gl: 2,
+                      gv: 0,
                     },
                     {
                       local: "La Rinconada",
                       visitante: "La Lata",
-                      gl: null,
-                      gv: null,
+                      gl: 2,
+                      gv: 0,
                     },
 
                   ]
@@ -602,28 +812,31 @@ const TORNEOS_ZONA_8 = {
        
         {
           id: "2020-copa-plata", nombre: "Fase Final", tipo: "llave", categoria: "2020",
+          // Siembra del cuadro oficial: 1 a 7 = primeros de grupo, 8 a 14 = segundos, 15 y 16 = mejores terceros.
+          // Se ordenan por PROMEDIO de puntos por partido (la Serie 6 juega 5 partidos y las demás 4), luego diferencia
+          // de gol y goles a favor. Con esta regla las tablas reproducen los 16 números del cuadro oficial.
+          siembra: { porPartido: true },
           rondas: [
             { 
               nombre: "Octavos de Final", 
               partidos: [
-                { id: "O1", local: { puesto: 1, serie: "El Zorzal" }, visitante: { puesto: 2, serie: "Holanda" } },
-                { id: "O2", local: { puesto: 1, serie: "Nuevo Juventud" }, visitante: { puesto: 2, serie: "Pablan" }},
-                { id: "O3", local: { puesto: 1, serie: "Independiente Lezica" }, visitante: { puesto: 2, serie: "Montevideo Belgrano" }},
-                { id: "O4", local: { puesto: 1, serie: "La Picada" }, visitante: { puesto: 2, serie: "Alas Rojas" }},
-                { id: "O5", local: { puesto: 1, serie: "Carabelas" }, visitante: { puesto: 2, serie: "Mirador" } },
-                { id: "O6", local: { puesto: 1, serie: "Euskal Erria" }, visitante: { puesto: 2, serie: "Celtic Jrs" }},
-                { id: "O7", local: { puesto: 1, serie: "Estrella del Norte" }, visitante: { puesto: 2, serie: "Maeso" }},
-                { id: "O8", local: { puesto: 1, serie: "La Rinconada" }, visitante: { puesto: 2, serie: "Est. del Sur" }},
-
+                { id: "O1", local: { seed: 1 },  visitante: { seed: 15 } },
+                { id: "O2", local: { seed: 5 },  visitante: { seed: 12 } },
+                { id: "O3", local: { seed: 4 },  visitante: { seed: 13 } },
+                { id: "O4", local: { seed: 8 },  visitante: { seed: 9 } },
+                { id: "O5", local: { seed: 10 }, visitante: { seed: 7 } },
+                { id: "O6", local: { seed: 14 }, visitante: { seed: 3 } },
+                { id: "O7", local: { seed: 11 }, visitante: { seed: 6 } },
+                { id: "O8", local: { seed: 2 },  visitante: { seed: 16 } },
               ] 
             },
             { 
               nombre: "Cuartos de final", 
               partidos: [
-                { id: "C1", local: { ganador: "O1", serie: "A-definir" }, visitante: {  ganador: "O2", serie: "A-definir" } },
-                { id: "C2", local: { ganador: "O3", serie: "A-definir" }, visitante: {  ganador: "O4", serie: "A-definir" }},
-                { id: "C3", local: { ganador: "O5", serie: "A-definir" }, visitante: {  ganador: "O6", serie: "A-definir" } },
-                { id: "C4", local: { ganador: "O7", serie: "A-definir" }, visitante: {  ganador: "O8", serie: "A-definir" }},
+                { id: "C1", local: { ganador: "O1" }, visitante: {  ganador: "O2" } },
+                { id: "C2", local: { ganador: "O3" }, visitante: {  ganador: "O4" }},
+                { id: "C3", local: { ganador: "O5" }, visitante: {  ganador: "O6" } },
+                { id: "C4", local: { ganador: "O7" }, visitante: {  ganador: "O8" }},
 
               ] 
             },
