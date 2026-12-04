@@ -34807,11 +34807,11 @@ const ZONA_8_DB = {
                 {
                   num: 14,
                   partidos: [
-                    { local: "Olimpo Jrs", visitante: "Sauce", gl: null, gv: null },
-                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: null, gv: null },
-                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: null, gv: null },
-                    { local: "Holanda", visitante: "Universal", gl: null, gv: null },
-                    { local: "Zorzal", visitante: "Estrella Federal", gl: null, gv: null },
+                    { local: "Olimpo Jrs", visitante: "Sauce", gl: 0, gv: 3 },
+                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: 3, gv: 0 },
+                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: 2, gv: 0 },
+                    { local: "Holanda", visitante: "Universal", gl: 2, gv: 0 },
+                    { local: "Zorzal", visitante: "Estrella Federal", gl: 2, gv: 0 },
                   ],
                 },
                 {
@@ -34994,11 +34994,11 @@ const ZONA_8_DB = {
                 {
                   num: 14,
                   partidos: [
-                    { local: "Olimpo Jrs", visitante: "Sauce", gl: null, gv: null },
-                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: null, gv: null },
-                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: null, gv: null },
-                    { local: "Holanda", visitante: "Universal", gl: null, gv: null },
-                    { local: "Zorzal", visitante: "Estrella Federal", gl: null, gv: null },
+                    { local: "Olimpo Jrs", visitante: "Sauce", gl: 0, gv: 4 },
+                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: 3, gv: 1 },
+                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: 8, gv: 0 },
+                    { local: "Holanda", visitante: "Universal", gl: 2, gv: 0 },
+                    { local: "Zorzal", visitante: "Estrella Federal", gl: 4, gv: 1 },
                   ],
                 },
                 {
@@ -35180,11 +35180,11 @@ const ZONA_8_DB = {
                 {
                   num: 14,
                   partidos: [
-                    { local: "Olimpo Jrs", visitante: "Sauce", gl: null, gv: null },
-                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: null, gv: null },
-                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: null, gv: null },
-                    { local: "Holanda", visitante: "Universal", gl: null, gv: null },
-                    { local: "Zorzal", visitante: "Estrella Federal", gl: null, gv: null },
+                    { local: "Olimpo Jrs", visitante: "Sauce", gl: 0, gv: 2 },
+                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: 1, gv: 1 },
+                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: 4, gv: 0 },
+                    { local: "Holanda", visitante: "Universal", gl: 1, gv: 3 },
+                    { local: "Zorzal", visitante: "Estrella Federal", gl: 0, gv: 1 },
                   ],
                 },
                 {
@@ -35366,11 +35366,11 @@ const ZONA_8_DB = {
                 {
                   num: 14,
                   partidos: [
-                    { local: "Olimpo Jrs", visitante: "Sauce", gl: null, gv: null },
-                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: null, gv: null },
-                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: null, gv: null },
-                    { local: "Holanda", visitante: "Universal", gl: null, gv: null },
-                    { local: "Zorzal", visitante: "Estrella Federal", gl: null, gv: null },
+                    { local: "Olimpo Jrs", visitante: "Sauce", gl: 1, gv: 5 },
+                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: 4, gv: 1 },
+                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: 4, gv: 0 },
+                    { local: "Holanda", visitante: "Universal", gl: 7, gv: 0 },
+                    { local: "Zorzal", visitante: "Estrella Federal", gl: 2, gv: 2 },
                   ],
                 },
                 {
@@ -35552,11 +35552,11 @@ const ZONA_8_DB = {
                 {
                   num: 14,
                   partidos: [
-                    { local: "Olimpo Jrs", visitante: "Sauce", gl: null, gv: null },
-                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: null, gv: null },
-                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: null, gv: null },
-                    { local: "Holanda", visitante: "Universal", gl: null, gv: null },
-                    { local: "Zorzal", visitante: "Estrella Federal", gl: null, gv: null },
+                    { local: "Olimpo Jrs", visitante: "Sauce", gl: 1, gv: 0 },
+                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: 0, gv: 0 },
+                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: 2, gv: 0 },
+                    { local: "Holanda", visitante: "Universal", gl: 0, gv: 1 },
+                    { local: "Zorzal", visitante: "Estrella Federal", gl: 2, gv: 3 },
                   ],
                 },
                 {
@@ -35738,11 +35738,11 @@ const ZONA_8_DB = {
                 {
                   num: 14,
                   partidos: [
-                    { local: "Olimpo Jrs", visitante: "Sauce", gl: null, gv: null },
-                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: null, gv: null },
-                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: null, gv: null },
-                    { local: "Holanda", visitante: "Universal", gl: null, gv: null },
-                    { local: "Zorzal", visitante: "Estrella Federal", gl: null, gv: null },
+                    { local: "Olimpo Jrs", visitante: "Sauce", gl: 0, gv: 0 },
+                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: 1, gv: 3 },
+                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: 1, gv: 0 },
+                    { local: "Holanda", visitante: "Universal", gl: 2, gv: 1 },
+                    { local: "Zorzal", visitante: "Estrella Federal", gl: 1, gv: 7 },
                   ],
                 },
                 {
@@ -35924,11 +35924,11 @@ const ZONA_8_DB = {
                 {
                   num: 14,
                   partidos: [
-                    { local: "Olimpo Jrs", visitante: "Sauce", gl: null, gv: null },
-                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: null, gv: null },
-                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: null, gv: null },
-                    { local: "Holanda", visitante: "Universal", gl: null, gv: null },
-                    { local: "Zorzal", visitante: "Estrella Federal", gl: null, gv: null },
+                    { local: "Olimpo Jrs", visitante: "Sauce", gl: 0, gv: 1 },
+                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: 5, gv: 0 },
+                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: 6, gv: 2 },
+                    { local: "Holanda", visitante: "Universal", gl: 1, gv: 3 },
+                    { local: "Zorzal", visitante: "Estrella Federal", gl: 3, gv: 0 },
                   ],
                 },
                 {
@@ -36110,11 +36110,11 @@ const ZONA_8_DB = {
                 {
                   num: 14,
                   partidos: [
-                    { local: "Olimpo Jrs", visitante: "Sauce", gl: null, gv: null },
+                    { local: "Olimpo Jrs", visitante: "Sauce", gl: 1, gv: 5 },
                     { local: "Independiente Lezica", visitante: "Santa Catalina", gl: null, gv: null },
-                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: null, gv: null },
-                    { local: "Holanda", visitante: "Universal", gl: null, gv: null },
-                    { local: "Zorzal", visitante: "Estrella Federal", gl: null, gv: null },
+                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: 8, gv: 0 },
+                    { local: "Holanda", visitante: "Universal", gl: 2, gv: 2 },
+                    { local: "Zorzal", visitante: "Estrella Federal", gl: 1, gv: 2 },
                   ],
                 },
                 {
@@ -36296,11 +36296,11 @@ const ZONA_8_DB = {
                 {
                   num: 14,
                   partidos: [
-                    { local: "Olimpo Jrs", visitante: "Sauce", gl: null, gv: null },
-                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: null, gv: null },
-                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: null, gv: null },
-                    { local: "Holanda", visitante: "Universal", gl: null, gv: null },
-                    { local: "Zorzal", visitante: "Estrella Federal", gl: null, gv: null },
+                    { local: "Olimpo Jrs", visitante: "Sauce", gl: 1, gv: 2 },
+                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: 9, gv: 2 },
+                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: 3, gv: 0 },
+                    { local: "Holanda", visitante: "Universal", gl: 0, gv: 0 },
+                    { local: "Zorzal", visitante: "Estrella Federal", gl: 4, gv: 0 },
                   ],
                 },
                 {
@@ -36482,11 +36482,11 @@ const ZONA_8_DB = {
                 {
                   num: 14,
                   partidos: [
-                    { local: "Olimpo Jrs", visitante: "Sauce", gl: null, gv: null },
-                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: null, gv: null },
-                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: null, gv: null },
-                    { local: "Holanda", visitante: "Universal", gl: null, gv: null },
-                    { local: "Zorzal", visitante: "Estrella Federal", gl: null, gv: null },
+                    { local: "Olimpo Jrs", visitante: "Sauce", gl: 0, gv: 0 },
+                    { local: "Independiente Lezica", visitante: "Santa Catalina", gl: 2, gv: 0 },
+                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: 4, gv: 0 },
+                    { local: "Holanda", visitante: "Universal", gl: 0, gv: 7 },
+                    { local: "Zorzal", visitante: "Estrella Federal", gl: 0, gv: 0 },
                   ],
                 },
                 {
@@ -36669,21 +36669,21 @@ const ZONA_8_DB = {
                 {
                   num: 14,
                   partidos: [
-                    { local: "Olimpo Jrs", visitante: "Sauce", gl: null, gv: null },
+                    { local: "Olimpo Jrs", visitante: "Sauce", gl: 2, gv: 0 },
                     { local: "Independiente Lezica", visitante: "Santa Catalina", gl: null, gv: null },
-                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: null, gv: null },
-                    { local: "Holanda", visitante: "Universal", gl: null, gv: null },
-                    { local: "Zorzal", visitante: "Estrella Federal", gl: null, gv: null },
+                    { local: "Nuevo Juventud", visitante: "Cerromar", gl: 3, gv: 0 },
+                    { local: "Holanda", visitante: "Universal", gl: 0, gv: 3 },
+                    { local: "Zorzal", visitante: "Estrella Federal", gl: 0, gv: 1 },
                   ],
                 },
                 {
                   num: 15,
                   partidos: [
-                    { local: "Estrella Federal", visitante: "Olimpo Jrs", gl: null, gv: null },
-                    { local: "Universal", visitante: "Zorzal", gl: null, gv: null },
-                    { local: "Cerromar", visitante: "Holanda", gl: null, gv: null },
-                    { local: "Santa Catalina", visitante: "Nuevo Juventud", gl: null, gv: null },
-                    { local: "Sauce", visitante: "Independiente Lezica", gl: null, gv: null },
+                    { local: "Estrella Federal", visitante: "Olimpo Jrs", gl: 4, gv: 1 },
+                    { local: "Universal", visitante: "Zorzal", gl: 1, gv: 0 },
+                    { local: "Cerromar", visitante: "Holanda", gl: 0, gv: 2 },
+                    { local: "Santa Catalina", visitante: "Nuevo Juventud", gl: 1, gv: 1 },
+                    { local: "Sauce", visitante: "Independiente Lezica", gl: 0, gv: 2 },
                   ],
                 },
                 {
@@ -36836,7 +36836,7 @@ const ZONA_8_DB = {
                   num: 11,
                   partidos: [
                     { local: "Papotes", visitante: "Tigre", gl: 2, gv: 0 },
-                    { local: "Los Magos", visitante: "Beco", gl: null, gv: null },
+                    { local: "Los Magos", visitante: "Beco", gl: 2, gv: 0 },
                     { local: "Naranja Mecánica", visitante: "Cerro Jrs", gl: 0, gv: 2 },
                     { local: "Los Bulevares", visitante: "Brandi", gl: 0, gv: 2 },
                   ],
@@ -36865,7 +36865,7 @@ const ZONA_8_DB = {
                     { local: "Beco", visitante: "Brandi", gl: 0, gv: 2 },
                     { local: "Tigre", visitante: "Los Bulevares", gl: null, gv: null },
                     { local: "Pesca", visitante: "Cerro Jrs", gl: 0, gv: 2 },
-                    { local: "Papotes", visitante: "Los Magos", gl: 3, gv: 2 },
+                    { local: "Papotes", visitante: "Los Magos", gl: 0, gv: 2 },
                   ],
                 },
                 {
@@ -36881,7 +36881,7 @@ const ZONA_8_DB = {
                   num: 16,
                   partidos: [
                     { local: "Tigre", visitante: "Naranja Mecánica", gl: null, gv: null },
-                    { local: "Pesca", visitante: "Brandi", gl: null, gv: null },
+                    { local: "Pesca", visitante: "Brandi", gl: 0, gv: 2 },
                     { local: "Papotes", visitante: "Los Bulevares", gl: null, gv: null },
                     { local: "Los Magos", visitante: "Cerro Jrs", gl: null, gv: null },
                   ],
@@ -37006,7 +37006,7 @@ const ZONA_8_DB = {
                   num: 11,
                   partidos: [
                     { local: "Papotes", visitante: "Tigre", gl: 0, gv: 2 },
-                    { local: "Los Magos", visitante: "Beco", gl: null, gv: null },
+                    { local: "Los Magos", visitante: "Beco", gl: 2, gv: 0 },
                     { local: "Naranja Mecánica", visitante: "Cerro Jrs", gl: 1, gv: 1 },
                     { local: "Los Bulevares", visitante: "Brandi", gl: null, gv: null },
                   ],
@@ -37050,7 +37050,7 @@ const ZONA_8_DB = {
                 {
                   num: 16,
                   partidos: [
-                    { local: "Tigre", visitante: "Naranja Mecánica", gl: null, gv: null },
+                    { local: "Tigre", visitante: "Naranja Mecánica", gl: 4, gv: 0 },
                     { local: "Pesca", visitante: "Brandi", gl: null, gv: null },
                     { local: "Papotes", visitante: "Los Bulevares", gl: null, gv: null },
                     { local: "Los Magos", visitante: "Cerro Jrs", gl: null, gv: null },
@@ -37169,7 +37169,7 @@ const ZONA_8_DB = {
                     { local: "Brandi", visitante: "Cerro Jrs", gl: 7, gv: 1 },
                     { local: "Naranja Mecánica", visitante: "Los Magos", gl: null, gv: null },
                     { local: "Beco", visitante: "Papotes", gl: 0, gv: 2 },
-                    { local: "Tigre", visitante: "Pesca", gl: 6, gv: 0 },
+                    { local: "Tigre", visitante: "Pesca", gl: 5, gv: 0 },
                   ],
                 },
                 {
@@ -37346,7 +37346,7 @@ const ZONA_8_DB = {
                   num: 11,
                   partidos: [
                     { local: "Papotes", visitante: "Tigre", gl: 0, gv: 2 },
-                    { local: "Los Magos", visitante: "Beco", gl: null, gv: null },
+                    { local: "Los Magos", visitante: "Beco", gl: 3, gv: 1 },
                     { local: "Naranja Mecánica", visitante: "Cerro Jrs", gl: 1, gv: 1 },
                     { local: "Los Bulevares", visitante: "Brandi", gl: 1, gv: 2 },
                   ],
@@ -37393,7 +37393,7 @@ const ZONA_8_DB = {
                     { local: "Tigre", visitante: "Naranja Mecánica", gl: null, gv: null },
                     { local: "Pesca", visitante: "Brandi", gl: null, gv: null },
                     { local: "Papotes", visitante: "Los Bulevares", gl: null, gv: null },
-                    { local: "Los Magos", visitante: "Cerro Jrs", gl: null, gv: null },
+                    { local: "Los Magos", visitante: "Cerro Jrs", gl: 0, gv: 1 },
                   ],
                 },
                 {
@@ -37516,7 +37516,7 @@ const ZONA_8_DB = {
                   num: 11,
                   partidos: [
                     { local: "Papotes", visitante: "Tigre", gl: 3, gv: 0 },
-                    { local: "Los Magos", visitante: "Beco", gl: null, gv: null },
+                    { local: "Los Magos", visitante: "Beco", gl: 1, gv: 6 },
                     { local: "Naranja Mecánica", visitante: "Cerro Jrs", gl: 1, gv: 3 },
                     { local: "Los Bulevares", visitante: "Brandi", gl: 0, gv: 2 },
                   ],
@@ -37560,10 +37560,10 @@ const ZONA_8_DB = {
                 {
                   num: 16,
                   partidos: [
-                    { local: "Tigre", visitante: "Naranja Mecánica", gl: null, gv: null },
-                    { local: "Pesca", visitante: "Brandi", gl: null, gv: null },
+                    { local: "Tigre", visitante: "Naranja Mecánica", gl: 0, gv: 3 },
+                    { local: "Pesca", visitante: "Brandi", gl: 1, gv: 0 },
                     { local: "Papotes", visitante: "Los Bulevares", gl: null, gv: null },
-                    { local: "Los Magos", visitante: "Cerro Jrs", gl: null, gv: null },
+                    { local: "Los Magos", visitante: "Cerro Jrs", gl: 3, gv: 5 },
                   ],
                 },
                 {
@@ -37686,7 +37686,7 @@ const ZONA_8_DB = {
                   num: 11,
                   partidos: [
                     { local: "Papotes", visitante: "Tigre", gl: 0, gv: 8 },
-                    { local: "Los Magos", visitante: "Beco", gl: null, gv: null },
+                    { local: "Los Magos", visitante: "Beco", gl: 7, gv: 1 },
                     { local: "Naranja Mecánica", visitante: "Cerro Jrs", gl: 1, gv: 9 },
                     { local: "Los Bulevares", visitante: "Brandi", gl: 2, gv: 1 },
                   ],
@@ -37730,10 +37730,10 @@ const ZONA_8_DB = {
                 {
                   num: 16,
                   partidos: [
-                    { local: "Tigre", visitante: "Naranja Mecánica", gl: null, gv: null },
-                    { local: "Pesca", visitante: "Brandi", gl: null, gv: null },
+                    { local: "Tigre", visitante: "Naranja Mecánica", gl: 4, gv: 0 },
+                    { local: "Pesca", visitante: "Brandi", gl: 4, gv: 1 },
                     { local: "Papotes", visitante: "Los Bulevares", gl: null, gv: null },
-                    { local: "Los Magos", visitante: "Cerro Jrs", gl: null, gv: null },
+                    { local: "Los Magos", visitante: "Cerro Jrs", gl: 2, gv: 3 },
                   ],
                 },
                 {
@@ -37856,7 +37856,7 @@ const ZONA_8_DB = {
                   num: 11,
                   partidos: [
                     { local: "Papotes", visitante: "Tigre", gl: 2, gv: 1 },
-                    { local: "Los Magos", visitante: "Beco", gl: null, gv: null },
+                    { local: "Los Magos", visitante: "Beco", gl: 1, gv: 1 },
                     { local: "Naranja Mecánica", visitante: "Cerro Jrs", gl: 1, gv: 6 },
                     { local: "Los Bulevares", visitante: "Brandi", gl: 2, gv: 2 },
                   ],
@@ -38026,7 +38026,7 @@ const ZONA_8_DB = {
                   num: 11,
                   partidos: [
                     { local: "Papotes", visitante: "Tigre", gl: 2, gv: 6 },
-                    { local: "Los Magos", visitante: "Beco", gl: null, gv: null },
+                    { local: "Los Magos", visitante: "Beco", gl: 8, gv: 0 },
                     { local: "Naranja Mecánica", visitante: "Cerro Jrs", gl: 1, gv: 4 },
                     { local: "Los Bulevares", visitante: "Brandi", gl: 0, gv: 8 },
                   ],
@@ -38234,14 +38234,14 @@ const ZONA_8_DB = {
                     { local: "Papotes", visitante: "Cerro Jrs", gl: 2, gv: 4 },
                     { local: "Los Bulevares", visitante: "Pesca", gl: 0, gv: 8 },
                     { local: "Brandi", visitante: "Tigre", gl: 2, gv: 1 },
-                    { local: "Naranja Mecánica", visitante: "Beco", gl: 3, gv: 0 },
+                    { local: "Naranja Mecánica", visitante: "Beco", gl: 0, gv: 0 },
                   ],
                 },
                 {
                   num: 16,
                   partidos: [
                     { local: "Tigre", visitante: "Naranja Mecánica", gl: null, gv: null },
-                    { local: "Pesca", visitante: "Brandi", gl: null, gv: null },
+                    { local: "Pesca", visitante: "Brandi", gl: 2, gv: 2 },
                     { local: "Papotes", visitante: "Los Bulevares", gl: null, gv: null },
                     { local: "Los Magos", visitante: "Cerro Jrs", gl: null, gv: null },
                   ],
@@ -38366,7 +38366,7 @@ const ZONA_8_DB = {
                   num: 11,
                   partidos: [
                     { local: "Papotes", visitante: "Tigre", gl: 2, gv: 0 },
-                    { local: "Los Magos", visitante: "Beco", gl: null, gv: null },
+                    { local: "Los Magos", visitante: "Beco", gl: 2, gv: 0 },
                     { local: "Naranja Mecánica", visitante: "Cerro Jrs", gl: 2, gv: 0 },
                     { local: "Los Bulevares", visitante: "Brandi", gl: 0, gv: 2 },
                   ],
@@ -38410,8 +38410,8 @@ const ZONA_8_DB = {
                 {
                   num: 16,
                   partidos: [
-                    { local: "Tigre", visitante: "Naranja Mecánica", gl: null, gv: null },
-                    { local: "Pesca", visitante: "Brandi", gl: null, gv: null },
+                    { local: "Tigre", visitante: "Naranja Mecánica", gl: 0, gv: 2 },
+                    { local: "Pesca", visitante: "Brandi", gl: 0, gv: 2 },
                     { local: "Papotes", visitante: "Los Bulevares", gl: null, gv: null },
                     { local: "Los Magos", visitante: "Cerro Jrs", gl: null, gv: null },
                   ],
@@ -38538,7 +38538,7 @@ const ZONA_8_DB = {
                   num: 11,
                   partidos: [
                     { local: "Papotes", visitante: "Tigre", gl: 3, gv: 1 },
-                    { local: "Los Magos", visitante: "Beco", gl: null, gv: null },
+                    { local: "Los Magos", visitante: "Beco", gl: 7, gv: 0 },
                     { local: "Naranja Mecánica", visitante: "Cerro Jrs", gl: 0, gv: 3 },
                     { local: "Los Bulevares", visitante: "Brandi", gl: 0, gv: 2 },
                   ],
@@ -38583,7 +38583,7 @@ const ZONA_8_DB = {
                   num: 16,
                   partidos: [
                     { local: "Tigre", visitante: "Naranja Mecánica", gl: null, gv: null },
-                    { local: "Pesca", visitante: "Brandi", gl: null, gv: null },
+                    { local: "Pesca", visitante: "Brandi", gl: 0, gv: 2 },
                     { local: "Papotes", visitante: "Los Bulevares", gl: null, gv: null },
                     { local: "Los Magos", visitante: "Cerro Jrs", gl: null, gv: null },
                   ],

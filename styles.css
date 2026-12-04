@@ -564,3 +564,12 @@ li {
   color: #0d47a1;
   font-weight: 600;
 }
+
+.nav-fecha { grid-column: 1 / -1; }
+
+#contenedor-fechas .card-fecha {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 560px;
+  justify-self: center;
+}

@@ -820,7 +820,7 @@ const TORNEOS_ZONA_8 = {
             { 
               nombre: "Octavos de Final", 
               partidos: [
-                { id: "O1", local: { seed: 1 },  visitante: { seed: 15 }  },
+                { id: "O1", local: { seed: 1 },  visitante: { seed: 15 },gl:2,gv:0   },
                 { id: "O2", local: { seed: 5 },  visitante: { seed: 12 } },
                 { id: "O3", local: { seed: 4 },  visitante: { seed: 13 } },
                 { id: "O4", local: { seed: 8 },  visitante: { seed: 9 } },
