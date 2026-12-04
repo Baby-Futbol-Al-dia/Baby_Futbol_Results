@@ -25,6 +25,51 @@ const ZONA_8_DB = {
             "Libertad Washington",
           ],
           categorias: [
+             {
+              id: "2020",
+              fechas: [
+                {
+                  num: 1,
+                  partidos: [
+                    { local: "Urreta", visitante: "Bochas", gl: null, gv: null },
+                    { local: "Cosmos Corinto", visitante: "Deportivo Uruguayo", gl: null, gv: null },
+                    { local: "Estrella del Norte", visitante: "Libertad Washington", gl: null, gv: null },
+                  ],
+                },
+                {
+                  num: 2,
+                  partidos: [
+                    { local: "Urreta", visitante: "Cosmos Corinto", gl: null, gv: null },
+                    { local: "Deportivo Uruguayo", visitante: "Estrella del Norte", gl: null, gv: null },
+                    { local: "Bochas", visitante: "Libertad Washington", gl: null, gv: null },
+                  ],
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    { local: "Cosmos Corinto", visitante: "Bochas", gl: null, gv: null },
+                    { local: "Estrella del Norte", visitante: "Urreta", gl: null, gv: null },
+                    { local: "Libertad Washington", visitante: "Deportivo Uruguayo", gl: null, gv: null },
+                  ],
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    { local: "Cosmos Corinto", visitante: "Estrella del Norte", gl: null, gv: null },
+                    { local: "Urreta", visitante: "Libertad Washington", gl: null, gv: null },
+                    { local: "Bochas", visitante: "Deportivo Uruguayo", gl: null, gv: null },
+                  ],
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    { local: "Estrella del Norte", visitante: "Bochas", gl: null, gv: null },
+                    { local: "Libertad Washington", visitante: "Cosmos Corinto", gl: null, gv: null },
+                    { local: "Deportivo Uruguayo", visitante: "Urreta", gl: null, gv: null },
+                  ],
+                },
+              ],
+            },
             {
               id: "2019",
               fechas: [
@@ -401,13 +446,58 @@ const ZONA_8_DB = {
           ],
           categorias: [
             {
+              id: "2020",
+              fechas: [
+                {
+                  num: 1,
+                  partidos: [
+                    { local: "Ombú Jrs.", visitante: "Las Flores", gl: null, gv: null },
+                    { local: "3 de Abril", visitante: "Yegros", gl: 5, gv: 0 },
+                    { local: "Malvín Alto", visitante: "San Francisco", gl: null, gv: null },
+                  ],
+                },
+                {
+                  num: 2,
+                  partidos: [
+                    { local: "Ombú Jrs.", visitante: "3 de Abril", gl: null, gv: null },
+                    { local: "Yegros", visitante: "Malvín Alto", gl: null, gv: null },
+                    { local: "Las Flores", visitante: "San Francisco", gl: null, gv: null },
+                  ],
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    { local: "3 de Abril", visitante: "Las Flores", gl: null, gv: null },
+                    { local: "Malvín Alto", visitante: "Ombú Jrs.", gl: null, gv: null },
+                    { local: "San Francisco", visitante: "Yegros", gl: null, gv: null },
+                  ],
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    { local: "Las Flores", visitante: "Yegros", gl: null, gv: null },
+                    { local: "3 de Abril", visitante: "Malvín Alto", gl: null, gv: null },
+                    { local: "Ombú Jrs.", visitante: "San Francisco", gl: null, gv: null },
+                  ],
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    { local: "Malvín Alto", visitante: "Las Flores", gl: null, gv: null },
+                    { local: "San Francisco", visitante: "3 de Abril", gl: null, gv: null },
+                    { local: "Yegros", visitante: "Ombú Jrs.", gl: null, gv: null },
+                  ],
+                },
+              ],
+            },
+            {
               id: "2019",
               fechas: [
                 {
                   num: 1,
                   partidos: [
                     { local: "Ombú Jrs.", visitante: "Las Flores", gl: null, gv: null },
-                    { local: "3 de Abril", visitante: "Yegros", gl: null, gv: null },
+                    { local: "3 de Abril", visitante: "Yegros", gl: 0, gv: 0 },
                     { local: "Malvín Alto", visitante: "San Francisco", gl: null, gv: null },
                   ],
                 },

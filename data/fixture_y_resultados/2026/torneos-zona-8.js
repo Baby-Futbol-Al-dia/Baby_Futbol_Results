@@ -826,7 +826,7 @@ const TORNEOS_ZONA_8 = {
                 { id: "O4", local: { seed: 8 },  visitante: { seed: 9 } },
                 { id: "O5", local: { seed: 10 }, visitante: { seed: 7 } },
                 { id: "O6", local: { seed: 14 }, visitante: { seed: 3 },gl:1,gv:2 },
-                { id: "O7", local: { seed: 11 }, visitante: { seed: 6 } },
+                { id: "O7", local: { seed: 11 }, visitante: { seed: 6 },gl:0,gv:6 },
                 { id: "O8", local: { seed: 2 },  visitante: { seed: 16 }, gl:1,gv:2 },
               ] 
             },
