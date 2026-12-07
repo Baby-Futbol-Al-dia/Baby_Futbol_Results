@@ -821,22 +821,22 @@ const TORNEOS_ZONA_8 = {
               nombre: "Octavos de Final", 
               partidos: [
                 { id: "O1", local: { seed: 1 },  visitante: { seed: 15 },gl:2,gv:0   },
-                { id: "O2", local: { seed: 5 },  visitante: { seed: 12 } },
-                { id: "O3", local: { seed: 4 },  visitante: { seed: 13 } },
-                { id: "O4", local: { seed: 8 },  visitante: { seed: 9 } },
-                { id: "O5", local: { seed: 10 }, visitante: { seed: 7 } },
+                { id: "O2", local: { seed: 5 },  visitante: { seed: 12 },gl:6,gv:0  },
+                { id: "O3", local: { seed: 4 },  visitante: { seed: 13 },gl:4,gv:1  },
+                { id: "O4", local: { seed: 8 },  visitante: { seed: 9 },gl:0,gv:4  },
+                { id: "O5", local: { seed: 10 }, visitante: { seed: 7 },gl:1,gv:2 },
                 { id: "O6", local: { seed: 14 }, visitante: { seed: 3 },gl:1,gv:2 },
-                { id: "O7", local: { seed: 11 }, visitante: { seed: 6 },gl:0,gv:6 },
+                { id: "O7", local: { seed: 11 }, visitante: { seed: 6 },gl:0,gv:7 },
                 { id: "O8", local: { seed: 2 },  visitante: { seed: 16 }, gl:1,gv:2 },
               ] 
             },
             { 
               nombre: "Cuartos de final", 
               partidos: [
-                { id: "C1", local: { ganador: "O1" }, visitante: {  ganador: "O2" } },
-                { id: "C2", local: { ganador: "O3" }, visitante: {  ganador: "O4" }},
-                { id: "C3", local: { ganador: "O5" }, visitante: {  ganador: "O6" } },
-                { id: "C4", local: { ganador: "O7" }, visitante: {  ganador: "O8" }},
+                { id: "C1", local: { ganador: "O1" }, visitante: {  ganador: "O2" },gl:3,gv:3},// 4 a 2 en penales
+                { id: "C2", local: { ganador: "O3" }, visitante: {  ganador: "O4" },gl:1,gv:1},// 2 a 4 en penales
+                { id: "C3", local: { ganador: "O5" }, visitante: {  ganador: "O6" },gl:0,gv:2},
+                { id: "C4", local: { ganador: "O7" }, visitante: {  ganador: "O8" },gl:0,gv:1},
 
               ] 
             },

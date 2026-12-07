@@ -445,92 +445,6 @@ function obtenerFechasDisputadas(serie, idCat, torneo = "anual") {
   });
 }
 
-/**
- * Renderiza el fixture de partidos
- */
-
-/**
- * Renderiza el fixture de partidos y muestra el total de goles de la fecha
- */
-/*
-function renderizarFechas(
-  serie,
-  idCat,
-  contenedorId = "contenedor-fechas",
-  torneo = "anual",
-) {
-  const contenedorFechas = document.getElementById(contenedorId);
-  if (!contenedorFechas) return;
-
-  contenedorFechas.innerHTML = "";
-
-  // En Tabla General no mostramos el desglose de fixture
-  if (idCat === "general") return;
-
-  const fechasDisputadas = obtenerFechasDisputadas(serie, idCat, torneo);
-
-  if (fechasDisputadas.length === 0) {
-    contenedorFechas.innerHTML =
-      "<p>No hay fechas disputadas en este torneo/categoría.</p>";
-    return;
-  }
-
-  const limiteApertura = obtenerLimiteApertura(serie);
-
-  fechasDisputadas.forEach((fecha) => {
-    const cardFecha = document.createElement("div");
-    cardFecha.className = "card-fecha";
-
-    let numMostrar = fecha.num;
-    if (torneo === "clausura" || fecha.num > limiteApertura) {
-      if (torneo === "clausura") {
-        numMostrar = fecha.num - limiteApertura;
-      }
-    }
-
-    // NUEVO: Calcular la suma de goles de todos los partidos de esta fecha
-    let totalGolesFecha = 0;
-    let partidosHTML = "";
-    
-    fecha.partidos.forEach((p) => {
-      const gl = p.gl !== null ? p.gl : "-";
-      const gv = p.gv !== null ? p.gv : "-";
-      
-      // Sumamos si los goles son números válidos
-      if (p.gl !== null && p.gv !== null) {
-        totalGolesFecha += p.gl + p.gv;
-      }
-
-      partidosHTML += `
-        <tr>
-          <td class="equipo-local">${p.local}</td>
-          <td class="resultado"><strong>${gl} - ${gv}</strong></td>
-          <td class="equipo-visitante">${p.visitante}</td>
-        </tr>
-      `;
-    });
-
-    const labelTorneoFijo = torneo === "clausura" ? " (Clausura)" : "";
-    
-    // NUEVO: Texto integrado en el summary con el total de goles de la fecha
-    const labelFecha = `Fecha ${numMostrar}${labelTorneoFijo} — ⚽ Goles de la fecha: ${totalGolesFecha} ▾`;
-
-    cardFecha.innerHTML = `
-      <details>
-        <summary>${labelFecha}</summary>
-        <table class="tabla-partidos">
-          <tbody>
-            ${partidosHTML}
-          </tbody>
-        </table>
-      </details>
-    `;
-
-    contenedorFechas.appendChild(cardFecha);
-  });
-}
-*/
-
 
 /**
  * Suma los goles de todos los partidos de una fecha específica en todas las categorías
@@ -559,44 +473,6 @@ function calcularGolesTotalesPorFecha(serie, numeroFecha, torneo = "anual") {
   return golesTotalesFecha;
 }
 
-/**
- * Renderiza las fechas mostrando el total global de goles de esa fecha (todas las categorías)
- */
-/*
-function renderizarFechasGeneral(serie, contenedorId = "contenedor-fechas", torneo = "anual") {
-  const contenedorFechas = document.getElementById(contenedorId);
-  if (!contenedorFechas || !serie || !serie.categorias) return;
-
-  contenedorFechas.innerHTML = "";
-
-  // Tomamos las fechas de la primera categoría disponible como referencia de números de fecha
-  const primeraCat = Object.values(serie.categorias)[0];
-  if (!primeraCat || !primeraCat.fechas) return;
-
-  primeraCat.fechas.forEach(fRef => {
-    const numFecha = fRef.num;
-    
-    // Obtenemos el total global de goles para esta fecha sumando todas las categorías
-    const totalGolesGlobal = calcularGolesTotalesPorFecha(serie, numFecha, torneo);
-
-    const cardFecha = document.createElement("div");
-    cardFecha.className = "card-fecha-global";
-
-    const labelFecha = `Fecha ${numFecha} — ⚽ Goles Totales (Todas las categorías): ${totalGolesGlobal} ▾`;
-
-    cardFecha.innerHTML = `
-      <details>
-        <summary><strong>${labelFecha}</strong></summary>
-        <div class="detalle-fecha-info">
-          <p>Esta fecha acumuló <strong>${totalGolesGlobal} goles</strong> sumando las diferentes categorías de la serie.</p>
-        </div>
-      </details>
-    `;
-
-    contenedorFechas.appendChild(cardFecha);
-  });
-}
-*/
 /**
  * Separa los partidos reales de los descansos ("libre") de una fecha.
  * Un club libre se detecta de 3 formas (en este orden):
@@ -670,7 +546,7 @@ function construirCardFecha(serie, fechaObj, numMostrar, labelTorneoFijo, opcion
     // sin resultado se muestra "vs" (fixture); con resultado, el marcador
     const marcador = sinJugar
       ? `<span style="color:#64748b;font-weight:500">vs</span>`
-      : `<strong>${p.gl != null ? p.gl : "-"} - ${p.gv != null ? p.gv : "-"}</strong>`;
+      : `<strong>${p.gl != null ? p.gl : "-"} : ${p.gv != null ? p.gv : "-"}</strong>`;
     if (jugado && !soloFixture) {
       hayResultados = true;
       golesFechaCat += Number(p.gl) + Number(p.gv);
