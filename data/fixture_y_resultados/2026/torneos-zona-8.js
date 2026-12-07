@@ -833,8 +833,8 @@ const TORNEOS_ZONA_8 = {
             { 
               nombre: "Cuartos de final", 
               partidos: [
-                { id: "C1", local: { ganador: "O1" }, visitante: {  ganador: "O2" },gl:3,gv:3},// 4 a 2 en penales
-                { id: "C2", local: { ganador: "O3" }, visitante: {  ganador: "O4" },gl:1,gv:1},// 2 a 4 en penales
+                { id: "C1", local: { ganador: "O1" }, visitante: {  ganador: "O2" },gl:"3(4)",gv:"3(2)"},// 4 a 2 en penales
+                { id: "C2", local: { ganador: "O3" }, visitante: {  ganador: "O4" },gl:"1(2)",gv:"1(4)"},// 2 a 4 en penales
                 { id: "C3", local: { ganador: "O5" }, visitante: {  ganador: "O6" },gl:0,gv:2},
                 { id: "C4", local: { ganador: "O7" }, visitante: {  ganador: "O8" },gl:0,gv:1},
 

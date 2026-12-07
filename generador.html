@@ -597,9 +597,20 @@
   //   { ganador: "C1" }  / { perdedor: "S1" } -> el ganador (o perdedor) del partido con ese id
   //   { puesto: 1, serie: "2020-serie-1" }    -> el 1° (2°, 3°...) de un grupo; se completa solo cuando el grupo termina
   //                                              (serie: id, número o "Serie 5"; si ponés un club, se toma ese club)
-  // pl / pv = penales (solo si hubo empate). Opcional en cualquier lado: texto: "Ganador C1".
+  // Penales: se pueden escribir en gl / gv como texto, ej. gl: "3(4)", gv: "3(2)" (o con pl / pv aparte).
+// pl / pv = penales (solo si hubo empate). Opcional en cualquier lado: texto: "Ganador C1".
   // Opcionales por partido: fecha ("4/7/24"), sede ("Club"), titulo ("Tercer puesto").
   // (Este bloque es igual en app.js y en generador.html.)
+  // Acepta goles como número (3) o como texto con penales entre paréntesis ("3(4)").
+  // Devuelve { g: goles, p: penales o null }.
+  function llaveParseGol(v) {
+    if (v == null || v === "") return { g: null, p: null };
+    if (typeof v === "number") return { g: v, p: null };
+    const m = String(v).trim().match(/^(\d+)\s*(?:\(\s*(\d+)\s*\))?$/);
+    if (!m) return { g: null, p: null };
+    return { g: Number(m[1]), p: m[2] != null ? Number(m[2]) : null };
+  }
+
   function llaveGanador(p) {
     if (p.gl == null || p.gv == null) return null;
     if (p.gl > p.gv) return "local";
@@ -738,11 +749,13 @@
 
     function partido(p) {
       if (p.id && memo[p.id]) return memo[p.id];
-      const out = { p: p, id: p.id, gl: p.gl, gv: p.gv, pl: p.pl, pv: p.pv, fecha: p.fecha, sede: p.sede, titulo: p.titulo };
+      const pgl = llaveParseGol(p.gl), pgv = llaveParseGol(p.gv);
+    const pen = { gl: pgl.g, gv: pgv.g, pl: pgl.p != null ? pgl.p : p.pl, pv: pgv.p != null ? pgv.p : p.pv };
+    const out = { p: p, id: p.id, gl: pen.gl, gv: pen.gv, pl: pen.pl, pv: pen.pv, fecha: p.fecha, sede: p.sede, titulo: p.titulo };
       if (p.id) memo[p.id] = out; // antes de resolver los lados, por si hay referencias cruzadas
       out.local = lado(p.local);
       out.visitante = lado(p.visitante);
-      out.ganador = llaveGanador(p);
+      out.ganador = llaveGanador(pen);
       return out;
     }
 
