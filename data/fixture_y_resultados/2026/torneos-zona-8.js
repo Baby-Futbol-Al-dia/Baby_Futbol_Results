@@ -3,6 +3,7 @@
 // Un torneo aparece en el selector cuando tiene al menos una serie.
 
 const TORNEOS_ZONA_8 = {
+  etiqueta: "Torneos FIFI", // título del grupo en el selector de Liga
   torneos_fifi: [
     // ================= COPA DE CAMPEONES (por categorías) =================
     {
