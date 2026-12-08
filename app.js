@@ -998,6 +998,16 @@ function obtenerContenedorLlave(crear) {
       .llave-pos { display: inline-block; min-width: 18px; text-align: center; background: #e2e8f0; color: #1e3a8a; border-radius: 4px; padding: 0 4px; font-weight: 700; font-size: .7rem; margin-right: 4px; line-height: 1.5; }
       .llave-gol small { font-weight: 400; }
       .llave-svg { position: absolute; left: 0; top: 0; pointer-events: none; }
+      .llave-tabs { display: flex; gap: 6px; margin: 0 0 14px; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 2px; }
+      .llave-tab { flex: 1 0 auto; border: 1px solid #cbd5e1; background: #fff; color: #1e3a8a; font-weight: 700; font-size: .85rem; padding: 9px 14px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+      .llave-tab.activo { background: #1e3a8a; border-color: #1e3a8a; color: #fff; }
+      .llave-lista .llave-partido { position: relative; width: auto; height: auto; margin: 0 0 12px; padding: 6px 10px 8px; }
+      .llave-lista .llave-eq { height: 38px; font-size: 1rem; }
+      .llave-lista .llave-eq img, .llave-lista .llave-eq svg { width: 26px; height: 26px; }
+      .llave-lista .llave-cab { height: auto; min-height: 22px; font-size: .8rem; }
+      .llave-lista .llave-sede { height: auto; white-space: normal; font-size: .8rem; padding: 2px 4px 4px; }
+      .llave-lista .llave-gol { font-size: 1.1rem; font-weight: 700; }
+      @media (max-width: 600px) { #contenedor-llave { padding: 14px 10px 6px; } }
       .llave-vacia { text-align: center; color: #64748b; padding: 1.5rem 0; }
     `;
     document.head.appendChild(st);
@@ -1020,8 +1030,25 @@ function mostrarModoLlave(on) {
   if (cl) cl.style.display = on ? "" : "none";
 }
 
+// Se muestra como cuadro (con líneas) si entra cómodo en el ancho disponible; si no (celular / ventana angosta),
+// se muestra una ronda por vez con pestañas, que es mucho más cómodo de leer y tocar.
+let _llaveAnchoPrevio = 0;
+let _llaveTimer = null;
+window._llaveTabs = window._llaveTabs || {};
+window.addEventListener("resize", () => {
+  clearTimeout(_llaveTimer);
+  _llaveTimer = setTimeout(() => {
+    const u = window._llaveUlt;
+    const c = document.getElementById("contenedor-llave");
+    if (u && c && c.style.display !== "none" && Math.abs(c.clientWidth - _llaveAnchoPrevio) > 20) {
+      renderizarLlave(u.serie, u.liga);
+    }
+  }, 150);
+});
+
 function renderizarLlave(serie, liga) {
   const cont = obtenerContenedorLlave(true);
+  window._llaveUlt = { serie: serie, liga: liga };
   cont.innerHTML = "";
   if (!(serie.rondas || []).some((r) => (r.partidos || []).length)) {
     cont.innerHTML = '<p class="llave-vacia">Todavía no hay cruces cargados en esta fase.</p>';
@@ -1030,20 +1057,33 @@ function renderizarLlave(serie, liga) {
   const res = resolverLlave(serie, liga);
   res.avisos.forEach((a) => console.warn("[Llave] " + a));
   const hayCancha = res.rondas.some((r) => r.partidos.some((m) => m.sede));
-  const o = { CW: 250, GX: 56, GY: 16, HEAD: 40, H: hayCancha ? 112 : 94 };
-  const L = layoutLlave(res, o);
-  const ultima = res.rondas.length - 1;
+  const n = res.rondas.length;
+  const ultima = n - 1;
   const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const escudoVacio = '<svg viewBox="0 0 24 26" aria-hidden="true"><path d="M12 1l9 3.2v7.3c0 5.6-3.8 10.2-9 12.5-5.2-2.3-9-6.9-9-12.5V4.2L12 1z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.6"/></svg>';
+
+  // ---- Elegir modo según el ancho real disponible ----
+  _llaveAnchoPrevio = cont.clientWidth;
+  const disponible = Math.max(0, cont.clientWidth - 32); // 16px de padding a cada lado
+  const CW_MAX = 250, GX_MAX = 56, GX_MIN = 36, CW_MIN = 200;
+  let o = null;
+  if (disponible >= 560 || n === 1) {
+    if (n * CW_MAX + (n - 1) * GX_MAX <= disponible) {
+      o = { CW: CW_MAX, GX: GX_MAX };
+    } else {
+      const cw = Math.floor((disponible - (n - 1) * GX_MIN) / n);
+      if (cw >= CW_MIN) o = { CW: cw, GX: GX_MIN };
+    }
+  }
+  const modoCuadro = !!o;
+  if (o) { o.GY = 16; o.HEAD = 40; o.H = hayCancha ? 112 : 94; }
 
   // Campeón: el ganador de la final (último partido sin título, como "Tercer puesto")
   const final = (res.rondas[ultima].partidos || []).find((m) => !m.titulo) || null;
   const campeon = final && final.ganador && final[final.ganador].ok ? final[final.ganador].nombre : null;
-
-  let html = "";
-  res.rondas.forEach((r, ri) => {
-    html += `<div class="llave-titulo" style="left:${ri * (o.CW + o.GX)}px;width:${o.CW}px"><span>${esc(r.nombre || "")}</span></div>`;
-  });
+  const banner = campeon
+    ? `<div class="llave-campeon">🏆 <span>Campeón${res.catId ? " " + esc(res.catId) : ""}:</span> <img src="${obtenerEscudo(campeon)}" alt="" onerror="this.style.display='none'" /> <strong>${esc(campeon)}</strong></div>`
+    : "";
 
   const fila = (m, lado, esFinal) => {
     const l = m[lado];
@@ -1055,44 +1095,75 @@ function renderizarLlave(serie, liga) {
     const hayPen = m.pl != null && m.pv != null;
     const goles = g == null ? "" : `${g}${hayPen && pen != null ? ` <small>(${pen})</small>` : ""}`;
     const pos = l.etiqueta ? `<span class="llave-pos">${esc(l.etiqueta)}</span> ` : "";
-    return `<div class="${clases}">${img}<span class="llave-nom">${esFinal && gano ? "🏆 " : ""}${pos}${esc(l.nombre)}</span><span class="llave-gol">${goles}</span></div>`;
+    return `<div class="${clases}">${img}<span class="llave-nom" title="${esc(l.nombre)}">${esFinal && gano ? "🏆 " : ""}${pos}${esc(l.nombre)}</span><span class="llave-gol">${goles}</span></div>`;
   };
 
-  res.rondas.forEach((r, ri) => {
-    r.partidos.forEach((m) => {
-      const fin = m.gl != null && m.gv != null;
-      const conPen = fin && m.pl != null && m.pv != null;
-      const estado = fin ? (conPen ? "Fin (P)" : "Fin") : "";
-      const esFinal = ri === ultima && !m.titulo;
-      const clase = "llave-partido" + (esFinal ? " final" : "") + (/tercer/i.test(m.titulo || "") ? " tercero" : "");
-      html += `<div class="${clase}" style="left:${m.x}px;top:${m.y}px;width:${o.CW}px;height:${o.H}px">
-        <div class="llave-cab"><span>${m.titulo ? `<strong>${esc(m.titulo)}</strong>` : ""}${m.titulo && m.fecha ? " · " : ""}${esc(m.fecha || "")}</span>${estado ? `<span class="llave-estado">${estado}</span>` : ""}</div>
-        ${hayCancha ? `<div class="llave-sede">${m.sede ? "📍 Sede: " + esc(m.sede) : ""}</div>` : ""}
-        ${fila(m, "local", esFinal)}${fila(m, "visitante", esFinal)}
-      </div>`;
-    });
-  });
+  const cuerpoPartido = (m, ri) => {
+    const fin = m.gl != null && m.gv != null;
+    const conPen = fin && m.pl != null && m.pv != null;
+    const estado = fin ? (conPen ? "Fin (P)" : "Fin") : "";
+    const esFinal = ri === ultima && !m.titulo;
+    const clase = "llave-partido" + (esFinal ? " final" : "") + (/tercer/i.test(m.titulo || "") ? " tercero" : "");
+    const cab = `<div class="llave-cab"><span>${m.titulo ? `<strong>${esc(m.titulo)}</strong>` : ""}${m.titulo && m.fecha ? " · " : ""}${esc(m.fecha || "")}</span>${estado ? `<span class="llave-estado">${estado}</span>` : ""}</div>`;
+    const sede = hayCancha ? `<div class="llave-sede">${m.sede ? "📍 Sede: " + esc(m.sede) : ""}</div>` : "";
+    return { clase, esFinal, interior: `${cab}${sede}${fila(m, "local", esFinal)}${fila(m, "visitante", esFinal)}` };
+  };
 
-  // Líneas que unen cada partido con los que lo alimentan
-  let paths = "";
-  res.rondas.forEach((r) => {
-    r.partidos.forEach((m) => {
-      ["local", "visitante"].forEach((lado) => {
-        const ref = m[lado].de;
-        const src = ref && L.pos[ref];
-        if (!src) return;
-        const x1 = src.x + o.CW, y1 = src.y + o.H / 2, x2 = m.x, y2 = m.y + o.H / 2, xm = x1 + o.GX / 2;
-        paths += `<path d="M${x1} ${y1} H${xm} V${y2} H${x2}" fill="none" stroke="#8fa3d1" stroke-width="2" />`;
+  // ================= MODO CUADRO (pantallas anchas) =================
+  if (modoCuadro) {
+    const L = layoutLlave(res, o);
+    let html = "";
+    res.rondas.forEach((r, ri) => {
+      html += `<div class="llave-titulo" style="left:${ri * (o.CW + o.GX)}px;width:${o.CW}px"><span>${esc(r.nombre || "")}</span></div>`;
+    });
+    res.rondas.forEach((r, ri) => {
+      r.partidos.forEach((m) => {
+        const c = cuerpoPartido(m, ri);
+        html += `<div class="${c.clase}" style="left:${m.x}px;top:${m.y}px;width:${o.CW}px;height:${o.H}px">${c.interior}</div>`;
       });
     });
-  });
+    let paths = "";
+    res.rondas.forEach((r) => {
+      r.partidos.forEach((m) => {
+        ["local", "visitante"].forEach((lado) => {
+          const ref = m[lado].de;
+          const src = ref && L.pos[ref];
+          if (!src) return;
+          const x1 = src.x + o.CW, y1 = src.y + o.H / 2, x2 = m.x, y2 = m.y + o.H / 2, xm = x1 + o.GX / 2;
+          paths += `<path d="M${x1} ${y1} H${xm} V${y2} H${x2}" fill="none" stroke="#8fa3d1" stroke-width="2" />`;
+        });
+      });
+    });
+    cont.innerHTML = `${banner}<div class="llave-scroll"><div class="llave-lienzo" style="width:${L.ancho}px;height:${L.alto}px">
+      <svg class="llave-svg" width="${L.ancho}" height="${L.alto}">${paths}</svg>${html}</div></div>`;
+    return;
+  }
 
-  const banner = campeon
-    ? `<div class="llave-campeon">🏆 <span>Campeón${res.catId ? " " + esc(res.catId) : ""}:</span> <img src="${obtenerEscudo(campeon)}" alt="" onerror="this.style.display='none'" /> <strong>${esc(campeon)}</strong></div>`
+  // ================= MODO RONDAS (celular) =================
+  const key = String(serie.id);
+  const corto = (t) => String(t || "").replace(/\s+de\s+finales?$/i, "");
+  let act = window._llaveTabs[key];
+  if (act == null || act < 0 || act > ultima) {
+    // por defecto: la ronda que se está jugando (la última con resultados; si ya terminó, la siguiente)
+    act = 0;
+    res.rondas.forEach((r, i) => {
+      if (r.partidos.some((m) => m.gl != null && m.gv != null)) {
+        act = r.partidos.every((m) => m.gl != null && m.gv != null) && i < ultima ? i + 1 : i;
+      }
+    });
+  }
+  const tabs = n > 1
+    ? `<div class="llave-tabs" role="tablist">${res.rondas.map((r, i) =>
+        `<button type="button" role="tab" class="llave-tab${i === act ? " activo" : ""}" data-i="${i}">${esc(corto(r.nombre))}</button>`).join("")}</div>`
     : "";
-
-  cont.innerHTML = `${banner}<div class="llave-scroll"><div class="llave-lienzo" style="width:${L.ancho}px;height:${L.alto}px">
-    <svg class="llave-svg" width="${L.ancho}" height="${L.alto}">${paths}</svg>${html}</div></div>`;
+  const tarjetas = res.rondas[act].partidos.map((m) => {
+    const c = cuerpoPartido(m, act);
+    return `<div class="${c.clase}">${c.interior}</div>`;
+  }).join("");
+  cont.innerHTML = `${banner}${tabs}<div class="llave-lista">${tarjetas}</div>`;
+  cont.querySelectorAll(".llave-tab").forEach((b) => {
+    b.onclick = () => { window._llaveTabs[key] = Number(b.dataset.i); renderizarLlave(serie, liga); };
+  });
 }
 
 function actualizarVista() {

@@ -9,7 +9,7 @@ const TORNEOS_ZONA_8 = {
       id: "copa-campeones",
       nombre: "Copa de Campeones",
       puntosPG: 2,
-      ultimaActualizacion: "3/12/2026",
+      ultimaActualizacion: "7/12/2026",
       // Cada categoría tiene sus propios clubes y grupos: cada serie pertenece a UNA categoría
       // (campo "categoria") y trae directamente sus "fechas". No lleva "categorias".
       // Para sumar otra categoría (ej. 2019) se agregan sus series acá con id "2019-serie-1", etc.
@@ -811,7 +811,7 @@ const TORNEOS_ZONA_8 = {
         },
        
         {
-          id: "2020-copa-plata", nombre: "Fase Final", tipo: "llave", categoria: "2020",
+          id: "2020-fase-final", nombre: "Fase Final", tipo: "llave", categoria: "2020",
           // Siembra del cuadro oficial: 1 a 7 = primeros de grupo, 8 a 14 = segundos, 15 y 16 = mejores terceros.
           // Se ordenan por PROMEDIO de puntos por partido (la Serie 6 juega 5 partidos y las demás 4), luego diferencia
           // de gol y goles a favor. Con esta regla las tablas reproducen los 16 números del cuadro oficial.
@@ -843,8 +843,8 @@ const TORNEOS_ZONA_8 = {
             { 
               nombre: "Semifinal", 
               partidos: [
-                { id: "S1", local: { ganador: "C1" }, visitante: { ganador: "C2" } },
-                { id: "S2", local: { ganador: "C3" }, visitante: { ganador: "C4" } },
+                { id: "S1", local: { ganador: "C1" }, visitante: { ganador: "C2" },gl:2,gv:3 },
+                { id: "S2", local: { ganador: "C3" }, visitante: { ganador: "C4" },gl:0,gv:1 },
                 
               ] 
             },
