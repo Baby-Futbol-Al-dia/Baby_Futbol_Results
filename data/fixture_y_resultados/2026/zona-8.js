@@ -9,7 +9,7 @@ const ZONA_8_DB = {
       nombre: "Liga Palermo",
       escudo: "ruta/de/tu/imagen/palermo.png", // <--- Agrega la ruta aquí
       puntosPG: 2,
-      ultimaActualizacion: "2/12/2026",
+      ultimaActualizacion: "9/12/2026",
       series: [
         // ================= SERIE A =================
         {
