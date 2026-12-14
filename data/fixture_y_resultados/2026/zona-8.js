@@ -51950,8 +51950,8 @@ const ZONA_8_DB = {
                     {
                       local: "Bochas",
                       visitante: "Deportivo Uruguayo",
-                      gl: null,
-                      gv: null,
+                      gl: 3,
+                      gv: 0,
                     },
                     {
                       local: "Yegros",
@@ -55050,8 +55050,8 @@ const ZONA_8_DB = {
                     {
                       local: "Ombú Jrs.",
                       visitante: "Libertad Washington",
-                      gl: null,
-                      gv: null,
+                      gl: 3,
+                      gv: 2,
                     },
                     {
                       local: "Estrella del Norte",
@@ -55068,14 +55068,14 @@ const ZONA_8_DB = {
                     {
                       local: "Bochas",
                       visitante: "Deportivo Uruguayo",
-                      gl: null,
-                      gv: null,
+                      gl: 0,
+                      gv: 3,
                     },
                     {
                       local: "Yegros",
                       visitante: "Urreta",
-                      gl: null,
-                      gv: null,
+                      gl: 1,
+                      gv: 2,
                     },
                     {
                       local: "San Francisco",
@@ -56603,8 +56603,8 @@ const ZONA_8_DB = {
                     {
                       local: "Pablan",
                       visitante: "Aviación Lezica",
-                      gl: null,
-                      gv: null,
+                      gl: 0,
+                      gv: 4,
                     },
                     {
                       local: "Ombú Jrs.",
@@ -56633,14 +56633,14 @@ const ZONA_8_DB = {
                     {
                       local: "Yegros",
                       visitante: "Urreta",
-                      gl: null,
-                      gv: null,
+                      gl: 1,
+                      gv: 3,
                     },
                     {
                       local: "San Francisco",
                       visitante: "Isidro Fynn",
-                      gl: null,
-                      gv: null,
+                      gl: 3,
+                      gv: 0,
                     },
                   ],
                 },
@@ -58156,14 +58156,14 @@ const ZONA_8_DB = {
                     {
                       local: "Las Flores",
                       visitante: "Covicenova",
-                      gl: null,//1
-                      gv: null,//2
+                      gl: 1,
+                      gv: 2,
                     },
                     {
                       local: "Pablan",
                       visitante: "Aviación Lezica",
-                      gl: null,
-                      gv: null,
+                      gl: 0,
+                      gv: 3,
                     },
                     {
                       local: "Ombú Jrs.",
@@ -58180,20 +58180,20 @@ const ZONA_8_DB = {
                     {
                       local: "Malvín Alto",
                       visitante: "3 de Abril",
-                      gl: null,
-                      gv: null,
+                      gl: 4,
+                      gv: 2,
                     },
                     {
                       local: "Bochas",
                       visitante: "Deportivo Uruguayo",
-                      gl: null,
-                      gv: null,
+                      gl: 2,
+                      gv: 3,
                     },
                     {
                       local: "Yegros",
                       visitante: "Urreta",
-                      gl: null,
-                      gv: null,
+                      gl: 8,
+                      gv: 0,
                     },
                     {
                       local: "San Francisco",
@@ -59715,8 +59715,8 @@ const ZONA_8_DB = {
                     {
                       local: "Las Flores",
                       visitante: "Covicenova",
-                      gl: null,
-                      gv: null,
+                      gl: 1,
+                      gv: 1,
                     },
                     {
                       local: "Pablan",
@@ -59751,14 +59751,14 @@ const ZONA_8_DB = {
                     {
                       local: "Yegros",
                       visitante: "Urreta",
-                      gl: null,
-                      gv: null,
+                      gl: 0,
+                      gv: 7,
                     },
                     {
                       local: "San Francisco",
                       visitante: "Isidro Fynn",
-                      gl: null,
-                      gv: null,
+                      gl: 1,
+                      gv: 0,
                     },
                   ],
                 },
@@ -61274,20 +61274,20 @@ const ZONA_8_DB = {
                     {
                       local: "Las Flores",
                       visitante: "Covicenova",
-                      gl: null,
-                      gv: null,
+                      gl: 1,
+                      gv: 5,
                     },
                     {
                       local: "Pablan",
                       visitante: "Aviación Lezica",
-                      gl: null,
-                      gv: null,
+                      gl: 1,
+                      gv: 7,
                     },
                     {
                       local: "Ombú Jrs.",
                       visitante: "Libertad Washington",
-                      gl: null,
-                      gv: null,
+                      gl: 5,
+                      gv: 2,
                     },
                     {
                       local: "Estrella del Norte",
@@ -61304,20 +61304,20 @@ const ZONA_8_DB = {
                     {
                       local: "Bochas",
                       visitante: "Deportivo Uruguayo",
-                      gl: null,
-                      gv: null,
+                      gl: 2,
+                      gv: 2,
                     },
                     {
                       local: "Yegros",
                       visitante: "Urreta",
-                      gl: null,
-                      gv: null,
+                      gl: 0,
+                      gv: 5,
                     },
                     {
                       local: "San Francisco",
                       visitante: "Isidro Fynn",
-                      gl: null,
-                      gv: null,
+                      gl: 5,
+                      gv: 3,
                     },
                   ],
                 },
@@ -64398,8 +64398,8 @@ const ZONA_8_DB = {
                     {
                       local: "Pablan",
                       visitante: "Aviación Lezica",
-                      gl: null,
-                      gv: null,
+                      gl: 5,
+                      gv: 2,
                     },
                     {
                       local: "Ombú Jrs.",
@@ -64428,8 +64428,8 @@ const ZONA_8_DB = {
                     {
                       local: "Yegros",
                       visitante: "Urreta",
-                      gl: null,
-                      gv: null,
+                      gl: 2,
+                      gv: 4,
                     },
                     {
                       local: "San Francisco",
@@ -65952,8 +65952,8 @@ const ZONA_8_DB = {
                     {
                       local: "Las Flores",
                       visitante: "Covicenova",
-                      gl: null,
-                      gv: null,
+                      gl: 3,
+                      gv: 0,
                     },
                     {
                       local: "Pablan",
@@ -65994,8 +65994,8 @@ const ZONA_8_DB = {
                     {
                       local: "San Francisco",
                       visitante: "Isidro Fynn",
-                      gl: null,
-                      gv: null,
+                      gl: 0,
+                      gv: 3,
                     },
                   ],
                 },
@@ -67541,14 +67541,14 @@ const ZONA_8_DB = {
                     {
                       local: "Bochas",
                       visitante: "Deportivo Uruguayo",
-                      gl: null,
-                      gv: null,
+                      gl: 0,
+                      gv: 3,
                     },
                     {
                       local: "Yegros",
                       visitante: "Urreta",
-                      gl: null,
-                      gv: null,
+                      gl: 0,
+                      gv: 2,
                     },
                     {
                       local: "San Francisco",

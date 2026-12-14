@@ -10,8 +10,10203 @@ const ZONA_8_DB = {
       id: "prado",
       nombre: "Liga Prado",
       puntosPG: 2,
-      ultimaActualizacion: "",
+      ultimaActualizacion: "14/12/26",
       series: [
+        {
+          id: "prado-unica",
+          nombre: "Serie Única",
+          clubes: [
+            "San Francisco",//si
+            "Las Flores",//si
+            "Yegros",//si
+            "Bochas",//si
+            "Urreta",//si
+            "Malvín Alto",//si
+            "Deportivo Uruguayo",//si
+            "Estrella del Norte",//si
+            "3 de Abril",//si
+            "Ombú Jrs.",//si
+            "Cosmos Corinto",//si
+            "Libertad Washington",//si
+          ],
+          categorias: [
+            //2020
+            {
+              id: "2020",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Ombú Jrs.",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Libertad Washington",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Urreta",
+                      gl: 0,
+                      gv: 6,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Bochas",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Cosmos Corinto",
+                      gl: 4,
+                      gv: 0,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                //fecha 2
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Bochas",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "San Francisco",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Yegros",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Urreta",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 19,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 20,
+                  partidos: [
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 21,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 22,
+                  partidos: [
+                    {
+                      local: "3 de Abril",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },  
+               
+               
+                
+            
+
+
+
+
+
+
+
+
+
+              ],
+            },
+            //2019
+            {
+              id: "2019",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Ombú Jrs.",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Libertad Washington",
+                      gl: 6,
+                      gv: 0,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Urreta",
+                      gl: 2,
+                      gv: 2,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Bochas",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Cosmos Corinto",
+                      gl: 4,
+                      gv: 0,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "San Francisco",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 2
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Bochas",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "San Francisco",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Yegros",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Urreta",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 19,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 20,
+                  partidos: [
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 21,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 22,
+                  partidos: [
+                    {
+                      local: "3 de Abril",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },  
+               
+               
+                
+            
+
+
+
+
+
+
+
+
+
+              ],
+            },
+            //2018
+            {
+              id: "2018",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Bochas",
+                      gl: 4,
+                      gv: 0,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "San Francisco",
+                      gl: 6,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 2
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Bochas",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "San Francisco",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Yegros",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Urreta",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 19,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 20,
+                  partidos: [
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 21,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 22,
+                  partidos: [
+                    {
+                      local: "3 de Abril",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },  
+               
+               
+                
+            
+
+
+
+
+
+
+
+
+
+              ],
+            },
+            //2017
+            {
+              id: "2017",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Bochas",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "San Francisco",
+                      gl: 1,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 2
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Bochas",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "San Francisco",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Yegros",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Urreta",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 19,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 20,
+                  partidos: [
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 21,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 22,
+                  partidos: [
+                    {
+                      local: "3 de Abril",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },  
+               
+               
+                
+            
+
+
+
+
+
+
+
+
+
+              ],
+            },
+            //2016
+            {
+              id: "2016",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Bochas",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "San Francisco",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 2
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Bochas",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "San Francisco",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Yegros",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Urreta",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 19,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 20,
+                  partidos: [
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 21,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 22,
+                  partidos: [
+                    {
+                      local: "3 de Abril",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },  
+               
+               
+                
+            
+
+
+
+
+
+
+
+
+
+              ],
+            },
+            //2015
+            {
+              id: "2015",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Bochas",
+                      gl: 4,
+                      gv: 0,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "San Francisco",
+                      gl: 1,
+                      gv: 4,
+                    },
+                  ],
+                },
+                //fecha 2
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Bochas",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "San Francisco",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Yegros",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Urreta",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 19,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 20,
+                  partidos: [
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 21,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 22,
+                  partidos: [
+                    {
+                      local: "3 de Abril",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },  
+               
+               
+                
+            
+
+
+
+
+
+
+
+
+
+              ],
+            },
+            //2014
+            {
+              id: "2014",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Ombú Jrs.",
+                      gl: 1,
+                      gv: 6,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Libertad Washington",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Urreta",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Bochas",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Cosmos Corinto",
+                      gl: 0,
+                      gv: 8,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "San Francisco",
+                      gl: 1,
+                      gv: 4,
+                    },
+                  ],
+                },
+                //fecha 2
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Bochas",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "San Francisco",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Yegros",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Urreta",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 19,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 20,
+                  partidos: [
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 21,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 22,
+                  partidos: [
+                    {
+                      local: "3 de Abril",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },  
+               
+               
+                
+            
+
+
+
+
+
+
+
+
+
+              ],
+            },
+            //2013
+            {
+              id: "2013",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Ombú Jrs.",
+                      gl: 2,
+                      gv: 3,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Libertad Washington",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Urreta",
+                      gl: 1,
+                      gv: 5,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Bochas",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Cosmos Corinto",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "San Francisco",
+                      gl: 6,
+                      gv: 4,
+                    },
+                  ],
+                },
+                //fecha 2
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Bochas",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "San Francisco",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Yegros",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Urreta",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 19,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 20,
+                  partidos: [
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 21,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 22,
+                  partidos: [
+                    {
+                      local: "3 de Abril",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },  
+               
+               
+                
+            
+
+
+
+
+
+
+
+
+
+              ],
+            },
+            //2012
+            {
+              id: "2012",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Ombú Jrs.",
+                      gl: 0,
+                      gv: 8,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Libertad Washington",
+                      gl: 2,
+                      gv: 2,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Urreta",
+                      gl: 0,
+                      gv: 5,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Bochas",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Cosmos Corinto",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "San Francisco",
+                      gl: 6,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 2
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Bochas",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "San Francisco",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Yegros",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Urreta",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 19,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 20,
+                  partidos: [
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 21,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 22,
+                  partidos: [
+                    {
+                      local: "3 de Abril",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },  
+               
+               
+                
+            
+
+
+
+
+
+
+
+
+
+              ],
+            },
+            //sub 11 fem
+            {
+              id: "sub-11-fem",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Ombú Jrs.",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Libertad Washington",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Bochas",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Cosmos Corinto",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                //fecha 2
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Bochas",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "San Francisco",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Yegros",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Urreta",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 19,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 20,
+                  partidos: [
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 21,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 22,
+                  partidos: [
+                    {
+                      local: "3 de Abril",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },  
+               
+               
+                
+            
+
+
+
+
+
+
+
+
+
+              ],
+            },
+            //sub-13-fem
+            {
+              id: "sub-13-fem",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Bochas",
+                      gl: 4,
+                      gv: 0,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "San Francisco",
+                      gl: 1,
+                      gv: 6,
+                    },
+                  ],
+                },
+                //fecha 2
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Bochas",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "San Francisco",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Yegros",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Urreta",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 19,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "3 de Abril",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 20,
+                  partidos: [
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 21,
+                  partidos: [
+                    {
+                      local: "Las Flores",
+                      visitante: "Estrella del Norte",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Cosmos Corinto",
+                      visitante: "San Francisco",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Bochas",
+                      visitante: "Deportivo Uruguayo",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Urreta",
+                      visitante: "Yegros",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Libertad Washington",
+                      visitante: "Malvín Alto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Ombú Jrs.",
+                      visitante: "3 de Abril",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                {
+                  num: 22,
+                  partidos: [
+                    {
+                      local: "3 de Abril",
+                      visitante: "Las Flores",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Deportivo Uruguayo",
+                      visitante: "Cosmos Corinto",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Yegros",
+                      visitante: "Bochas",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Malvín Alto",
+                      visitante: "Urreta",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Estrella del Norte",
+                      visitante: "Libertad Washington",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "San Francisco",
+                      visitante: "Ombú Jrs.",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },  
+               
+               
+                
+            
+
+
+
+
+
+
+
+
+
+              ],
+            },
+          ],
+        }, 
         {
           id: "inicial-a",
           nombre: "Torneo Inicial - Grupo A",
@@ -77,7 +10272,7 @@ const ZONA_8_DB = {
                   num: 1,
                   partidos: [
                     { local: "Urreta", visitante: "Bochas", gl: null, gv: null },
-                    { local: "Cosmos Corinto", visitante: "Deportivo Uruguayo", gl: null, gv: null },
+                    { local: "Cosmos Corinto", visitante: "Deportivo Uruguayo", gl: 2, gv: 1 },
                     { local: "Estrella del Norte", visitante: "Libertad Washington", gl: null, gv: null },
                   ],
                 },
@@ -302,7 +10497,7 @@ const ZONA_8_DB = {
                   num: 1,
                   partidos: [
                     { local: "Urreta", visitante: "Bochas", gl: null, gv: null },
-                    { local: "Cosmos Corinto", visitante: "Deportivo Uruguayo", gl: null, gv: null },
+                    { local: "Cosmos Corinto", visitante: "Deportivo Uruguayo", gl: 2, gv: 2 },
                     { local: "Estrella del Norte", visitante: "Libertad Washington", gl: null, gv: null },
                   ],
                 },
@@ -6140,7 +16335,7 @@ const ZONA_8_DB = {
             "Dryco",
             "Exploradores",
           ],
-           categorias: [
+          categorias: [
             {
               id: "2019",
               sancionesApertura: {},
@@ -11401,6 +21596,4388 @@ const ZONA_8_DB = {
             "Sur2000",
             "Nueva Palmira",
             "Nvo. Amanecer",
+          ],
+          categorias: [
+            {
+              id: "2019",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1 (libre: Nvo. Amanecer)
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 5,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 2 (libre: Aebu)
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 3 (libre: R. del Reducto)
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 4 (libre: Sur2000)
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "R. del Reducto",
+                      gl: 6,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 5 (libre: Intermezzo)
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 6 (libre: Alas Rojas)
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 8,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "R. del Reducto",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 7 (libre: Nueva Palmira)
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Nuevo América",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Est. de la Unión",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 8 (libre: Nuevo América)
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nueva Palmira",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 9 (libre: Est. de la Unión)
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 5,
+                    },
+                  ],
+                },
+                //fecha 10 (libre: Nvo. Amanecer)
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Alas Rojas",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Sur2000",
+                      gl: 5,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 11 (libre: Aebu)
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nueva Palmira",
+                      gl: 8,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 12 (libre: R. del Reducto)
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 5,
+                    },
+                  ],
+                },
+                //fecha 13 (libre: Sur2000)
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 5,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 14 (libre: Intermezzo)
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 15 (libre: Alas Rojas)
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nueva Palmira",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Est. de la Unión",
+                      gl: 4,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 16 (libre: Nueva Palmira)
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 8,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 17 (libre: Nuevo América)
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Est. de la Unión",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 18 (libre: Est. de la Unión)
+                {
+                  num: 18,
+                  partidos: [
+                    // PDF: celda vacía (Nuevo América null - Nvo. Amanecer null); el Total del PDF no suma puntos de este partido, no hay marcador
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nvo. Amanecer",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "R. del Reducto",
+                      gl: 5,
+                      gv: 0,
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              id: "2018",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1 (libre: Nvo. Amanecer)
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nueva Palmira",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 2 (libre: Aebu)
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nvo. Amanecer",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Sur2000",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 3 (libre: R. del Reducto)
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 4 (libre: Sur2000)
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "R. del Reducto",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nvo. Amanecer",
+                      gl: 7,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 5 (libre: Intermezzo)
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Sur2000",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 4,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 6 (libre: Alas Rojas)
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 4,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "R. del Reducto",
+                      gl: 3,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 7 (libre: Nueva Palmira)
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Nuevo América",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Est. de la Unión",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 6,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 8 (libre: Nuevo América)
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nueva Palmira",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "R. del Reducto",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Intermezzo",
+                      gl: 1,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 9 (libre: Est. de la Unión)
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Aebu",
+                      gl: 1,
+                      gv: 5,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Sur2000",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 10 (libre: Nvo. Amanecer)
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Sur2000",
+                      gl: 1,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 11 (libre: Aebu)
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 5,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nueva Palmira",
+                      gl: 4,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 12 (libre: R. del Reducto)
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Sur2000",
+                      gl: 7,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Alas Rojas",
+                      gl: 2,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 13 (libre: Sur2000)
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 6,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Aebu",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 14 (libre: Intermezzo)
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Alas Rojas",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "R. del Reducto",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 15 (libre: Alas Rojas)
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nueva Palmira",
+                      gl: 3,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 16 (libre: Nueva Palmira)
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "R. del Reducto",
+                      gl: 8,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 17 (libre: Nuevo América)
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 8,
+                    },
+                  ],
+                },
+                //fecha 18 (libre: Est. de la Unión)
+                {
+                  num: 18,
+                  partidos: [
+                    // PDF: celda vacía (Nuevo América null - Nvo. Amanecer null); el Total del PDF no suma puntos de este partido, no hay marcador
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nvo. Amanecer",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nueva Palmira",
+                      gl: 7,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "R. del Reducto",
+                      gl: 6,
+                      gv: 1,
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              id: "2017",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1 (libre: Nvo. Amanecer)
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Est. de la Unión",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Intermezzo",
+                      gl: 5,
+                      gv: 2,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 4,
+                    },
+                  ],
+                },
+                //fecha 2 (libre: Aebu)
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nvo. Amanecer",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Sur2000",
+                      gl: 4,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 3 (libre: R. del Reducto)
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Aebu",
+                      gl: 3,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Est. de la Unión",
+                      gl: 7,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 4 (libre: Sur2000)
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "R. del Reducto",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 4,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nvo. Amanecer",
+                      gl: 3,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 5 (libre: Intermezzo)
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Sur2000",
+                      gl: 5,
+                      gv: 3,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Est. de la Unión",
+                      gl: 2,
+                      gv: 4,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 6 (libre: Alas Rojas)
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Intermezzo",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "R. del Reducto",
+                      gl: 1,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 7 (libre: Nueva Palmira)
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Nuevo América",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Est. de la Unión",
+                      gl: 2,
+                      gv: 2,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 8,
+                    },
+                  ],
+                },
+                //fecha 8 (libre: Nuevo América)
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nueva Palmira",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nvo. Amanecer",
+                      gl: 6,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "R. del Reducto",
+                      gl: 3,
+                      gv: 2,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Intermezzo",
+                      gl: 1,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 9 (libre: Est. de la Unión)
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Aebu",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Sur2000",
+                      gl: 7,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 10 (libre: Nvo. Amanecer)
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 4,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 11 (libre: Aebu)
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 4,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nueva Palmira",
+                      gl: 5,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 12 (libre: R. del Reducto)
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Sur2000",
+                      gl: 6,
+                      gv: 1,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nvo. Amanecer",
+                      gl: 4,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 7,
+                    },
+                  ],
+                },
+                //fecha 13 (libre: Sur2000)
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 4,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Aebu",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 14 (libre: Intermezzo)
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 6,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "R. del Reducto",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 15 (libre: Alas Rojas)
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nueva Palmira",
+                      gl: 4,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 16 (libre: Nueva Palmira)
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 3,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "R. del Reducto",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 17 (libre: Nuevo América)
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Sur2000",
+                      gl: 3,
+                      gv: 2,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 4,
+                    },
+                  ],
+                },
+                //fecha 18 (libre: Est. de la Unión)
+                {
+                  num: 18,
+                  partidos: [
+                    // PDF: celda vacía (Nuevo América null - Nvo. Amanecer null); el Total del PDF no suma puntos de este partido, no hay marcador
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nvo. Amanecer",
+                      gl: null,
+                      gv: null,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Intermezzo",
+                      gl: 1,
+                      gv: 5,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "R. del Reducto",
+                      gl: 8,
+                      gv: 1,
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              id: "2016",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1 (libre: Nvo. Amanecer)
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Intermezzo",
+                      gl: 5,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nueva Palmira",
+                      gl: 2,
+                      gv: 4,
+                    },
+                  ],
+                },
+                //fecha 2 (libre: Aebu)
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nvo. Amanecer",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nuevo América",
+                      gl: 4,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 3 (libre: R. del Reducto)
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 6,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 7,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Est. de la Unión",
+                      gl: 3,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 4 (libre: Sur2000)
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "R. del Reducto",
+                      gl: 2,
+                      gv: 2,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nuevo América",
+                      gl: 3,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nvo. Amanecer",
+                      gl: 5,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 5 (libre: Intermezzo)
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 5,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Aebu",
+                      gl: 1,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 6 (libre: Alas Rojas)
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Intermezzo",
+                      gl: 8,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nuevo América",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nvo. Amanecer",
+                      gl: 5,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "R. del Reducto",
+                      gl: 3,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 7 (libre: Nueva Palmira)
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Nuevo América",
+                      visitante: "Alas Rojas",
+                      gl: 2,
+                      gv: 2,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 5,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 4,
+                    },
+                  ],
+                },
+                //fecha 8 (libre: Nuevo América)
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nueva Palmira",
+                      gl: 3,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nvo. Amanecer",
+                      gl: 8,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Intermezzo",
+                      gl: 5,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 9 (libre: Est. de la Unión)
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nuevo América",
+                      gl: 0,
+                      gv: 5,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Aebu",
+                      gl: 7,
+                      gv: 1,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Alas Rojas",
+                      gl: 2,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 10 (libre: Nvo. Amanecer)
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Aebu",
+                      gl: 6,
+                      gv: 1,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nuevo América",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Sur2000",
+                      gl: 4,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 11 (libre: Aebu)
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "R. del Reducto",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Est. de la Unión",
+                      gl: 2,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Intermezzo",
+                      gl: 3,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 12 (libre: R. del Reducto)
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Sur2000",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nuevo América",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 13 (libre: Sur2000)
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Intermezzo",
+                      gl: 4,
+                      gv: 1,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Aebu",
+                      gl: 4,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 7,
+                    },
+                  ],
+                },
+                //fecha 14 (libre: Intermezzo)
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "R. del Reducto",
+                      gl: 5,
+                      gv: 1,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nvo. Amanecer",
+                      gl: 4,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nuevo América",
+                      gl: 0,
+                      gv: 7,
+                    },
+                  ],
+                },
+                //fecha 15 (libre: Alas Rojas)
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 8,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Sur2000",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Aebu",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 16 (libre: Nueva Palmira)
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nuevo América",
+                      gl: 3,
+                      gv: 3,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Intermezzo",
+                      gl: 4,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "R. del Reducto",
+                      gl: 1,
+                      gv: 5,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 17 (libre: Nuevo América)
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 8,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Aebu",
+                      gl: 3,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 18 (libre: Est. de la Unión)
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nvo. Amanecer",
+                      gl: 7,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 6,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Intermezzo",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "R. del Reducto",
+                      gl: 1,
+                      gv: 2,
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              id: "2015",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1 (libre: Nvo. Amanecer)
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Est. de la Unión",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 5,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Intermezzo",
+                      gl: 4,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 2 (libre: Aebu)
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nvo. Amanecer",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nuevo América",
+                      gl: 4,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 3 (libre: R. del Reducto)
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Intermezzo",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 4,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 4,
+                    },
+                  ],
+                },
+                //fecha 4 (libre: Sur2000)
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Alas Rojas",
+                      gl: 4,
+                      gv: 1,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nuevo América",
+                      gl: 5,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 5 (libre: Intermezzo)
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Est. de la Unión",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 8,
+                    },
+                  ],
+                },
+                //fecha 6 (libre: Alas Rojas)
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nuevo América",
+                      gl: 6,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 7 (libre: Nueva Palmira)
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Nuevo América",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Sur2000",
+                      gl: 3,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 8 (libre: Nuevo América)
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nvo. Amanecer",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "R. del Reducto",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Intermezzo",
+                      gl: 3,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 9 (libre: Est. de la Unión)
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Sur2000",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 10 (libre: Nvo. Amanecer)
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nuevo América",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 11 (libre: Aebu)
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "R. del Reducto",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 4,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 5,
+                    },
+                  ],
+                },
+                //fecha 12 (libre: R. del Reducto)
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Sur2000",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nvo. Amanecer",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nuevo América",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 13 (libre: Sur2000)
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Intermezzo",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Aebu",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 14 (libre: Intermezzo)
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nvo. Amanecer",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nuevo América",
+                      gl: 4,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 15 (libre: Alas Rojas)
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Est. de la Unión",
+                      gl: 2,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 16 (libre: Nueva Palmira)
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nuevo América",
+                      gl: 7,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "R. del Reducto",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nvo. Amanecer",
+                      gl: 0,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 17 (libre: Nuevo América)
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Sur2000",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 18 (libre: Est. de la Unión)
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nvo. Amanecer",
+                      gl: 0,
+                      gv: 6,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nueva Palmira",
+                      gl: 4,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Intermezzo",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "R. del Reducto",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              id: "2014",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1 (libre: Nvo. Amanecer)
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "R. del Reducto",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 2,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nueva Palmira",
+                      gl: 2,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 2 (libre: Aebu)
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nvo. Amanecer",
+                      gl: 8,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Sur2000",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nuevo América",
+                      gl: 3,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 3 (libre: R. del Reducto)
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Aebu",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 8,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 4,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Est. de la Unión",
+                      gl: 4,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 4 (libre: Sur2000)
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "R. del Reducto",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Alas Rojas",
+                      gl: 3,
+                      gv: 2,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nuevo América",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nvo. Amanecer",
+                      gl: 6,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 5 (libre: Intermezzo)
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Sur2000",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nueva Palmira",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 5,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 4,
+                    },
+                  ],
+                },
+                //fecha 6 (libre: Alas Rojas)
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nvo. Amanecer",
+                      gl: 5,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "R. del Reducto",
+                      gl: 1,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 7 (libre: Nueva Palmira)
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Nuevo América",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 4,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Est. de la Unión",
+                      gl: 2,
+                      gv: 4,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 8 (libre: Nuevo América)
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nueva Palmira",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nvo. Amanecer",
+                      gl: 8,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 9 (libre: Est. de la Unión)
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nuevo América",
+                      gl: 0,
+                      gv: 8,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Aebu",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 2,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Alas Rojas",
+                      gl: 3,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 10 (libre: Nvo. Amanecer)
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Aebu",
+                      gl: 4,
+                      gv: 2,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nuevo América",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Alas Rojas",
+                      gl: 2,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Sur2000",
+                      gl: 1,
+                      gv: 5,
+                    },
+                  ],
+                },
+                //fecha 11 (libre: Aebu)
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 8,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Est. de la Unión",
+                      gl: 4,
+                      gv: 1,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nueva Palmira",
+                      gl: 4,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 12 (libre: R. del Reducto)
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nuevo América",
+                      gl: 0,
+                      gv: 4,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 13 (libre: Sur2000)
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Aebu",
+                      gl: 5,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 8,
+                    },
+                  ],
+                },
+                //fecha 14 (libre: Intermezzo)
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Alas Rojas",
+                      gl: 4,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nvo. Amanecer",
+                      gl: 8,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nuevo América",
+                      gl: 0,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 15 (libre: Alas Rojas)
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nueva Palmira",
+                      gl: 4,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Sur2000",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Aebu",
+                      gl: 1,
+                      gv: 9,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 16 (libre: Nueva Palmira)
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nuevo América",
+                      gl: 4,
+                      gv: 2,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "R. del Reducto",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nvo. Amanecer",
+                      gl: 8,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 17 (libre: Nuevo América)
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 4,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Sur2000",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Aebu",
+                      gl: 4,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 18 (libre: Est. de la Unión)
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nueva Palmira",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Intermezzo",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              id: "2013",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1 (libre: Nvo. Amanecer)
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 4,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Intermezzo",
+                      gl: 3,
+                      gv: 7,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 2 (libre: Aebu)
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nvo. Amanecer",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Sur2000",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Alas Rojas",
+                      gl: 2,
+                      gv: 3,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nuevo América",
+                      gl: 8,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 3 (libre: R. del Reducto)
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 4,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nueva Palmira",
+                      gl: 2,
+                      gv: 6,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Est. de la Unión",
+                      gl: 2,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 4 (libre: Sur2000)
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "R. del Reducto",
+                      gl: 4,
+                      gv: 2,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nuevo América",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nvo. Amanecer",
+                      gl: 7,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 5 (libre: Intermezzo)
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Sur2000",
+                      gl: 6,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 8,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 4,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 6 (libre: Alas Rojas)
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Intermezzo",
+                      gl: 5,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nuevo América",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nvo. Amanecer",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "R. del Reducto",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 7 (libre: Nueva Palmira)
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Nuevo América",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Est. de la Unión",
+                      gl: 4,
+                      gv: 1,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Aebu",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 8,
+                    },
+                  ],
+                },
+                //fecha 8 (libre: Nuevo América)
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "R. del Reducto",
+                      gl: 2,
+                      gv: 3,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 9 (libre: Est. de la Unión)
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Aebu",
+                      gl: 6,
+                      gv: 1,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Sur2000",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 4,
+                    },
+                  ],
+                },
+                //fecha 10 (libre: Nvo. Amanecer)
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Aebu",
+                      gl: 4,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Alas Rojas",
+                      gl: 4,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Sur2000",
+                      gl: 7,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 11 (libre: Aebu)
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "R. del Reducto",
+                      gl: 2,
+                      gv: 3,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 3,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 8,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Intermezzo",
+                      gl: 1,
+                      gv: 9,
+                    },
+                  ],
+                },
+                //fecha 12 (libre: R. del Reducto)
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Sur2000",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nvo. Amanecer",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nuevo América",
+                      gl: 8,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Alas Rojas",
+                      gl: 3,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 13 (libre: Sur2000)
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 4,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Aebu",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 5,
+                    },
+                  ],
+                },
+                //fecha 14 (libre: Intermezzo)
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 4,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "R. del Reducto",
+                      gl: 9,
+                      gv: 1,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nvo. Amanecer",
+                      gl: 4,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nuevo América",
+                      gl: 4,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 15 (libre: Alas Rojas)
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nueva Palmira",
+                      gl: 2,
+                      gv: 5,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Aebu",
+                      gl: 0,
+                      gv: 4,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 16 (libre: Nueva Palmira)
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nuevo América",
+                      gl: 4,
+                      gv: 2,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "R. del Reducto",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nvo. Amanecer",
+                      gl: 1,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 17 (libre: Nuevo América)
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 8,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Sur2000",
+                      gl: 6,
+                      gv: 1,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Aebu",
+                      gl: 3,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 18 (libre: Est. de la Unión)
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nvo. Amanecer",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 5,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 4,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "R. del Reducto",
+                      gl: 4,
+                      gv: 1,
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              id: "2012",
+              sancionesApertura: {},
+              sancionesClausura: {},
+              fechas: [
+                //fecha 1 (libre: Nvo. Amanecer)
+                {
+                  num: 1,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Est. de la Unión",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "R. del Reducto",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 2 (libre: Aebu)
+                {
+                  num: 2,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nvo. Amanecer",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 4,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 8,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 3 (libre: R. del Reducto)
+                {
+                  num: 3,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 6,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nueva Palmira",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Est. de la Unión",
+                      gl: 5,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 4 (libre: Sur2000)
+                {
+                  num: 4,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "R. del Reducto",
+                      gl: 4,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 5,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nuevo América",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nvo. Amanecer",
+                      gl: 3,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 5 (libre: Intermezzo)
+                {
+                  num: 5,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Sur2000",
+                      gl: 6,
+                      gv: 3,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Est. de la Unión",
+                      gl: 0,
+                      gv: 4,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 0,
+                    },
+                  ],
+                },
+                //fecha 6 (libre: Alas Rojas)
+                {
+                  num: 6,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Intermezzo",
+                      gl: 3,
+                      gv: 4,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nuevo América",
+                      gl: 0,
+                      gv: 5,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nvo. Amanecer",
+                      gl: 5,
+                      gv: 2,
+                    },
+                    // PDF: celda vacía (Est. de la Unión null - R. del Reducto null); el Total del PDF no suma puntos de este partido, no hay marcador
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "R. del Reducto",
+                      gl: null,
+                      gv: null,
+                    },
+                  ],
+                },
+                //fecha 7 (libre: Nueva Palmira)
+                {
+                  num: 7,
+                  partidos: [
+                    {
+                      local: "Nuevo América",
+                      visitante: "Alas Rojas",
+                      gl: 1,
+                      gv: 6,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Est. de la Unión",
+                      gl: 8,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 2,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Sur2000",
+                      gl: 0,
+                      gv: 4,
+                    },
+                  ],
+                },
+                //fecha 8 (libre: Nuevo América)
+                {
+                  num: 8,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nvo. Amanecer",
+                      gl: 8,
+                      gv: 0,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "R. del Reducto",
+                      gl: 1,
+                      gv: 6,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 9 (libre: Est. de la Unión)
+                {
+                  num: 9,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nuevo América",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Aebu",
+                      gl: 5,
+                      gv: 1,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Sur2000",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 4,
+                    },
+                  ],
+                },
+                //fecha 10 (libre: Nvo. Amanecer)
+                {
+                  num: 10,
+                  partidos: [
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Aebu",
+                      gl: 5,
+                      gv: 1,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Nuevo América",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Alas Rojas",
+                      gl: 0,
+                      gv: 4,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Sur2000",
+                      gl: 2,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 11 (libre: Aebu)
+                {
+                  num: 11,
+                  partidos: [
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "R. del Reducto",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nueva Palmira",
+                      gl: 3,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 12 (libre: R. del Reducto)
+                {
+                  num: 12,
+                  partidos: [
+                    {
+                      local: "Aebu",
+                      visitante: "Sur2000",
+                      gl: 1,
+                      gv: 2,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nvo. Amanecer",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Nuevo América",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Alas Rojas",
+                      gl: 2,
+                      gv: 10,
+                    },
+                  ],
+                },
+                //fecha 13 (libre: Sur2000)
+                {
+                  num: 13,
+                  partidos: [
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 5,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Aebu",
+                      gl: 5,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Est. de la Unión",
+                      gl: 2,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 6,
+                    },
+                  ],
+                },
+                //fecha 14 (libre: Intermezzo)
+                {
+                  num: 14,
+                  partidos: [
+                    {
+                      local: "Sur2000",
+                      visitante: "Alas Rojas",
+                      gl: 2,
+                      gv: 6,
+                    },
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Nvo. Amanecer",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nuevo América",
+                      gl: 0,
+                      gv: 3,
+                    },
+                  ],
+                },
+                //fecha 15 (libre: Alas Rojas)
+                {
+                  num: 15,
+                  partidos: [
+                    {
+                      local: "Intermezzo",
+                      visitante: "Nueva Palmira",
+                      gl: 1,
+                      gv: 0,
+                    },
+                    {
+                      local: "Nuevo América",
+                      visitante: "Sur2000",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Aebu",
+                      gl: 2,
+                      gv: 1,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 16 (libre: Nueva Palmira)
+                {
+                  num: 16,
+                  partidos: [
+                    {
+                      local: "Alas Rojas",
+                      visitante: "Nuevo América",
+                      gl: 3,
+                      gv: 0,
+                    },
+                    {
+                      local: "Est. de la Unión",
+                      visitante: "Intermezzo",
+                      gl: 0,
+                      gv: 5,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "R. del Reducto",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Nvo. Amanecer",
+                      gl: 3,
+                      gv: 2,
+                    },
+                  ],
+                },
+                //fecha 17 (libre: Nuevo América)
+                {
+                  num: 17,
+                  partidos: [
+                    {
+                      local: "Nueva Palmira",
+                      visitante: "Est. de la Unión",
+                      gl: 1,
+                      gv: 3,
+                    },
+                    {
+                      local: "Nvo. Amanecer",
+                      visitante: "Alas Rojas",
+                      gl: 2,
+                      gv: 9,
+                    },
+                    {
+                      local: "R. del Reducto",
+                      visitante: "Sur2000",
+                      gl: 3,
+                      gv: 1,
+                    },
+                    {
+                      local: "Intermezzo",
+                      visitante: "Aebu",
+                      gl: 1,
+                      gv: 1,
+                    },
+                  ],
+                },
+                //fecha 18 (libre: Est. de la Unión)
+                {
+                  num: 18,
+                  partidos: [
+                    {
+                      local: "Nuevo América",
+                      visitante: "Nvo. Amanecer",
+                      gl: 1,
+                      gv: 1,
+                    },
+                    {
+                      local: "Aebu",
+                      visitante: "Nueva Palmira",
+                      gl: 0,
+                      gv: 1,
+                    },
+                    {
+                      local: "Sur2000",
+                      visitante: "Intermezzo",
+                      gl: 2,
+                      gv: 2,
+                    },
+                    {
+                      local: "Alas Rojas",
+                      visitante: "R. del Reducto",
+                      gl: 1,
+                      gv: 2,
+                    },
+                  ],
+                },
+              ],
+            },
           ],
         },
         // ================= SUB 11 FEM =================
