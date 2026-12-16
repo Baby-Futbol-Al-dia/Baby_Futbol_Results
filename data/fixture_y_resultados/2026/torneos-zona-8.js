@@ -852,8 +852,8 @@ const TORNEOS_ZONA_8 = {
             { 
               nombre: "Final", 
               partidos: [
-                { id: "F1", local: { ganador: "S1" }, visitante: { ganador: "S2" } },
-                { id: "T1", titulo: "Tercer puesto", local: { perdedor: "S1" }, visitante: { perdedor: "S2" } },
+                { id: "F1", local: { ganador: "S1" }, visitante: { ganador: "S2" },gl:1,gv:2},
+                { id: "T1", titulo: "Tercer puesto", local: { perdedor: "S1" }, visitante: { perdedor: "S2" },gl:"1(1)",gv:"1(3)"},
               ] 
             },
           ],
