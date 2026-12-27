@@ -853,7 +853,7 @@ const TORNEOS_ZONA_8 = {
               nombre: "Final", 
               partidos: [
                 { id: "F1", local: { ganador: "S1" }, visitante: { ganador: "S2" },gl:1,gv:2},
-                { id: "T1", titulo: "Tercer puesto", local: { perdedor: "S1" }, visitante: { perdedor: "S2" },gl:"1(1)",gv:"1(3)"},
+                { id: "T1", titulo: "Tercer puesto", local: { perdedor: "S1" }, visitante: { perdedor: "S2" }, gl: 1, gv: 1, ganaPen: "Celtic Jrs." }, // 1-1 y ganó Celtic en los penales (se desconoce el marcador de los penales)
               ] 
             },
           ],

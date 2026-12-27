@@ -768,6 +768,8 @@ function renderizarTablaEnHTML(tbodyElement, datosTabla) {
 //                                              (serie: id, número o "Serie 5"; si ponés un club, se toma ese club)
 // Penales: se pueden escribir en gl / gv como texto, ej. gl: "3(4)", gv: "3(2)" (o con pl / pv aparte).
 // pl / pv = penales (solo si hubo empate). Opcional en cualquier lado: texto: "Ganador C1".
+// ganaPen = si hubo empate y se sabe quién ganó por penales pero NO el resultado de los penales, se anota solo el
+//   ganador (sin inventar números): ganaPen: "visitante" | "local" | "Celtic Jrs." (el nombre del club).
 // Opcionales por partido: fecha ("4/7/24"), sede ("Club"), titulo ("Tercer puesto").
 // (Este bloque es igual en app.js y en generador.html.)
 // Acepta goles como número (3) o como texto con penales entre paréntesis ("3(4)").
@@ -785,6 +787,17 @@ function llaveGanador(p) {
   if (p.gl > p.gv) return "local";
   if (p.gl < p.gv) return "visitante";
   if (p.pl != null && p.pv != null && p.pl !== p.pv) return p.pl > p.pv ? "local" : "visitante";
+  if (p.gp === "local" || p.gp === "visitante") return p.gp; // ganó por penales, sin marcador de penales
+  return null;
+}
+
+// ganaPen puede ser "local", "visitante" o el nombre del club que ganó. Devuelve "local" / "visitante" / null.
+function llaveLadoPenales(v, loc, vis) {
+  if (v == null || v === "") return null;
+  const t = llaveNorm(v);
+  if (t === "local" || t === "visitante") return t;
+  if (loc && loc.ok && llaveNorm(loc.nombre) === t) return "local";
+  if (vis && vis.ok && llaveNorm(vis.nombre) === t) return "visitante";
   return null;
 }
 
@@ -924,6 +937,19 @@ function resolverLlave(serie, liga) {
     if (p.id) memo[p.id] = out; // antes de resolver los lados, por si hay referencias cruzadas
     out.local = lado(p.local);
     out.visitante = lado(p.visitante);
+    // Penales sin marcador (ganaPen): solo vale si el partido terminó empatado; si no, se ignora y se avisa por consola
+    if (p.ganaPen != null && p.ganaPen !== "") {
+      const empate = pen.gl != null && pen.gv != null && pen.gl === pen.gv;
+      const lg = llaveLadoPenales(p.ganaPen, out.local, out.visitante);
+      const quien = p.id ? p.id + ": " : "";
+      if (!empate) avisos.push(quien + "ganaPen se ignora porque el partido no terminó empatado");
+      else if (!lg) avisos.push(quien + 'ganaPen "' + p.ganaPen + '" no coincide con ninguno de los dos equipos');
+      else if (pen.pl != null && pen.pv != null && pen.pl !== pen.pv) {
+        // con marcador de penales manda el marcador; ganaPen solo se usa si no hay marcador
+        if ((pen.pl > pen.pv ? "local" : "visitante") !== lg) avisos.push(quien + "ganaPen contradice el marcador de los penales (manda el marcador)");
+      } else pen.gp = lg;
+    }
+    out.gp = pen.gp || null; // lado que ganó por penales sin marcador de penales
     out.ganador = llaveGanador(pen);
     return out;
   }
@@ -979,6 +1005,14 @@ function obtenerContenedorLlave(crear) {
       #contenedor-llave { margin: 1rem 0 2rem; background: #fff; padding: 20px 16px 12px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
       .llave-campeon { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 auto 18px; max-width: 420px; padding: 10px 18px; border-radius: 999px; background: linear-gradient(90deg, #fde68a, #fbbf24); border: 2px solid #f59e0b; color: #1e3a8a; font-size: 1.05rem; box-shadow: 0 3px 8px rgba(245,158,11,.35); }
       .llave-campeon img { width: 30px; height: 30px; object-fit: contain; }
+      .llave-podio { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 0 auto 18px; }
+      .llave-podio .llave-campeon { margin: 0 auto; }
+      .llave-tercer { display: flex; align-items: center; justify-content: center; gap: 8px; max-width: 420px; padding: 6px 16px; border-radius: 999px; background: linear-gradient(90deg, #fde4cf, #e8b27a); border: 2px solid #c2763a; color: #1e3a8a; font-size: .95rem; box-shadow: 0 2px 6px rgba(194,118,58,.35); }
+      .llave-tercer img { width: 24px; height: 24px; object-fit: contain; }
+      .llave-podio-fila { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+      .llave-sub { display: flex; align-items: center; justify-content: center; gap: 8px; max-width: 420px; padding: 6px 16px; border-radius: 999px; background: linear-gradient(90deg, #f1f5f9, #cbd5e1); border: 2px solid #94a3b8; color: #1e3a8a; font-size: .95rem; box-shadow: 0 2px 6px rgba(100,116,139,.35); }
+      .llave-sub img { width: 24px; height: 24px; object-fit: contain; }
+      .llave-partido.tercero .llave-eq.gana { background: #fde4cf; }
       .llave-scroll { overflow-x: auto; padding-bottom: 12px; }
       .llave-lienzo { position: relative; margin: 0 auto; }
       .llave-titulo { position: absolute; top: 0; text-align: center; }
@@ -1078,14 +1112,22 @@ function renderizarLlave(serie, liga) {
   const modoCuadro = !!o;
   if (o) { o.GY = 16; o.HEAD = 40; o.H = hayCancha ? 112 : 94; }
 
-  // Campeón: el ganador de la final (último partido sin título, como "Tercer puesto")
-  const final = (res.rondas[ultima].partidos || []).find((m) => !m.titulo) || null;
-  const campeon = final && final.ganador && final[final.ganador].ok ? final[final.ganador].nombre : null;
-  const banner = campeon
-    ? `<div class="llave-campeon">🏆 <span>Campeón${res.catId ? " " + esc(res.catId) : ""}:</span> <img src="${obtenerEscudo(campeon)}" alt="" onerror="this.style.display='none'" /> <strong>${esc(campeon)}</strong></div>`
-    : "";
-
-  const fila = (m, lado, esFinal) => {
+    // Campeón: el ganador de la final (último partido sin título, como "Tercer puesto")
+    const final = (res.rondas[ultima].partidos || []).find((m) => !m.titulo) || null;
+    const campeon = final && final.ganador && final[final.ganador].ok ? final[final.ganador].nombre : null;
+    // Tercer puesto: el ganador del partido titulado "Tercer puesto" (cuando ya se jugó)
+    const terPartido = res.rondas.reduce((a, r) => a.concat(r.partidos || []), []).find((m) => /tercer/i.test(m.titulo || ""));
+    const tercer = terPartido && terPartido.ganador && terPartido[terPartido.ganador].ok ? terPartido[terPartido.ganador].nombre : null;
+    const pastilla = (clase, icono, etiqueta, club) =>
+    `<div class="${clase}">${icono} <span>${etiqueta}</span> <img src="${obtenerEscudo(club)}" alt="" onerror="this.style.display='none'" /> <strong>${esc(club)}</strong></div>`;
+    const chipCampeon = campeon ? pastilla("llave-campeon", "🏆", `Campeón${res.catId ? " " + esc(res.catId) : ""}:`, campeon) : "";
+    const chipTercero = tercer ? pastilla("llave-tercer", "🥉", "Tercer puesto:", tercer) : "";
+    // Subcampeón: el que perdió la final
+    const ladoSub = final && final.ganador ? (final.ganador === "local" ? "visitante" : "local") : null;
+    const subcampeon = campeon && ladoSub && final[ladoSub].ok ? final[ladoSub].nombre : null;
+    const chipSub = subcampeon ? pastilla("llave-sub", "🥈", "Subcampeón:", subcampeon) : "";
+    const filaPodio = chipSub || chipTercero ? `<div class="llave-podio-fila">${chipSub}${chipTercero}</div>` : "";
+    const banner = chipCampeon || filaPodio ? `<div class="llave-podio">${chipCampeon}${filaPodio}</div>` : "";    const fila = (m, lado, esFinal, esTer) => {
     const l = m[lado];
     const gano = m.ganador === lado;
     const clases = "llave-eq" + (gano ? " gana" : "") + (l.ok ? "" : " pend");
@@ -1093,20 +1135,22 @@ function renderizarLlave(serie, liga) {
     const g = lado === "local" ? m.gl : m.gv;
     const pen = lado === "local" ? m.pl : m.pv;
     const hayPen = m.pl != null && m.pv != null;
-    const goles = g == null ? "" : `${g}${hayPen && pen != null ? ` <small>(${pen})</small>` : ""}`;
+    const marcaP = hayPen && pen != null ? ` <small>(${pen})</small>` : m.gp === lado && !hayPen ? ' <small title="Ganó por penales">(P)</small>' : "";
+    const goles = g == null ? "" : `${g}${marcaP}`;
     const pos = l.etiqueta ? `<span class="llave-pos">${esc(l.etiqueta)}</span> ` : "";
-    return `<div class="${clases}">${img}<span class="llave-nom" title="${esc(l.nombre)}">${esFinal && gano ? "🏆 " : ""}${pos}${esc(l.nombre)}</span><span class="llave-gol">${goles}</span></div>`;
+    return `<div class="${clases}">${img}<span class="llave-nom" title="${esc(l.nombre)}">${esFinal && gano ? "🏆 " : esTer && gano ? "🥉 " : ""}${pos}${esc(l.nombre)}</span><span class="llave-gol">${goles}</span></div>`;
   };
 
   const cuerpoPartido = (m, ri) => {
     const fin = m.gl != null && m.gv != null;
-    const conPen = fin && m.pl != null && m.pv != null;
+    const conPen = fin && ((m.pl != null && m.pv != null) || !!m.gp);
     const estado = fin ? (conPen ? "Fin (P)" : "Fin") : "";
     const esFinal = ri === ultima && !m.titulo;
-    const clase = "llave-partido" + (esFinal ? " final" : "") + (/tercer/i.test(m.titulo || "") ? " tercero" : "");
+    const esTer = /tercer/i.test(m.titulo || "");
+    const clase = "llave-partido" + (esFinal ? " final" : "") + (esTer ? " tercero" : "");
     const cab = `<div class="llave-cab"><span>${m.titulo ? `<strong>${esc(m.titulo)}</strong>` : ""}${m.titulo && m.fecha ? " · " : ""}${esc(m.fecha || "")}</span>${estado ? `<span class="llave-estado">${estado}</span>` : ""}</div>`;
     const sede = hayCancha ? `<div class="llave-sede">${m.sede ? "📍 Sede: " + esc(m.sede) : ""}</div>` : "";
-    return { clase, esFinal, interior: `${cab}${sede}${fila(m, "local", esFinal)}${fila(m, "visitante", esFinal)}` };
+    return { clase, esFinal, interior: `${cab}${sede}${fila(m, "local", esFinal, esTer)}${fila(m, "visitante", esFinal, esTer)}` };
   };
 
   // ================= MODO CUADRO (pantallas anchas) =================

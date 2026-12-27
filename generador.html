@@ -599,6 +599,8 @@
   //                                              (serie: id, número o "Serie 5"; si ponés un club, se toma ese club)
   // Penales: se pueden escribir en gl / gv como texto, ej. gl: "3(4)", gv: "3(2)" (o con pl / pv aparte).
 // pl / pv = penales (solo si hubo empate). Opcional en cualquier lado: texto: "Ganador C1".
+// ganaPen = si hubo empate y se sabe quién ganó por penales pero NO el resultado de los penales, se anota solo el
+//   ganador (sin inventar números): ganaPen: "visitante" | "local" | "Celtic Jrs." (el nombre del club).
   // Opcionales por partido: fecha ("4/7/24"), sede ("Club"), titulo ("Tercer puesto").
   // (Este bloque es igual en app.js y en generador.html.)
   // Acepta goles como número (3) o como texto con penales entre paréntesis ("3(4)").
@@ -616,6 +618,17 @@
     if (p.gl > p.gv) return "local";
     if (p.gl < p.gv) return "visitante";
     if (p.pl != null && p.pv != null && p.pl !== p.pv) return p.pl > p.pv ? "local" : "visitante";
+    if (p.gp === "local" || p.gp === "visitante") return p.gp; // ganó por penales, sin marcador de penales
+    return null;
+  }
+
+  // ganaPen puede ser "local", "visitante" o el nombre del club que ganó. Devuelve "local" / "visitante" / null.
+  function llaveLadoPenales(v, loc, vis) {
+    if (v == null || v === "") return null;
+    const t = llaveNorm(v);
+    if (t === "local" || t === "visitante") return t;
+    if (loc && loc.ok && llaveNorm(loc.nombre) === t) return "local";
+    if (vis && vis.ok && llaveNorm(vis.nombre) === t) return "visitante";
     return null;
   }
 
@@ -755,6 +768,19 @@
       if (p.id) memo[p.id] = out; // antes de resolver los lados, por si hay referencias cruzadas
       out.local = lado(p.local);
       out.visitante = lado(p.visitante);
+      // Penales sin marcador (ganaPen): solo vale si el partido terminó empatado; si no, se ignora y se avisa por consola
+      if (p.ganaPen != null && p.ganaPen !== "") {
+        const empate = pen.gl != null && pen.gv != null && pen.gl === pen.gv;
+        const lg = llaveLadoPenales(p.ganaPen, out.local, out.visitante);
+        const quien = p.id ? p.id + ": " : "";
+        if (!empate) avisos.push(quien + "ganaPen se ignora porque el partido no terminó empatado");
+        else if (!lg) avisos.push(quien + 'ganaPen "' + p.ganaPen + '" no coincide con ninguno de los dos equipos');
+        else if (pen.pl != null && pen.pv != null && pen.pl !== pen.pv) {
+          // con marcador de penales manda el marcador; ganaPen solo se usa si no hay marcador
+          if ((pen.pl > pen.pv ? "local" : "visitante") !== lg) avisos.push(quien + "ganaPen contradice el marcador de los penales (manda el marcador)");
+        } else pen.gp = lg;
+      }
+      out.gp = pen.gp || null; // lado que ganó por penales sin marcador de penales
       out.ganador = llaveGanador(pen);
       return out;
     }
@@ -904,7 +930,7 @@
           ctx.save(); rr(ctx, mm.x, mm.y, o.CW, o.H, 10); ctx.clip(); ctx.fillStyle = franja; ctx.fillRect(mm.x, mm.y, o.CW, 5); ctx.restore();
           ctx.lineWidth = 1; ctx.strokeStyle = "#e2e8f0"; rr(ctx, mm.x, mm.y, o.CW, o.H, 10); ctx.stroke();
 
-          var fin = mm.gl != null && mm.gv != null, conPen = fin && mm.pl != null && mm.pv != null;
+          var fin = mm.gl != null && mm.gv != null, conPen = fin && ((mm.pl != null && mm.pv != null) || !!mm.gp);
           ctx.textBaseline = "middle"; ctx.textAlign = "left"; ctx.fillStyle = "#64748b";
           var cab = (mm.titulo ? mm.titulo + (mm.fecha ? " · " : "") : "") + (mm.fecha || "");
           fuente(ctx, mm.titulo ? 700 : 500, 14); ctx.fillText(cab, mm.x + 12, mm.y + 20);
@@ -942,6 +968,7 @@
               ctx.textAlign = "right"; ctx.fillStyle = gano ? "#0f172a" : "#64748b";
               var xr = mm.x + o.CW - 14;
               if (conPen && pn != null) { fuente(ctx, 500, 14); ctx.fillText("(" + pn + ")", xr, cy); xr -= ctx.measureText("(" + pn + ")").width + 6; }
+              else if (mm.gp === lado) { fuente(ctx, 500, 14); ctx.fillText("(P)", xr, cy); xr -= ctx.measureText("(P)").width + 6; }
               fuente(ctx, gano ? 800 : 600, 19); ctx.fillText(String(g), xr, cy);
             }
           });

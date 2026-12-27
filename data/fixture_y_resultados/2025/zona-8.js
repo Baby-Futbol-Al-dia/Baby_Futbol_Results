@@ -11055,7 +11055,7 @@ const ZONA_8_DB = {
       nombre: "Liga Palermo",
       escudo: "ruta/de/tu/imagen/palermo.png", // <--- Agrega la ruta aquí
       puntosPG: 2,
-      ultimaActualizacion: "23/11/2026",
+      ultimaActualizacion: "16/12/2026",
       series: [
         // ================= SERIE ROJA =================
         {
@@ -25980,42 +25980,7 @@ const ZONA_8_DB = {
             },
           ],
         },
-        // ================= SUB 11 FEM =================
-        {
-          id: "palermo-SUB11",
-          nombre: "Serie sub-11-fem",
-          clubes: [
-            "Urunday",
-            "Poco Sitio",
-            "Mirador",
-            "Est. de la Unión",
-            "La Picada",
-            "Rayo Rojo",
-            "Unión Vecinal",
-            "Alas Rojas",
-            "Dep. Oriental",
-          ],
-        },
-        // ================= SUB 13 FEM =================
-        {
-          id: "palermo-SUB13",
-          nombre: "Serie sub-13-fem",
-          clubes: [
-            "Mirador",
-            "Unión Vecinal CEL",
-            "Maeso",
-            "Alas Rojas",
-            "Rayo Rojo",
-            "Urunday",
-            "Dep. Oriental",
-            "Enrique López",
-            "Est. de la Unión",
-            "Stockolmo",
-            "Euskal Erria",
-            "Poco Sitio",
-            "Unión Vecinal AM",
-          ],
-        },
+
       ],
     },
     //liga paso molino
