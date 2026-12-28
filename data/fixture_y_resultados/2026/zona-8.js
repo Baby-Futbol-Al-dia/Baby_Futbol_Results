@@ -33782,7 +33782,7 @@ const ZONA_8_DB = {
       id: "paso-molino",
       nombre: "Liga Paso Molino",
       puntosPG: 2,
-      ultimaActualizacion: "27/12/2026",
+      ultimaActualizacion: "28/12/2026",
       series: [
         //Fase Final - serie de oro
         {
