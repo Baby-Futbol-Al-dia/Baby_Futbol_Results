@@ -414,7 +414,7 @@ categoriasAProcesar.forEach((catData) => {
 
   // 👇 ¡ESTO ES LO QUE FALTABA! Retornar la tabla convertida en array ordenable
 // Convertir el objeto a un array y ordenarlo por Puntos, Diferencia de Goles y Goles a Favor
-  return Object.values(tabla).sort((a, b) => {
+  const ordenada = Object.values(tabla).sort((a, b) => {
     if (b.pts !== a.pts) {
       return b.pts - a.pts; // Mayor cantidad de puntos
     }
@@ -423,6 +423,16 @@ categoriasAProcesar.forEach((catData) => {
     }
     return b.gf - a.gf; // Mayor cantidad de goles a favor
   });
+
+  // Campeón definido por desempate: en los datos, categoria.campeones = { apertura: "Club", clausura: "Club" }.
+  // Solo lo sube al 1° puesto si está igualado en puntos con el primero.
+  const campeon =
+    idCat !== "general" && categoriasAProcesar[0]?.campeones?.[torneo];
+  const pos = ordenada.findIndex((c) => c.nombre === campeon);
+  if (pos > 0 && ordenada[pos].pts === ordenada[0].pts) {
+    ordenada.unshift(...ordenada.splice(pos, 1));
+  }
+  return ordenada;
 }
 /*
  * Obtiene las fechas disputadas para la vista de fixture (solo categorías individuales)
@@ -731,17 +741,27 @@ function renderizarFechas(serie, idCat, contenedorId = "contenedor-fechas", torn
 /**
  * Renderiza los datos calculados dentro del <tbody>
  */
-function renderizarTablaEnHTML(tbodyElement, datosTabla) {
+// Podio (oro, plata, bronce): se activa por liga con podio: true en los datos.
+// Solo en Apertura y Clausura. Una categoría puede excluir un torneo con sinPodio: ["clausura"].
+function llevaPodio(liga, serie, idCat, torneo) {
+  if (!liga.podio || esTorneoUnico(serie)) return false;
+  if (torneo !== "apertura" && torneo !== "clausura") return false;
+  const cat = (serie?.categorias || []).find((c) => c.id === idCat);
+  return !cat?.sinPodio?.includes(torneo);
+}
+
+function renderizarTablaEnHTML(tbodyElement, datosTabla, conPodio = false) {
   if (!tbodyElement) return;
   tbodyElement.innerHTML = "";
 
   datosTabla.forEach((equipo, index) => {
     const tr = document.createElement("tr");
     const imgEscudo = obtenerEscudo(equipo.nombre);
+    if (conPodio && index < 3 && equipo.pj > 0) tr.classList.add(`podio-${index + 1}`);
     
     tr.innerHTML = `
-      <td><strong>${index + 1}</strong></td>
-      <td class="equipo-nombre" style="display: flex; align-items: center; gap: 8px;">
+      <td><strong class="puesto">${index + 1}</strong></td>
+      <td class="equipo-nombre">
         <img src="${imgEscudo}" alt="${equipo.nombre}" class="escudo-equipo" />
         <span>${equipo.nombre}</span>
       </td>
@@ -1280,7 +1300,7 @@ function actualizarVista() {
   const tbodyPos = document.getElementById("body-tabla-posiciones");
   if (tbodyPos) {
     const datosTabla = calcularTabla(serie, idCat, liga.puntosPG, torneoActual);
-    renderizarTablaEnHTML(tbodyPos, datosTabla);
+    renderizarTablaEnHTML(tbodyPos, datosTabla, llevaPodio(liga, serie, idCat, torneoActual));
     // 👇 NUEVO: Mostrar la fecha de última actualización de la liga seleccionada
     const divFechaAct = document.getElementById("info-ultima-actualizacion");
     if (divFechaAct) {
@@ -1299,6 +1319,7 @@ function actualizarVista() {
     renderizarTablaEnHTML(
       tbodyApertura,
       calcularTabla(serie, idCat, liga.puntosPG, "apertura"),
+      llevaPodio(liga, serie, idCat, "apertura"),
     );
     renderizarFechas(serie, idCat, "contenedor-fechas-apertura", "apertura");
   }
@@ -1308,6 +1329,7 @@ function actualizarVista() {
     renderizarTablaEnHTML(
       tbodyClausura,
       calcularTabla(serie, idCat, liga.puntosPG, "clausura"),
+      llevaPodio(liga, serie, idCat, "clausura"),
     );
     renderizarFechas(serie, idCat, "contenedor-fechas-clausura", "clausura");
   }

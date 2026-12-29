@@ -7,6 +7,7 @@ const ZONA_8_DB = {
     {
       id: "palermo",
       nombre: "Liga Palermo",
+      podio: true, // medallas en Apertura y Clausura
       escudo: "ruta/de/tu/imagen/palermo.png", // <--- Agrega la ruta aquí
       puntosPG: 2,
       ultimaActualizacion: "28/12/2026",
@@ -34,6 +35,7 @@ const ZONA_8_DB = {
           categorias: [
             {
               id: "2020",
+              campeones: { clausura: "Maeso" },
               sancionesApertura: {},
               sancionesClausura: {"La Picada": 1},
               fechas: [
@@ -3391,6 +3393,7 @@ const ZONA_8_DB = {
             },
             {
               id: "2017",
+              campeones: { apertura: "La Rinconada", clausura: "Urunday" },
               sancionesApertura: { "La Rinconada": 1, "Rayo Rojo": 1 },
               sancionesClausura: {"Unión Vecinal": 2},
               fechas: [
@@ -11604,6 +11607,7 @@ const ZONA_8_DB = {
             },
             {
               id: "2018",
+              campeones: { apertura: "Terremoto", clausura: "Dep. Oriental" },
               sancionesClausura: {"Aebu":1},
               fechas: [
                 {
@@ -12885,6 +12889,7 @@ const ZONA_8_DB = {
             },
             {
               id: "2017",
+              campeones: { apertura: "Exploradores" },
               // 2017
               sancionesClausura: {"Stockolmo": 1},
               fechas: [
@@ -18014,6 +18019,7 @@ const ZONA_8_DB = {
             },
             {
               id: "2013",
+              campeones: { clausura: "Stockolmo" },
               sancionesApertura: { Intermezzo: 1, "R. del Reducto": 1 },
               sancionesClausura: {},
               fechas: [
@@ -19309,6 +19315,7 @@ const ZONA_8_DB = {
           categorias: [
             {
               id: "sub 11",
+              sinPodio: ["clausura"], // casi sin resultados
               fechas: [
                 {
                   num: 1,

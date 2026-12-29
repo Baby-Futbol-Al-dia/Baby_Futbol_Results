@@ -573,3 +573,19 @@ li {
   max-width: 560px;
   justify-self: center;
 }
+
+/* Podio de Apertura y Clausura */
+.tabla-posiciones tr[class^="podio-"] .puesto {
+  display: inline-block;
+  width: 1.7em;
+  line-height: 1.7em;
+  border-radius: 50%;
+  text-align: center;
+  color: #1f2937;
+}
+.tabla-posiciones tr.podio-1 .puesto { background: #f5c542; }
+.tabla-posiciones tr.podio-2 .puesto { background: #c9d1d9; }
+.tabla-posiciones tr.podio-3 .puesto { background: #d9955b; }
+
+.tabla-posiciones .equipo-nombre .escudo-equipo { margin-right: 8px; }
+.tabla-posiciones td { vertical-align: middle; }
