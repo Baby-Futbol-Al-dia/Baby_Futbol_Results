@@ -589,3 +589,47 @@ li {
 
 .tabla-posiciones .equipo-nombre .escudo-equipo { margin-right: 8px; }
 .tabla-posiciones td { vertical-align: middle; }
+
+
+/* Segunda línea del título (serie y torneo) */
+
+#titulo-liga small {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.8em;    /* antes 0.6em */
+  font-weight: 500;    /* antes 400 */
+  color: #444;         /* antes #666 */
+}
+/* Pestañas sobre la tabla (pestanas.js) */
+.pestanas { position: sticky; left: 0; margin-bottom: 12px; }
+.pestanas-fila { display: flex; gap: 6px; overflow-x: auto; padding: 4px 0; }
+.pestanas button { flex: 0 0 auto; cursor: pointer; }
+
+/* Categorías: píldoras chicas */
+.pestanas-fila button {
+  padding: 5px 11px;
+  border: 1px solid #0d47a1;
+  border-radius: 999px;
+  background: #fff;
+  color: #0d47a1;
+  font-size: 0.8rem;
+}
+.pestanas-fila button.activa { background: #0d47a1; color: #fff; }
+
+/* Torneo: texto subrayado */
+.pestanas-torneo { gap: 24px; border-bottom: 1px solid #ddd; margin-bottom: 8px; padding-bottom: 0; }
+.pestanas-torneo button {
+  padding: 6px 2px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  background: none;
+  color: #666;
+  font-size: 0.95rem;
+}
+.pestanas-torneo button.activa { 
+  background: none; 
+  color: #0d47a1; 
+  border-bottom-color: #0d47a1; 
+  font-weight: 700; 
+}

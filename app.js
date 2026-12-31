@@ -1253,16 +1253,28 @@ function actualizarVista() {
   }
   const torneoActual = unico ? "anual" : selectTorneo ? selectTorneo.value : "anual";
   const nombreTorneo = obtenerNombreTorneo(torneoActual);
-  const sufijoTorneo = unico ? "" : ` - ${nombreTorneo}`;
 
   // Titulo dinamico según la categoría y el torneo seleccionado
   if (tituloH2) {
-    const etiquetaCategoria =
-      idCat === "general"
-        ? `Tabla General de Clubes${sufijoTorneo}`
-        : `Cat ${idCat}${sufijoTorneo}`;
+    // Línea grande: la categoría. Línea chica: serie y torneo (la liga ya se ve en el selector)
+    tituloH2.textContent = idCat === "general" ? "General de clubes" : `Categoría ${idCat}`;
 
-    tituloH2.textContent = `${liga.nombre} - ${serie ? serie.nombre : ""} (${etiquetaCategoria})`;
+    const detalle = document.createElement("small");
+    detalle.textContent = [serie && serie.nombre, unico ? "" : nombreTorneo.replace("Tabla ", "")]
+      .filter(Boolean)
+      .join(" · ");
+    tituloH2.appendChild(detalle);
+  }
+// Encabezado de la tabla: "Posiciones · Cat. 2019 · Apertura"
+  const tituloTabla = document.getElementById("titulo-tabla");
+  if (tituloTabla) {
+    tituloTabla.textContent = [
+      "Posiciones",
+      idCat === "general" ? "General de clubes" : `Cat. ${idCat}`,
+      unico ? "" : nombreTorneo.replace("Tabla ", ""),
+    ]
+      .filter(Boolean)
+      .join(" · ");
   }
   // Series de tipo "llave" (cuartos, semifinal, final...): se dibuja el cuadro y se esconde el resto
   const esLlave = !!(serie && serie.tipo === "llave");

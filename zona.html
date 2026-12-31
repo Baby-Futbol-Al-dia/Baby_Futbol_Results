@@ -93,7 +93,7 @@
     </section>
     <!-- Tabla de Posiciones -->
     <div class="contenedor-tabla">
-      <h3>Tabla de Posiciones</h3>
+      <h3 id="titulo-tabla">Posiciones</h3>
       <table class="tabla-posiciones">
         <thead>
           <tr>
@@ -231,7 +231,11 @@
               });
           })
           .then(function () {
-            return cargar("app.js");
+          //return cargar("app.js");
+            return cargar("app.js").then(function () {
+              return cargar("pestanas.js");
+            });
+          
           })
           .then(function () {
             var sub = document.getElementById("subtitulo-zona");
